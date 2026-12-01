@@ -2,10 +2,10 @@
  'use strict';
  const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  let digest=null,config=null,host=null,promise,error='',digestRequest=null,digestCheckedAt=0;
- const base='https://ambitious-field-09c66cd10.1.azurestaticapps.net/';
+ const base='https://policyintelligence.nordivara.ca/';
  const feedPath=()=>window.DashboardI18n?.language==='fr'?'weekly-updates.fr.xml':window.DashboardI18n?.language==='zh-Hans'?'weekly-updates.zh.xml':'weekly-updates.xml';
  const feedURL=()=>base+feedPath();
- const date=s=>s?new Intl.DateTimeFormat('en-CA',{dateStyle:'medium',timeZone:'America/Toronto'}).format(new Date(s.length===10?s+'T12:00:00Z':s)):'Not recorded';
+ const date=s=>s?new Intl.DateTimeFormat(window.DashboardI18n?.locale||'en-CA',{dateStyle:'medium',timeZone:'America/Toronto'}).format(new Date(s.length===10?s+'T12:00:00Z':s)):'Not recorded';
  const link=(u,label)=>{try{const v=new URL(u);return v.protocol==='https:'?`<a href="${E(v.href)}" target="_blank" rel="noopener noreferrer">${E(label)} ↗</a>`:'';}catch{return '';}};
  const story=s=>`<div class="policy-story"><dl><dt>What changed?</dt><dd>${E(s.changed)}</dd><dt>Why does it matter to Canada?</dt><dd>${E(s.why)}</dd><dt>How could Canada and its provinces be affected?</dt><dd>${E(s.regions)}</dd></dl></div>`;
  function policyMetadata(o){return (o.policyRecords||[]).map(r=>{

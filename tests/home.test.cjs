@@ -62,11 +62,13 @@ for(const [id,label]of Object.entries(window.DailyBriefing.sections))assert(init
 assert(!initialNav.includes('data-hub="research-tools"'));
 
 const initialHome=hub.homeHTML();
-assert(initialHome.indexOf('id="home-export-finding"')>=0);assert(initialHome.indexOf('id="home-export-finding"')<initialHome.indexOf('class="hub-welcome"'));
+assert(initialHome.indexOf('id="home-trade-coverage"')>=0);assert(initialHome.indexOf('id="home-trade-coverage"')<initialHome.indexOf('class="hub-welcome"'));
+assert(initialHome.includes('href="#daily-updates?section=export-finding"'));assert(!initialHome.includes('finding-chart'));
+hub.navigate('daily-updates?section=export-finding');assert.equal(dailyJumps.at(-1),'export-finding');
 const caseRecord=window.PolicyResearchRegister.records.find(r=>r.id==='cc-expanded-tariff-arrangement-november-2026');
 const note=caseRecord.caseStudy;
 assert(caseRecord.regions.includes('QC'));assert.equal(caseRecord.announcedDeadlines[0].date,'2027-01-01');assert(!caseRecord.effectiveDate);
-assert(initialHome.includes('href="#'+note.route+'"'));assert(initialHome.indexOf('id="home-export-finding"')<initialHome.indexOf('class="home-case-link"'));
+assert(initialHome.includes('href="#'+note.route+'"'));assert(initialHome.indexOf('id="home-trade-coverage"')<initialHome.indexOf('class="home-case-link"'));
 assert(window.PolicyGuide.renderRecord(caseRecord).includes('href="#'+note.route+'"'));
 assert(window.PolicyGuide.search('02032200').some(r=>r.id===caseRecord.id));
 hub.navigate(note.route);const caseHTML=node('root').innerHTML;
@@ -135,6 +137,6 @@ input.value='龙虾';window.ask();assert(node('ans').innerHTML.includes('data-gu
 
 const index=fs.readFileSync(path.join(dir,'index.html'),'utf8');assert(index.includes('id="site-navigation"'));assert(index.includes('id="root" tabindex="-1"'));assert(index.includes('home.js'));assert(index.includes('home.css'));
 const live=fs.readFileSync(path.join(dir,'agent-tools.js'),'utf8');assert(live.includes('5*60*1000'));assert(live.includes("cache:'no-store'"));assert(live.includes("'visibilitychange'"));assert(!/localStorage|sessionStorage/.test(live));
-console.log(JSON.stringify({passed:true,navigationTabs:hub.tabs.length,primaryTabs:8,dropdowns:5,homeSections:5,topicViews:8,routes:'all home destinations and seven daily briefing deep links',daily:'home leads with a quantitative export finding, followed by the executive overview and dated weekly briefing, with a strategic infographic, three source-title rows and compact monitoring status',preservation:'curated executive assessment and 22 original records retained'}));
+console.log(JSON.stringify({passed:true,navigationTabs:hub.tabs.length,primaryTabs:8,dropdowns:5,homeSections:5,topicViews:8,routes:'all home destinations and seven daily briefing deep links',daily:'home links to the quantitative export finding on Daily Update, followed by the executive overview and dated weekly briefing, with a strategic infographic, three source-title rows and compact monitoring status',preservation:'curated executive assessment and 22 original records retained'}));
 
 

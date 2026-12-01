@@ -20,50 +20,15 @@
   const row=(values,prior)=>`<div class="home-position-bar-row"><p>${tx('January through')} ${E(period(prior))}</p>${values?`<div class="home-position-stacked" role="img" aria-label="${E(values.map(p=>T(p.partner)+': '+pct(p.share)).join('; '))}">${values.map(p=>`<span class="home-position-segment ${E(p.id)}" style="width:${p.share}%"><span class="sr-only">${tx(p.partner)} ${E(pct(p.share))}</span></span>`).join('')}</div><div class="home-position-values">${values.map(p=>`<span><i class="${E(p.id)}" aria-hidden="true"></i>${tx(p.partner)} <strong>${E(pct(p.share))}</strong></span>`).join('')}</div>`:`<p>${tx('A matching prior-period comparison is unavailable.')}</p>`}</div>`;
   return `<figure class="home-position-export-chart">${row(data.national.shares,false)}${row(data.national.priorShares,true)}<figcaption>${tx('Share of domestic merchandise export value, all destinations. Both bars use the same months; values also reflect prices and exchange rates.')}</figcaption></figure>`;
  }
- function findingHTML(){
-  const f=data?.exportFinding;
-  const subtitle=tx('January–September 2026 compared with January–September 2025');
-  const kicker=`<p class="finding-period">${subtitle}</p>`;
-  if(!f){
-   const loading=!data&&!error;
-   return `${kicker}<h2 id="home-finding-title">${tx('Canada’s domestic merchandise exports')}</h2><p role="status">${tx(loading?'Loading the export comparison…':'The matched export series are unavailable for this comparison.')}</p>`;
-  }
-  const locale=g.DashboardI18n?.locale||'en-CA';
-  const number=(n,digits)=>new Intl.NumberFormat(locale,{minimumFractionDigits:digits,maximumFractionDigits:digits}).format(n);
-  const percent=(n,digits=0)=>new Intl.NumberFormat(locale,{style:'percent',minimumFractionDigits:digits,maximumFractionDigits:digits}).format(n/100);
-  const format=(key,values)=>E(T(key).replace(/\{(\w+)\}/g,(_,k)=>values[k]));
-  const billions=n=>number(n/1e9,2);
-  const money=n=>T('C${amount} billion').replace('{amount}',billions(n));
-  const canStack=Number.isFinite(f.contribution)&&f.contribution>=0&&f.contribution<=100;
-  const headline=canStack?format('Alberta energy accounted for {share} of the increase in Canada’s domestic merchandise exports to China.',{share:percent(f.contribution)}):tx('How Alberta energy contributed to Canada’s export change with China');
-  const chinaChange=format(f.china.change>0?'Canada’s domestic merchandise exports to China rose by {amount}.':'The change in Canada’s domestic merchandise exports to China was {amount}.',{amount:money(f.china.change)});
-  const usChange=f.us?format(f.us.change>0?'Exports to the United States rose by {amount}.':'The change in exports to the United States was {amount}.',{amount:money(f.us.change)}):tx('A matched U.S. export comparison is unavailable.');
-  const usShare=[f.usPriorShare,f.usCurrentShare].every(Number.isFinite)?format(f.usPriorShare>f.usCurrentShare?'The U.S. share of Canada’s worldwide domestic exports fell from {prior} to {current}.':'The U.S. share of Canada’s worldwide domestic exports went from {prior} to {current}.',{prior:percent(f.usPriorShare,1),current:percent(f.usCurrentShare,1)}):'';
-  const leg=(style,label,change,share)=>`<div class="finding-key"><i class="${style}" aria-hidden="true"></i><span>${tx(label)}</span><strong>${E(money(change))}${canStack?' · '+E(percent(share)):''}</strong></div>`;
-  const bar=canStack?`<div class="finding-bar" aria-hidden="true"><span style="width:${f.contribution}%"></span></div>`:'';
-  const calculation=canStack?`<p class="finding-formula">${tx('Contribution calculation')} <strong>${E(billions(f.energy.change))} ÷ ${E(billions(f.china.change))} ≈ ${E(percent(f.contribution))}</strong></p>`:'';
-  const series=[['Canada to China, all merchandise',f.china],['Alberta to China, energy products',f.energy],['Canada to the United States, all merchandise',f.us],['Canada to all destinations, all merchandise',f.world]];
-  const evidence=target('canada-implications',{region:'AB',topic:'energy',relationship:'Canada-China',period:String(f.year),layer:'trade'});
-  return `${kicker}<h2 id="home-finding-title">${headline}</h2>
-   <p class="finding-lead">${chinaChange} ${usChange} ${usShare}</p>
-   <figure class="finding-chart"><figcaption>${tx('Change in exports to China, in current Canadian dollars')}</figcaption>
-    ${bar}<div class="finding-keys">${leg('energy','Alberta energy products',f.energy.change,f.contribution)}${leg('remainder','All other Canadian exports to China',f.otherChange,100-f.contribution)}</div>${calculation}</figure>
-   <p class="finding-reading"><strong>${tx('Why it matters to Canada')}</strong> ${tx(f.contribution>=50?'So much of the gain came from Alberta energy that the breadth of Canada’s export diversification is still an open question. Track which other products and provinces sustain higher sales to China.':'To assess export diversification, track which products and provinces sustain higher sales to China.')}</p>
-   <p class="finding-units">${tx('These are export values in current Canadian dollars. Prices, exchange rates and shipment volumes can all affect them.')}</p>
-   <div class="finding-links"><a href="${E(data.statistics.sourceURL)}" target="_blank" rel="noopener noreferrer">${tx('Statistics Canada')} · ${tx('Table 12-10-0175-01')}</a>${a(evidence,'Regional trade series')}</div>
-   <details class="home-position-sources"><summary>${tx('Series and calculation details')}</summary>
-    <div class="home-position-table-scroll"><table><caption>${tx('Domestic merchandise exports on a customs basis, unadjusted, in current Canadian dollars')}</caption>
-    <thead><tr><th scope="col">${tx('Export series')}</th><th scope="col">${tx('January–September 2025')}</th><th scope="col">${tx('January–September 2026')}</th></tr></thead>
-    <tbody>${series.filter(([,s])=>s).map(([name,s])=>`<tr><th scope="row">${tx(name)} <small>v${E(s.vectorId)}</small></th><td>${E(number(s.prior,0))}</td><td>${E(number(s.current,0))}</td></tr>`).join('')}</tbody></table></div>
-    <p>${tx('Each change is the 2026 total less the 2025 total for the same nine months. The remainder is the national change for China less Alberta’s energy change. The U.S. share uses exports to all destinations as its denominator. Calculations use unrounded values.')}</p>
-    <p>${tx('Statistics retrieved')} ${E(date(data.statistics.retrievedAt))}</p></details>`;
+ function coverageHTML(){
+  const complete=data?.statistics.period;
+  const coverage=complete?period():T(error?'Not available':'Loading…');
+  return '<p><strong>'+tx('Domestic merchandise exports')+'</strong> · '+tx('Data through')+' '+E(coverage)+' · '+tx('Statistics retrieved')+' '+E(date(data?.statistics.retrievedAt))+'</p>'
+   +a('daily-updates?section=export-finding','Alberta energy and Canada’s export growth to China — view the finding and calculation in Daily Update');
  }
- function renderFinding(){
-  const lead=g.document.getElementById('home-export-finding');
-  if(!lead||lead.isConnected===false)return;
-  const wasOpen=lead.querySelector?.('details')?.open;
-  lead.innerHTML=findingHTML();
-  if(wasOpen){const detail=lead.querySelector?.('details');if(detail)detail.open=true;}
+ function renderCoverage(){
+  const box=g.document.getElementById('home-trade-coverage');
+  if(box&&box.isConnected!==false)box.innerHTML=coverageHTML();
  }
  function mapStyle(code){
   const share=regions().find(r=>r.code===code)?.shares?.find(p=>p.partner===selectedPartner)?.share;
@@ -94,7 +59,7 @@
   const overview=read('home-position.json','no-store').then(result=>{
    if(!valid(result))throw Error('unavailable');
    data=result;error=false;loadedAt=Date.now();
-  }).catch(()=>{error=true;}).finally(renderFinding);
+  }).catch(()=>{error=true;}).finally(renderCoverage);
   const map=geometry?Promise.resolve(geometry):read('canada-map.json','force-cache');
   promise=Promise.allSettled([overview,map]).then(([,result])=>{
    if(result.status==='fulfilled'&&result.value.shapes?.length===13){geometry=result.value;mapError=false;}else mapError=true;
@@ -102,7 +67,7 @@
   }).finally(()=>{promise=null;});return promise;
  }
  function mount(id='hub-position'){host=g.document.getElementById(id);render();return load();}
- const api={html,findingHTML,mount,load,render,get ready(){return promise;},get data(){return data;}};
+ const api={html,coverageHTML,mount,load,render,get ready(){return promise;},get data(){return data;}};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  if(g){g.HomePosition=api;g.document?.addEventListener('change',event=>{
   const key=event.target.dataset?.homePositionFilter;if(!key||!data)return;
@@ -110,6 +75,6 @@
   if(key==='region'&&(event.target.value==='CA'||regions().some(r=>r.code===event.target.value)))selectedRegion=event.target.value;
   render();g.document.getElementById('home-position-'+key)?.focus({preventScroll:true});
  });g.document?.addEventListener('click',event=>{if(event.target.closest?.('[data-home-position-retry]'))load(true);});
- g.addEventListener?.('dashboard-language-changed',()=>{renderFinding();render();});
+ g.addEventListener?.('dashboard-language-changed',()=>{renderCoverage();render();});
  g.addEventListener?.('policy-updates-loaded',()=>{if(g.document.getElementById('hub-position'))load();});}
 })(typeof window==='undefined'?null:window);

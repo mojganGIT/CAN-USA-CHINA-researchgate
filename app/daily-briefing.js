@@ -4,6 +4,7 @@
  const common=typeof module!=='undefined'&&module.exports;
  const I=common?require('./daily-intelligence.js'):global.DailyIntelligence;
  const F=common?require('./stronger-canada-framework.js'):global.StrongerCanadaFramework;
+ const i18n=common?require('./i18n.js'):global.DashboardI18n;
  const RM=common?require('./regional-trade-model.js'):null;
  const N=common?require('./policy-narrative.js'):global.PolicyNarrative;
  const V=common?require('./source-media.js'):global.SourceMedia;
@@ -189,6 +190,8 @@
   return {
    today, range, start, firstVisit, previousVisit: since ? previousVisit.at : null,filters:selected,
    featured, latest, instruments, stale:!freshness,framework,
+   exportFinding:(RM||global?.RegionalTradeModel)?.featuredExports(tradeData),
+   exportRetrievedAt:tradeData?.retrievedAt,
    comparison:I.compare(history,today,selected),trade:I.trade(tradeData,selected,RM||global?.RegionalTradeModel),energy:Energy?.snapshot(energyData,{now}),
    sectorRows:Object.entries(topics).map(([topic,name])=>({topic,name,events:events.filter(e=>e.record.topics?.includes(topic)),fresh:featured.filter(e=>e.record.topics?.includes(topic))})),
    earlier: [...new Map(events.filter(event=>event.day<start).sort((a,b)=>b.day.localeCompare(a.day)).map(e=>[e.record.id,e])).values()].slice(0,8),
@@ -484,6 +487,48 @@
    <p class="daily-evidence-limit">These are analyst questions and monitoring directions, not adopted government recommendations. Observation confidence and attribution are assessed separately.</p></section>`;
  }
 
+ function exportFindingPanel(model,language){
+  const f=model.exportFinding;
+  const t=key=>i18n?.t(key,language)||key;
+  const tx=key=>escape(t(key));
+  const locale={fr:'fr-CA','zh-Hans':'zh-CN'}[language]||'en-CA';
+  const tableURL='https://www150.statcan.gc.ca/t1/tbl1/'+(language==='fr'?'fr/tv.action?pid=1210017501&request_locale=fr':'en/tv.action?pid=1210017501');
+  const subtitle=tx('January–September 2026 compared with January–September 2025');
+  const kicker=`<p class="finding-period">${subtitle}</p>`;
+  if(!f){
+   const loading=model.exportFindingLoading;
+   return `${kicker}<h3 id="daily-export-finding-title">${tx('Canada’s domestic merchandise exports')}</h3><p role="status">${tx(loading?'Loading the export comparison…':'The matched export series are unavailable for this comparison.')}</p>`;
+  }
+  const number=(n,digits)=>new Intl.NumberFormat(locale,{minimumFractionDigits:digits,maximumFractionDigits:digits}).format(n);
+  const percent=(n,digits=0)=>new Intl.NumberFormat(locale,{style:'percent',minimumFractionDigits:digits,maximumFractionDigits:digits}).format(n/100);
+  const format=(key,values)=>escape(t(key).replace(/\{(\w+)\}/g,(_,k)=>values[k]));
+  const billions=n=>number(n/1e9,2);
+  const money=n=>t('C${amount} billion').replace('{amount}',billions(n));
+  const canStack=Number.isFinite(f.contribution)&&f.contribution>=0&&f.contribution<=100;
+  const headline=canStack?format('Alberta energy accounted for {share} of the increase in Canada’s domestic merchandise exports to China.',{share:percent(f.contribution)}):tx('How Alberta energy contributed to Canada’s export change with China');
+  const chinaChange=format(f.china.change>0?'Canada’s domestic merchandise exports to China rose by {amount}.':'The change in Canada’s domestic merchandise exports to China was {amount}.',{amount:money(f.china.change)});
+  const usChange=f.us?format(f.us.change>0?'Exports to the United States rose by {amount}.':'The change in exports to the United States was {amount}.',{amount:money(f.us.change)}):tx('A matched U.S. export comparison is unavailable.');
+  const usShare=[f.usPriorShare,f.usCurrentShare].every(Number.isFinite)?format(f.usPriorShare>f.usCurrentShare?'The U.S. share of Canada’s worldwide domestic exports fell from {prior} to {current}.':'The U.S. share of Canada’s worldwide domestic exports went from {prior} to {current}.',{prior:percent(f.usPriorShare,1),current:percent(f.usCurrentShare,1)}):'';
+  const leg=(style,label,change,share)=>`<div class="finding-key"><i class="${style}" aria-hidden="true"></i><span>${tx(label)}</span><strong>${escape(money(change))}${canStack?' · '+escape(percent(share)):''}</strong></div>`;
+  const bar=canStack?`<div class="finding-bar" aria-hidden="true"><span style="width:${f.contribution}%"></span></div>`:'';
+  const calculation=canStack?`<p class="finding-formula">${tx('Contribution calculation')} <strong>${escape(billions(f.energy.change))} ÷ ${escape(billions(f.china.change))} ≈ ${escape(percent(f.contribution))}</strong></p>`:'';
+  const series=[['Canada to China, all merchandise',f.china],['Alberta to China, energy products',f.energy],['Canada to the United States, all merchandise',f.us],['Canada to all destinations, all merchandise',f.world]];
+  const evidence='canada-implications?'+new URLSearchParams({region:'AB',topic:'energy',relationship:'Canada-China',period:String(f.year),metric:'all',layer:'trade'});
+  return `${kicker}<h3 id="daily-export-finding-title">${headline}</h3>
+   <p class="finding-lead">${chinaChange} ${usChange} ${usShare}</p>
+   <figure class="finding-chart"><figcaption>${tx('Change in exports to China, in current Canadian dollars')}</figcaption>
+    ${bar}<div class="finding-keys">${leg('energy','Alberta energy products',f.energy.change,f.contribution)}${leg('remainder','All other Canadian exports to China',f.otherChange,100-f.contribution)}</div>${calculation}</figure>
+   <p class="finding-reading"><strong>${tx('Why it matters to Canada')}</strong> ${tx(f.contribution>=50?'So much of the gain came from Alberta energy that the breadth of Canada’s export diversification is still an open question. Track which other products and provinces sustain higher sales to China.':'To assess export diversification, track which products and provinces sustain higher sales to China.')}</p>
+   <p class="finding-units">${tx('These are export values in current Canadian dollars. Prices, exchange rates and shipment volumes can all affect them.')}</p>
+   <div class="finding-links"><a href="${escape(tableURL)}" target="_blank" rel="noopener noreferrer">${tx('Statistics Canada')} · ${tx('Table 12-10-0175-01')}</a><a href="#${escape(evidence)}" data-hub="${escape(evidence)}">${tx('Regional trade series')} →</a></div>
+   <details class="home-position-sources" data-daily-detail="export-finding-series"><summary>${tx('Series and calculation details')}</summary>
+    <div class="home-position-table-scroll"><table><caption>${tx('Domestic merchandise exports on a customs basis, unadjusted, in current Canadian dollars')}</caption>
+    <thead><tr><th scope="col">${tx('Export series')}</th><th scope="col">${tx('January–September 2025')}</th><th scope="col">${tx('January–September 2026')}</th></tr></thead>
+    <tbody>${series.filter(([,s])=>s).map(([name,s])=>`<tr><th scope="row">${tx(name)} <small>v${escape(s.vectorId)}</small></th><td>${escape(number(s.prior,0))}</td><td>${escape(number(s.current,0))}</td></tr>`).join('')}</tbody></table></div>
+    <p>${tx('Each change is the 2026 total less the 2025 total for the same nine months. The remainder is the national change for China less Alberta’s energy change. The U.S. share uses exports to all destinations as its denominator. Calculations use unrounded values.')}</p>
+    <p>${tx('Statistics retrieved')} ${formatDate(model.exportRetrievedAt,language)||tx('Not recorded yet')}</p></details>`;
+ }
+
  function renderBriefing(model, feed, language = 'en') {
   const newGroups=model.groups.filter(group=>group.count),olderGroups=model.groups.filter(group=>!group.count);
   return `<header class="daily-heading"><p class="daily-eyebrow">Canada · United States · China</p><h2 id="daily-heading">Daily Policy Intelligence Brief</h2><p>Verified source records, implementation monitoring and Canadian decision questions.</p><div class="daily-export"><button type="button" class="daily-pdf-button" data-daily-print>Save as PDF</button></div><div class="daily-print-context"><p><strong>Full briefing</strong> · All sections and evidence details are expanded for the selected period and filters.</p><p><strong>Export prepared</strong>: <span data-daily-print-time data-no-translate>${formatDate(Date.now(),language)}</span></p><p><strong>Assessment scope</strong>: ${escape(relationships[model.filters.relationship]||'All relationships')} · ${escape(topics[model.filters.topic]||'All sectors and subjects')} · ${escape(stages[model.filters.stage]||model.filters.stage)} · ${escape(I.dimensions[model.filters.priority]||'All priorities')}</p><p><strong>Trade chart scope</strong>: ${escape(provinces[model.filters.region]||'Canada')} · ${escape(model.filters.partner==='all'?'USA and China':model.filters.partner)} · ${escape(model.filters.chart==='share'?'Share of all destinations':'Monthly export value')}</p></div></header>
@@ -492,6 +537,7 @@
    <div class="daily-range" role="group" aria-label="Briefing period">${Object.entries(ranges).map(([id,label])=>`<button type="button" data-daily-range="${id}" aria-pressed="${id===model.range}">${label}</button>`).join('')}</div>
    <p class="daily-meta" role="status">${model.firstVisit?'<span>First visit. Showing the last seven days.</span> ':''}<span>Briefing window</span> ${formatDate(model.previousVisit||model.start,language)} ${model.start!==model.today||model.previousVisit?`– ${formatDate(model.today,language)}`:''}</p>
    ${executivePanel(model,feed,language)}
+   <section class="daily-section daily-export-finding" id="daily-export-finding" aria-labelledby="daily-export-finding-title" data-no-translate>${exportFindingPanel(model,language)}</section>
    ${monitorSummary(model,feed,language)}
    <section class="daily-section" id="daily-developments" aria-labelledby="daily-reviewed-title"><h3 id="daily-reviewed-title">Priority developments</h3>
     ${model.featured.length?model.featured.slice(0,3).map(e=>reviewedCard(e,language,feed,model.framework)).join(''):'<p class="daily-empty">No matching developments recorded for this period. Use the latest evidence below and check country coverage before concluding that nothing changed.</p>'}
@@ -532,9 +578,9 @@
  function updateStickyLayout(){if(!page?.isConnected)return;const main=global.document?.getElementById?.('site-navigation'),tabs=page.querySelector('.daily-jump');const top=main?.offsetHeight||0;page.style?.setProperty('--daily-main-nav-height',top+'px');page.style?.setProperty('--daily-scroll-offset',((tabs?.offsetHeight||60)+20)+'px');}
  function observeStickyLayout(){stickyObserver?.disconnect();updateStickyLayout();if(global.ResizeObserver&&page?.isConnected){stickyObserver=new global.ResizeObserver(updateStickyLayout);for(const el of [global.document?.getElementById?.('site-navigation'),page.querySelector('.daily-jump')])if(el)stickyObserver.observe(el);}}
  function jumpToSection(id,{behavior='smooth'}={}){
-  if(!Object.hasOwn(sections,id)||!page?.isConnected)return false;
+  if((id!=='export-finding'&&!Object.hasOwn(sections,id))||!page?.isConnected)return false;
   const section=page.querySelector('#daily-'+id);if(!section)return false;
-  updateStickyLayout();highlightSection(id,true);section.scrollIntoView({block:'start',behavior});
+  updateStickyLayout();highlightSection(id==='export-finding'?'summary':id,true);section.scrollIntoView({block:'start',behavior});
   const heading=section.querySelector('h3');if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true});}return true;
  }
  let currentFeed = {};
@@ -558,6 +604,7 @@
   if(global.DailyPrint?.active){renderAfterPrint=true;return;}
   const now = Date.now();
   const model = buildBriefing({feed: currentFeed, register: global.PolicyResearchRegister, previousVisit, range, filters, now,...resources});
+  model.exportFindingLoading=!resources.tradeData&&!resourcesAt;
   model.activeSection=activeSection;
   model.energyView=energyView;
   displayedDay = model.today;

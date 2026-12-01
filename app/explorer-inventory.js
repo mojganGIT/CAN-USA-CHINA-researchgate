@@ -119,7 +119,7 @@ window.EXPLORER_INVENTORY={
       "year": 2025,
       "title": "PRC cyber threat to Canada",
       "summary": "The Canadian Centre for Cyber Security identifies PRC-linked cyber activity as a major cyberespionage threat to Canadian governments and priority technologies.",
-      "url": "https://www.cyber.gc.ca/en/guidance/cyber-threat-bulletin-peoples-republic-china-prc-state-sponsored-cyber-threat-activity",
+      "url": "https://www.cyber.gc.ca/en/guidance/cyber-threat-bulletin-peoples-republic-china-sponsored-cyber-activity-against-canadian-provincial-territorial-indigenous-and-municipal-governments",
       "source": "Canadian Centre for Cyber Security",
       "status": "Active / relevant",
       "aliases": [
@@ -200,7 +200,7 @@ window.EXPLORER_INVENTORY={
       "year": 2026,
       "title": "Canada–China Financial Working Group",
       "summary": "The inaugural working group covers monetary policy, financial markets, stability, regulation, AML, cross-border capital flows and global financial governance.",
-      "url": "https://www.canada.ca/en/department-finance/news/2026/04/canada-china-financial-working-group-joint-statement.html",
+      "url": "https://www.canada.ca/en/department-finance/programs/financial-sector-policy/joint-statement-on-launch-canada-china-financial-working-group.html",
       "source": "Department of Finance Canada",
       "status": "Active / relevant",
       "aliases": [
@@ -252,7 +252,7 @@ window.EXPLORER_INVENTORY={
       "year": 2026,
       "title": "CUSMA Joint Review",
       "summary": "Canada and the United States continued work through the CUSMA framework and the 2026 joint review process.",
-      "url": "https://international.canada.ca/en/global-affairs/campaigns/cusma-2026-review",
+      "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/joint-review-examen-conjoint.aspx?lang=eng",
       "source": "Global Affairs Canada",
       "status": "Active / relevant",
       "aliases": [
@@ -268,7 +268,7 @@ window.EXPLORER_INVENTORY={
       "year": 2025,
       "title": "U.S. northern-border drug-related duties",
       "summary": "U.S. trade measures connected northern-border drug concerns with additional duties on Canadian goods; the policy was subsequently modified.",
-      "url": "https://www.whitehouse.gov/presidential-actions/2025/02/imposing-duties-to-address-the-flow-of-illicit-drugs-across-our-northern-border/",
+      "url": "https://www.govinfo.gov/content/pkg/DCPD-202500209/html/DCPD-202500209.htm",
       "source": "White House",
       "status": "Active / relevant",
       "aliases": [
@@ -285,8 +285,8 @@ window.EXPLORER_INVENTORY={
       "year": 2020,
       "title": "Canada–U.S. Joint Action Plan on Opioids",
       "summary": "The bilateral plan supports cooperation on synthetic opioids through public health, law enforcement, border security, evidence sharing and precursor targeting.",
-      "url": "https://www.publicsafety.gc.ca/cnt/rsrcs/pblctns/2020-jnt-ctn-pln-pds/index-en.aspx",
-      "source": "Public Safety Canada",
+      "url": "https://www.canada.ca/en/health-canada/services/publications/healthy-living/statement-canada-us-joint-action-plan-opioids.html",
+      "source": "Health Canada",
       "status": "Active / relevant",
       "aliases": [
         "fentanyl",
@@ -300,10 +300,10 @@ window.EXPLORER_INVENTORY={
       "id": "r17",
       "relationship": "Canada–USA",
       "field": "Defence & Security",
-      "year": 2025,
+      "year": 2024,
       "title": "Canada Border Plan – fentanyl and organized crime",
       "summary": "Canada’s $1.3 billion Border Plan includes measures to detect and disrupt illegal fentanyl trade, strengthen law enforcement, coordinate operations and improve information sharing.",
-      "url": "https://www.canada.ca/en/public-safety-canada/news/2024/12/government-of-canadas-border-plan-significant-investments-to-strengthen-border-security-and-our-immigration-system.html",
+      "url": "https://www.canada.ca/en/public-safety-canada/news/2024/12/the-government-of-canadas-border-plan-significant-investments-to-strengthen-border-security-and-our-immigration-system.html",
       "source": "Public Safety Canada",
       "status": "Active / relevant",
       "aliases": [
@@ -339,7 +339,7 @@ window.EXPLORER_INVENTORY={
       "year": 2022,
       "title": "NORAD modernization technology program",
       "summary": "Canada committed to long-term NORAD modernization across surveillance, command and communications, air defence, infrastructure and science and technology.",
-      "url": "https://www.canada.ca/en/department-national-defence/services/operations/allies-partners/norad/modernization.html",
+      "url": "https://www.canada.ca/en/department-national-defence/news/2022/06/minister-anand-announces-continental-defence-modernization-to-protect-canadians.html",
       "source": "National Defence",
       "status": "Active / relevant",
       "aliases": [
@@ -376,8 +376,8 @@ window.EXPLORER_INVENTORY={
       "year": 2024,
       "title": "North American EV and battery integration",
       "summary": "Canada’s automotive policy treats EV manufacturing, battery supply chains and North American market integration as connected industrial priorities.",
-      "url": "https://tc.canada.ca/en/road-transportation/innovative-technologies/zero-emission-vehicles/electric-vehicles-policies-regulations",
-      "source": "Transport Canada",
+      "url": "https://www.pm.gc.ca/en/news/news-releases/2024/04/25/honda-build-canadas-first-comprehensive-electric-vehicle-supply-chain",
+      "source": "Prime Minister of Canada",
       "status": "Active / relevant",
       "aliases": [
         "EV",
@@ -393,7 +393,7 @@ window.EXPLORER_INVENTORY={
       "year": 2026,
       "title": "Canada–U.S. agriculture under CUSMA",
       "summary": "Canada–U.S. agricultural trade operates within CUSMA and includes commodity market access, dairy/TRQs and regulatory cooperation.",
-      "url": "https://international.canada.ca/en/global-affairs/campaigns/cusma-2026-review",
+      "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/text-texte/03.aspx?lang=eng",
       "source": "Global Affairs Canada",
       "status": "Active / relevant",
       "aliases": [
@@ -428,7 +428,7 @@ window.EXPLORER_INVENTORY={
       "year": 2026,
       "title": "CUSMA financial-services framework",
       "summary": "Financial services remain part of the broader CUSMA legal and economic framework governing Canada–U.S. cross-border commerce.",
-      "url": "https://international.canada.ca/en/global-affairs/campaigns/cusma-2026-review",
+      "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/text-texte/17.aspx?lang=eng",
       "source": "Global Affairs Canada",
       "status": "Active / relevant",
       "aliases": [
@@ -544,7 +544,7 @@ window.EXPLORER_INVENTORY={
       "year": 2022,
       "title": "Advanced computing and semiconductor export controls",
       "summary": "BIS controls restrict specified advanced-computing and semiconductor technology associated with China-related military and security concerns.",
-      "url": "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items",
+      "url": "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples",
       "source": "Bureau of Industry and Security",
       "status": "Active / relevant",
       "aliases": [
@@ -561,7 +561,7 @@ window.EXPLORER_INVENTORY={
       "year": 2024,
       "title": "Section 301 EV and battery tariff escalation",
       "summary": "USTR’s four-year review produced strategically targeted tariff increases covering Chinese EVs and battery-related products.",
-      "url": "https://ustr.gov/issue-areas/enforcement/section-301-investigations/section-301-china-four-year-review",
+      "url": "https://ustr.gov/trade-topics/enforcement/section-301-investigations/section-301-china-technology-transfer/china-section-301-tariff-actions-and-exclusion-process/four-year-review",
       "source": "USTR",
       "status": "Active / relevant",
       "aliases": [

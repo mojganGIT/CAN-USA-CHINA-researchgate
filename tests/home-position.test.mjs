@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import {buildHomePosition} from '../scripts/build-home-position.mjs';
+import Daily from '../app/daily-briefing.js';
 import I18n from '../app/i18n.js';
 const read=name=>fs.readFileSync(new URL('../'+name,import.meta.url),'utf8');
 const evidence=JSON.parse(read('app/evidence-records.json')),stats=JSON.parse(read('app/regional-statistics.json'));
@@ -68,7 +69,7 @@ function findingFixture(){
  }))};
 }
 
-test('the opening finding uses unrounded matched months and a world denominator, and stays dated after later releases',()=>{
+test('the daily export finding uses unrounded matched months and a world denominator, and stays dated after later releases',()=>{
  const input=findingFixture(),build=()=>buildHomePosition(evidence,input).exportFinding;
  const f=build();
  assert.equal(f.china.change,9447434000);assert.equal(f.energy.change,5190936000);assert.equal(f.otherChange,4256498000);
@@ -82,29 +83,34 @@ test('the opening finding uses unrounded matched months and a world denominator,
  input.series[1].points.splice(3,1);assert.equal(build(),null);
 });
 
-test('the opening chart loads independently of the map and exposes amounts, shares, sources and translations',async()=>{
- const overview=buildHomePosition(evidence,findingFixture());
+test('Home links to the daily finding and shows trade coverage before the map has loaded',async()=>{
+ const overview={...data,statistics:{...data.statistics,period:{year:2026,month:9},retrievedAt:'2026-12-01T15:03:48Z'}};
  let finishMap;const slowMap=new Promise(resolve=>{finishMap=resolve;});
  const r=runtime(async url=>({ok:true,json:async()=>url==='home-position.json'?overview:slowMap}));
- const ready=r.api.mount();
- await new Promise(resolve=>setImmediate(resolve));
- const lead=r.node('home-export-finding').innerHTML;
- for(const snippet of ['Alberta energy accounted for 55%','C$9.45 billion','C$5.19 billion','C$4.26 billion','C$13.49 billion','73.3% to 68.0%','5.19 ÷ 9.45 ≈ 55%','January–September 2025','January–September 2026','v1567090503','current Canadian dollars','layer=trade',overview.statistics.sourceURL])assert(lead.includes(snippet),snippet);
- assert(lead.includes('finding-bar'));assert(lead.includes('All other Canadian exports to China'));
- for(const [language,locale,expected] of [['fr','fr-CA','Les produits énergétiques de l’Alberta'],['zh-Hans','zh-CN','加拿大本国产货物对华出口增量']]){
-  r.window.DashboardI18n={locale,t:key=>I18n.t(key,language)};r.events['dashboard-language-changed']();
-  assert(r.node('home-export-finding').innerHTML.includes(expected));
- }
+ const ready=r.api.mount();await new Promise(resolve=>setImmediate(resolve));
+ const coverage=()=>r.node('home-trade-coverage').innerHTML;
+ assert.match(coverage(),/Data through September 2026/);assert.match(coverage(),/Statistics retrieved Dec 1, 2026/);
+ assert(coverage().includes('#daily-updates?section=export-finding'));assert(!coverage().includes('finding-chart'));
+ r.window.DashboardI18n={locale:'fr-CA',t:key=>I18n.t(key,'fr')};r.events['dashboard-language-changed']();
+ assert(coverage().includes('septembre 2026'));assert(coverage().includes('bulletin quotidien'));
  finishMap(geometry);await ready;
 });
 
-test('offsetting declines and zero net growth cannot create a misleading stacked contribution chart',async()=>{
+function dailyPanel(tradeData,language='en'){
+ const model=Daily.buildBriefing({tradeData});
+ return Daily.renderBriefing(model,{},language).match(/<section [^>]*id="daily-export-finding"[^>]*>([\s\S]*?)<\/section>/)[1];
+}
+test('Daily Update independently renders the source series, comparison, labels and translations',()=>{
+ const input=findingFixture(),html=dailyPanel(input);
+ for(const snippet of ['Alberta energy accounted for 55%','C$9.45 billion','C$5.19 billion','C$4.26 billion','C$13.49 billion','73.3% to 68.0%','5.19 ÷ 9.45 ≈ 55%','January–September 2025','January–September 2026','v1567090503','current Canadian dollars','layer=trade','pid=1210017501','data-daily-detail="export-finding-series"','finding-bar','All other Canadian exports to China'])assert(html.includes(snippet),snippet);
+ for(const [language,expected] of [['fr','Les produits énergétiques de l’Alberta'],['zh-Hans','加拿大本国产货物对华出口增量']])assert(dailyPanel(input,language).includes(expected));
+ assert.match(dailyPanel(undefined),/series are unavailable/);
+});
+test('offsetting declines and zero net growth cannot create a misleading stacked contribution chart',()=>{
  const input=findingFixture(),china=input.series[0];
  for(const growth of [1,0,-1]){
   china.points[9].value=china.points[0].value+growth;
-  const overview=buildHomePosition(evidence,input),r=runtime(async url=>({ok:true,json:async()=>url==='home-position.json'?overview:geometry}));
-  await r.api.mount();
-  const html=r.api.findingHTML();
+  const html=dailyPanel(input);
   assert(!html.includes('finding-bar'));assert(!html.includes('Contribution calculation'));assert(!html.includes('accounted for'));
   assert(html.includes('All other Canadian exports to China'));assert(!/Infinity|NaN/.test(html));
  }

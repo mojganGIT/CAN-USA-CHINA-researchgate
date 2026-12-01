@@ -1,4 +1,8 @@
 (function(g){const data={
+ "Alberta energy and Canada’s export growth to China — view the finding and calculation in Daily Update":["Énergie de l’Alberta et hausse des exportations canadiennes vers la Chine — voir le constat et le calcul dans le bulletin quotidien", "阿尔伯塔省能源与加拿大对华出口增长：在每日简报中查看分析和计算"],
+ "Domestic merchandise exports":["Exportations de marchandises d’origine nationale", "本国产货物出口"],
+ "Data through":["Données jusqu’en", "数据截至"],
+ "Loading…":["Chargement…", "正在加载…"],
  "Policy briefing note":["Note de breffage","政策简报"],
  "January–September 2026 compared with January–September 2025":["Janvier à septembre 2026 par rapport à janvier à septembre 2025","2026年1月至9月与2025年同期相比"],
  "Canada’s domestic merchandise exports":["Exportations canadiennes de marchandises d’origine nationale","加拿大本国产货物出口"],

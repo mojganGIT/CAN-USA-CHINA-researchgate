@@ -38,7 +38,24 @@
   const s=snapshot(data,state,regions),partner=state.relationship==='Canada-China'?'China':'United States',p=s.partners.find(p=>p.partner===partner);
   return {share:s.unsupported?null:p.share,partner,snapshot:s};
  }
- const api={groups,amount,total,ratio,change,snapshot,exposure};
+// The featured finding compares two fixed nine-month windows, even after later releases.
+function featuredExports(statistics){
+ if(statistics?.mappingVersion!==2||!Array.isArray(statistics.series))return null;
+ const year=2026,month=9;
+ function amounts(region,topic,partner){
+  const series=statistics.series.find(s=>s.region===region&&s.topic===topic&&s.partner===partner);
+  const prior=total(series,year-1,month),current=total(series,year,month);
+  if(![prior,current].every(value=>Number.isFinite(value)&&value>=0))return null;
+  return {prior,current,change:current-prior,vectorId:series.vectorId};
+ }
+ const china=amounts('Canada','all','China'),energy=amounts('Alberta','energy','China');
+ if(!china||!energy||energy.current>china.current||energy.prior>china.prior)return null;
+ const us=amounts('Canada','all','United States'),world=amounts('Canada','all','All countries');
+ const share=key=>us&&world&&us[key]<=world[key]?ratio(us[key],world[key]):null;
+ return {year,month,china,energy,otherChange:china.change-energy.change,
+  contribution:ratio(energy.change,china.change),us,world,usPriorShare:share('prior'),usCurrentShare:share('current')};
+}
+ const api={featuredExports,groups,amount,total,ratio,change,snapshot,exposure};
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  if(global)global.RegionalTradeModel=api;
 })(typeof window==='undefined'?null:window);
