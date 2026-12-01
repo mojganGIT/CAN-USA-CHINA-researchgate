@@ -143,7 +143,7 @@
   const R=g.PolicyResearchRegister;
   const field=(label,copy)=>'<div><dt>'+E(label)+'</dt><dd>'+E(copy)+'</dd></div>';
   const sources=r.sources.map(s=>'<li><a href="'+E(s.url)+'" target="_blank" rel="noopener noreferrer">'+E(labels.open)+' · '+E(s.publisher)+' <span aria-hidden="true">↗</span></a></li>').join('');
-  return '<details class="guide-source" data-guide-source="'+E(r.id)+'"><summary><span class="guide-source-meta"><time datetime="'+E(r.date)+'">'+E(r.date)+'</time> · '+E(rels[r.relationship])+' · '+E(R.labels[r.kind])+'</span><strong>'+E(r.title)+'</strong></summary><div class="guide-source-body"><dl class="guide-source-facts">'+field(labels.changed,r.changed)+field(labels.why,r.canada)+field(labels.limit,r.limit)+'</dl><p class="guide-source-meta">'+E(labels.checked)+': '+E(R.reviewedAt)+(r.period?' · '+E(labels.period)+': '+E(r.period):'')+(r.through?' · '+E(labels.expiry)+': '+E(r.through):'')+'</p><ul>'+sources+'</ul></div></details>';
+  return '<details class="guide-source" data-guide-source="'+E(r.id)+'"><summary><span class="guide-source-meta"><time datetime="'+E(r.date)+'">'+E(r.date)+'</time> · '+E(rels[r.relationship])+' · '+E(R.labels[r.kind])+'</span><strong>'+E(r.title)+'</strong></summary><div class="guide-source-body"><dl class="guide-source-facts">'+field(labels.changed,r.changed)+field(labels.why,r.canada)+field(labels.limit,r.limit)+'</dl><p class="guide-source-meta">'+E(labels.checked)+': '+E(R.reviewedAt)+(r.period?' · '+E(labels.period)+': '+E(r.period):'')+(r.through?' · '+E(labels.expiry)+': '+E(r.through):'')+'</p><ul>'+sources+'</ul>'+(r.caseStudy?'<p>'+link(r.caseStudy.route,r.caseStudy.title)+'</p>':'')+'</div></details>';
  }
  function search(query){
   if(!g?.PolicyResearchRegister)return [];
@@ -152,6 +152,7 @@
   if(!candidates.length)return [];
   return g.PolicyResearchRegister.records.filter(r=>{
    const fields=[r.title,r.changed,r.canada,r.limit,r.date,r.period,r.through,r.kind,rels[r.relationship],...r.topics,...r.sources.map(s=>s.publisher)];
+   if(r.caseStudy)fields.push(r.caseStudy.title,...r.caseStudy.sections.map(section=>section.body));
    const haystack=normalize(fields.flatMap(x=>[x,...(g.PolicyResearchRegister.translations[x]||[])]).join(' '));
    return candidates.some(words=>words.every(word=>haystack.includes(word)));
   });

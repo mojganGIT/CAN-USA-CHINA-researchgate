@@ -331,8 +331,42 @@
       "NB",
       "NS",
       "PE",
-      "NL"
+      "NL",
+      "QC"
     ],
+    "caseStudy": {
+      route:'pork-seafood-brief',
+      reviewedAt:'2026-12-01',
+      title:S('What should Canadian trade officials verify before China’s January 1 tariff change?','Que doivent vérifier les responsables canadiens du commerce avant le changement tarifaire chinois du 1er janvier?','在中国1月1日调整关税之前，加拿大贸易官员应核实什么？'),
+      sections:[
+        {
+          heading:S('What changes','Ce qui change','政策变化'),
+          body:S('On November 17, Canada and China announced that China would suspend its additional 25% tariff from January 1, 2027 through December 31, 2028 on most Canadian frozen pork cuts and selected seafood. The seafood list covers Greenland halibut, sea cucumber, certain molluscs such as geoduck, and certain frozen cold-water shrimp and prawns, including Pacific spot prawns. The announcement does not identify each eligible pork cut.',
+            'Le 17 novembre, le Canada et la Chine ont annoncé que la Chine suspendrait son droit additionnel de 25 % du 1er janvier 2027 au 31 décembre 2028 sur la plupart des coupes de porc canadien congelé et certains produits de la mer. Sont visés le flétan du Groenland, le concombre de mer, certains mollusques comme la panope et certaines crevettes d’eau froide congelées, dont la crevette tachetée du Pacifique. L’annonce ne précise pas toutes les coupes de porc admissibles.',
+            '11月17日，加中双方宣布，中国将于2027年1月1日至2028年12月31日暂停对加拿大大部分冷冻分割猪肉和特定水产品加征25%的关税。水产品包括格陵兰比目鱼、海参、象拔蚌等部分软体动物，以及包括太平洋斑点虾在内的部分冷冻冷水虾。公告没有逐项列出符合条件的猪肉部位。'),
+          citations:['Prime Minister of Canada','Global Affairs Canada','China’s Ministry of Commerce']
+        },
+        {
+          heading:S('Who is affected','Qui est concerné','涉及哪些出口商'),
+          body:S('Include Quebec pork processors in outreach. Quebec exported C$142.6 million in fresh and frozen pork to China in 2025. Ottawa’s C$116 million covers a narrower group of frozen cuts exported to China from all of Canada in 2024. The different products, geographies and years preclude using these figures to estimate Quebec’s share of relief.',
+            'Associez les transformateurs de porc du Québec aux communications. En 2025, le Québec a exporté vers la Chine pour 142,6 millions de dollars canadiens de porc frais et congelé. Le chiffre fédéral de 116 millions porte sur un groupe plus restreint de coupes congelées exportées vers la Chine par l’ensemble du Canada en 2024. Les produits, les territoires et les années diffèrent, ce qui empêche d’en déduire la part québécoise de l’allégement.',
+            '应把魁北克省猪肉加工商纳入联络范围。2025年该省向中国出口了1.426亿加元的新鲜及冷冻猪肉。联邦政府所列的1.16亿加元则是2024年加拿大全国对华出口的较窄一组冷冻分割猪肉。产品、地域和年份均不同，不能据此估算魁北克省可获减免的份额。'),
+          citations:['Institut de la statistique du Québec','Global Affairs Canada']
+        },
+        {
+          heading:S('What officials should verify','Ce que les responsables doivent vérifier','官员应核实的事项'),
+          body:S('As of December 1, we could not verify Chinese customs instructions for the January change. Global Affairs Canada and Canada’s mission in China should obtain the implementing notice and match cuts and species to Chinese tariff lines. Does the new list include frozen bone-in hams and shoulders under the 2025 code 02032200? What proof of origin is required, and which date governs goods already in transit? Provincial officials can then circulate a dated guide to eligible products and documents. After January 1, ask importers for a cleared declaration showing the duty actually charged.',
+            'Au 1er décembre, nous n’avons pu vérifier les instructions douanières chinoises applicables en janvier. Affaires mondiales Canada et la mission canadienne en Chine devraient obtenir l’avis d’application et associer coupes et espèces aux lignes tarifaires chinoises. La nouvelle liste comprend-elle les jambons et épaules congelés non désossés du code 02032200 de 2025? Quelle preuve d’origine faut-il et quelle date régit les marchandises en transit? Les provinces pourront alors diffuser un guide daté des produits et documents admissibles. Après le 1er janvier, demandez aux importateurs une déclaration dédouanée précisant le droit perçu.',
+            '截至12月1日，尚未核实适用于1月调整的中国海关执行指引。加拿大全球事务部及加拿大驻华使团应取得实施公告，逐一核对猪肉部位、水产品种及中国税则号列。新清单是否包括2025年税号02032200项下的冷冻带骨猪腿和肩肉？需要何种原产地证明？在途货物按哪一天认定？各省可随后向出口商发送注明日期的产品和单证指南。1月1日后，应向进口商索取已放行的报关单，核实实际征收的税款。'),
+          citations:['China’s original 2025 surcharge schedule, Annex 2']
+        }
+      ],
+      sources:[
+        {publisher:S('China’s Ministry of Commerce','Ministère chinois du Commerce','中国商务部'),publicationDate:'2026-11-17',url:'https://www.mofcom.gov.cn/syxwfb/art/2026/art_c8ce9cef3ba74b6db1fb4fa5e0933d20.html'},
+        {publisher:'Institut de la statistique du Québec',modifiedDate:'2026-03-30',url:'https://statistique.quebec.ca/fr/produit/tableau/produits-exportes-vers-dix-principaux-partenaires-quebec-2025'},
+        {publisher:S('China’s original 2025 surcharge schedule, Annex 2','Barème chinois de la surtaxe initiale de 2025, annexe 2','中国2025年原加征关税清单，附件2'),publicationDate:'2025-03-08',url:'https://gss.mof.gov.cn/gzdt/zhengcefabu/202503/P020250307655143750763.pdf#page=2'}
+      ]
+    },
     "through": "2028-12-31",
     "announcedDeadlines": [
       {

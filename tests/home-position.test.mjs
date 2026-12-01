@@ -54,3 +54,58 @@ test('late overview loads cannot replace another tab, and labels retain French a
  for(const lang of ['fr','zh-Hans'])for(const text of ['Canada’s Strategic Position at a Glance','Trade Dependence and Diversification','Eight Sector Assessments','Provincial Exposure'])assert.notEqual(I18n.t(text,lang),text);
  const workflow=read('.github/workflows/azure-static-web-apps-ambitious-field-09c66cd10.yml');assert(workflow.indexOf('node scripts/build-home-position.mjs')<workflow.indexOf('name: Build And Deploy'));
 });
+
+function findingFixture(){
+ const rows=[
+  ['Canada','all','China',1567083282,23473702,32921136],
+  ['Alberta','energy','China',1567090503,3753972,8944908],
+  ['Canada','all','United States',1567083281,392271318,405758426],
+  ['Canada','all','All countries',1567083280,535269739,596864815]
+ ];
+ return {mappingVersion:2,series:rows.map(([region,topic,partner,vectorId,prior,current])=>({
+  region,topic,partner,vectorId,points:[prior,current].flatMap((total,i)=>
+   Array.from({length:9},(_,m)=>({period:`${2025+i}-${String(m+1).padStart(2,'0')}-01`,value:m===0?total-8:1,scalarFactorCode:3,securityLevelCode:0,statusCode:0})))
+ }))};
+}
+
+test('the opening finding uses unrounded matched months and a world denominator, and stays dated after later releases',()=>{
+ const input=findingFixture(),build=()=>buildHomePosition(evidence,input).exportFinding;
+ const f=build();
+ assert.equal(f.china.change,9447434000);assert.equal(f.energy.change,5190936000);assert.equal(f.otherChange,4256498000);
+ assert.equal(f.energy.change+f.otherChange,f.china.change);assert.equal(f.contribution,5190936000/9447434000*100);
+ assert.equal(f.us.change,13487108000);assert.equal(f.usPriorShare.toFixed(1),'73.3');assert.equal(f.usCurrentShare.toFixed(1),'68.0');
+ input.series[0].points.push({...input.series[0].points[0],period:'2026-10-01',value:99999999});
+ assert.deepEqual(build(),f);
+ input.series[1].points[9].value+=10;
+ assert.equal(build().energy.change,f.energy.change+10000);assert.equal(build().otherChange,f.otherChange-10000);
+ input.series[3].points[0].securityLevelCode=1;assert.equal(build().usPriorShare,null);assert.equal(build().us.change,f.us.change);
+ input.series[1].points.splice(3,1);assert.equal(build(),null);
+});
+
+test('the opening chart loads independently of the map and exposes amounts, shares, sources and translations',async()=>{
+ const overview=buildHomePosition(evidence,findingFixture());
+ let finishMap;const slowMap=new Promise(resolve=>{finishMap=resolve;});
+ const r=runtime(async url=>({ok:true,json:async()=>url==='home-position.json'?overview:slowMap}));
+ const ready=r.api.mount();
+ await new Promise(resolve=>setImmediate(resolve));
+ const lead=r.node('home-export-finding').innerHTML;
+ for(const snippet of ['Alberta energy accounted for 55%','C$9.45 billion','C$5.19 billion','C$4.26 billion','C$13.49 billion','73.3% to 68.0%','5.19 ÷ 9.45 ≈ 55%','January–September 2025','January–September 2026','v1567090503','current Canadian dollars','layer=trade',overview.statistics.sourceURL])assert(lead.includes(snippet),snippet);
+ assert(lead.includes('finding-bar'));assert(lead.includes('All other Canadian exports to China'));
+ for(const [language,locale,expected] of [['fr','fr-CA','Les produits énergétiques de l’Alberta'],['zh-Hans','zh-CN','加拿大本国产货物对华出口增量']]){
+  r.window.DashboardI18n={locale,t:key=>I18n.t(key,language)};r.events['dashboard-language-changed']();
+  assert(r.node('home-export-finding').innerHTML.includes(expected));
+ }
+ finishMap(geometry);await ready;
+});
+
+test('offsetting declines and zero net growth cannot create a misleading stacked contribution chart',async()=>{
+ const input=findingFixture(),china=input.series[0];
+ for(const growth of [1,0,-1]){
+  china.points[9].value=china.points[0].value+growth;
+  const overview=buildHomePosition(evidence,input),r=runtime(async url=>({ok:true,json:async()=>url==='home-position.json'?overview:geometry}));
+  await r.api.mount();
+  const html=r.api.findingHTML();
+  assert(!html.includes('finding-bar'));assert(!html.includes('Contribution calculation'));assert(!html.includes('accounted for'));
+  assert(html.includes('All other Canadian exports to China'));assert(!/Infinity|NaN/.test(html));
+ }
+});

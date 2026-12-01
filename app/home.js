@@ -65,7 +65,24 @@
  function refreshHomeWeekly(){if(routeId()!=='home')return;const el=document.getElementById('hub-weekly');if(!el)return;const open=el.querySelector('details')?.open;el.innerHTML=homeWeeklyHTML();if(open){const detail=el.querySelector('details');if(detail)detail.open=true;}window.DashboardI18n?.translateTree(el);}
  let homeWeeklyPromise=null;
  function loadHomeWeekly(){if(homeWeeklyPromise||!window.WeeklyUpdates?.loadDigest)return homeWeeklyPromise;return homeWeeklyPromise=Promise.resolve().then(()=>window.WeeklyUpdates.loadDigest()).catch(()=>null).then(refreshHomeWeekly).finally(()=>{homeWeeklyPromise=null;});}
- function homeHTML(){return `<div class="wrap hub-home hub-landing"><section class="hub-welcome" aria-labelledby="hub-home-title"><p class="hub-eyebrow">CANADA · UNITED STATES · CHINA</p><h2 id="hub-home-title">Explore Canada’s policy choices.</h2><p>When trade rules change, Canada’s choices change with them. Follow the evidence from national trends to provincial exposure, then compare the U.S. and China.</p><div class="hub-actions"><a href="#daily-updates" data-hub="daily-updates" class="hub-primary">Open Daily Update →</a><a href="#weekly-updates?view=briefing" data-hub="weekly-updates?view=briefing" class="hub-secondary">Read the weekly brief →</a></div></section>${homeExecutiveHTML()}<section id="hub-weekly" class="hub-front-weekly" aria-labelledby="hub-weekly-title">${homeWeeklyHTML()}</section>${homeVisualHTML()}<section id="hub-latest" class="hub-update-preview" aria-labelledby="hub-updates-title">${homeLatestHTML()}</section><div class="hub-monitor-strip" id="hub-live-status" aria-label="Daily monitoring status">${homeStatusHTML()}</div></div>`;}
+ const porkRecord=window.PolicyResearchRegister?.records.find(r=>r.id==='cc-expanded-tariff-arrangement-november-2026');
+ function caseStudyLink(){
+  const note=porkRecord?.caseStudy;
+  return note?`<aside class="home-case-link"><strong>Policy briefing note</strong> <a href="#${E(note.route)}" data-hub="${E(note.route)}">${E(note.title)}</a></aside>`:'';
+ }
+ function caseStudyHTML(){
+  const note=porkRecord.caseStudy;
+  const sources=[...porkRecord.sources,...note.sources];
+  const paragraphs=note.sections.map(({heading,body,citations})=>{
+   const links=citations.map(name=>{
+    const source=sources.find(s=>s.publisher===name);
+    return official(source.url,source.publisher)+' <time datetime="'+E(source.publicationDate||source.modifiedDate)+'">'+E(weeklyDate(source.publicationDate||source.modifiedDate))+'</time>';
+   });
+   return `<section><h3>${E(heading)}</h3><p>${E(body)}</p><p class="case-sources">${links.join(' · ')}</p></section>`;
+  });
+  return `<div class="wrap hub-home"><article class="hub-front-summary home-case-note"><p class="hub-eyebrow">Policy briefing note</p><h2>${E(note.title)}</h2><p class="case-review">Reviewed <time datetime="${note.reviewedAt}">${E(weeklyDate(note.reviewedAt))}</time></p>${paragraphs.join('')}<p><a href="#home" data-hub="home">Home</a></p></article></div>`;
+ }
+ function homeHTML(){return `<div class="wrap hub-home hub-landing"><section id="home-export-finding" class="home-export-finding" aria-labelledby="home-finding-title" data-no-translate>${window.HomePosition.findingHTML()}</section>${caseStudyLink()}<section class="hub-welcome" aria-labelledby="hub-home-title"><p class="hub-eyebrow">CANADA · UNITED STATES · CHINA</p><h2 id="hub-home-title">Explore Canada’s policy choices.</h2><p>When trade rules change, Canada’s choices change with them. Follow the evidence from national trends to provincial exposure, then compare the U.S. and China.</p><div class="hub-actions"><a href="#daily-updates" data-hub="daily-updates" class="hub-primary">Open Daily Update →</a><a href="#weekly-updates?view=briefing" data-hub="weekly-updates?view=briefing" class="hub-secondary">Read the weekly brief →</a></div></section>${homeExecutiveHTML()}<section id="hub-weekly" class="hub-front-weekly" aria-labelledby="hub-weekly-title">${homeWeeklyHTML()}</section>${homeVisualHTML()}<section id="hub-latest" class="hub-update-preview" aria-labelledby="hub-updates-title">${homeLatestHTML()}</section><div class="hub-monitor-strip" id="hub-live-status" aria-label="Daily monitoring status">${homeStatusHTML()}</div></div>`;}
 
  function topicsHTML(standalone=true){return `${standalone?'<div class="wrap hub-home">':''}<section aria-labelledby="hub-topics-title"><div class="hub-section-heading"><div><p class="hub-eyebrow">COMPARE TOPICS</p><h3 id="hub-topics-title">Eight ways to examine the relationship.</h3></div></div><div class="hub-topics-grid">${C.topics.map((t,i)=>{const target='compare-topics?'+new URLSearchParams({topic:t.id});return `<a href="#${target}" data-hub="${target}" class="hub-topic"><span class="hub-topic-number">${String(i+1).padStart(2,'0')}</span><div><h4>${E(t.name)}</h4><p>${t.issues.map(x=>E(x.title)).join(' · ')}</p></div><span aria-hidden="true">→</span></a>`;}).join('')}</div></section>${standalone?'</div>':''}`;}
  function earlierSummaryPage(){root.innerHTML=`<div class="wrap hub-home"><div class="hub-page-heading"><p class="hub-eyebrow">BRIEFING OVERVIEW</p><h2>Executive summary</h2><p>The dated assessment and the live daily brief are shown separately so that newly indexed sources do not silently rewrite reviewed analysis.</p></div><section id="hub-latest" class="hub-latest" aria-label="Daily briefing developments">${latestHTML(feed(),5)}</section><div class="hub-core-note">Curated assessment · ${E(D.scope)}</div>${window.LegacyPolicy.summary()}</div>`;}
@@ -75,7 +92,7 @@
  function routeId(){const id=location.hash.slice(1).split('?')[0];return id||'home';}
  function weeklyBriefingActive(){return routeId()==='weekly-updates'&&new URLSearchParams(location.hash.split('?')[1]||'').get('view')==='briefing';}
  function updateTitle(){
-  const title=weeklyBriefingActive()?'Weekly policy briefing':tabs.find(t=>t[0]===routeId())?.[1]||'Policy Research';
+  const title=routeId()===porkRecord?.caseStudy?.route?porkRecord.caseStudy.title:weeklyBriefingActive()?'Weekly policy briefing':tabs.find(t=>t[0]===routeId())?.[1]||'Policy Research';
   document.title=routeId()==='home'?'Policy Intelligence Dashboard':'Policy Intelligence Dashboard | '+(window.DashboardI18n?.t(title)||title);
  }
  function updateNavigationOffset(){
@@ -173,6 +190,7 @@
   if(BM.pairs[id])window.BilateralHub.show(id);
   else {window.BilateralHub?.clear();
   if(id==='home')root.innerHTML=homeHTML();
+  else if(id===porkRecord?.caseStudy?.route)root.innerHTML=caseStudyHTML();
   else if(homeMenu.some(([key])=>key===id))root.innerHTML=guide.page(id,C);
   else if(id==='findings-trends')insightsPage();
   else if(id==='executive-summary')summaryPage();
