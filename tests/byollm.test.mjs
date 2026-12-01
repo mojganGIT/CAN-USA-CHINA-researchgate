@@ -59,6 +59,24 @@ test('a provider sending an empty success response produces an actionable API er
  assert.equal(result.status,502);assert.match(result.jsonBody.error,/provider returned an incomplete reply/);
 });
 
+test('customer briefings distinguish upstream authentication, permissions and model access without reflecting provider text',async()=>{
+ const cases=[
+  [401,{code:'invalid_api_key'},/rejected this API key/],[401,null,/could not authenticate/],
+  [403,{type:'permission_error'},/denied permission/],[403,{code:'unsupported_country_region_territory'},/location restriction/],
+  [401,{code:'ip_not_authorized'},/IP restrictions/],[403,{code:'insufficient_permissions'},/denied permission/],
+  [404,{code:'model_not_found'},/access to this model/],[429,{code:'insufficient_quota'},/insufficient API quota/]
+ ];
+ for(const [status,err,message] of cases){
+  const provider=err?.type==='permission_error'?'anthropic':'openai';
+  const result=await answerCustomer({...example,provider},{inventory,fetchImpl:async()=>err?Response.json({error:{...err,message:example.apiKey}},{status}):new Response(example.apiKey,{status})});
+  assert.equal(result.status,502);assert.equal(result.jsonBody.provider,provider);assert.equal(result.jsonBody.providerStatus,status);
+  assert.match(result.jsonBody.error,message);assert(!JSON.stringify(result).includes(example.apiKey));
+ }
+ let contacted=false;
+ const wrong=await answerCustomer({...example,apiKey:'proj_demo_identifier'},{inventory,fetchImpl:async()=>{contacted=true;}});
+ assert.match(wrong.jsonBody.error,/project ID/);assert.equal(contacted,false);
+});
+
 test('the signed-in form handles empty gateway replies, session errors, project IDs and a cited success',async()=>{
  const nodes=new Map(),listeners=new Map(),events=new Map();
  const node=id=>{
@@ -91,6 +109,7 @@ test('the signed-in form handles empty gateway replies, session errors, project 
  }
  assert.match(await submit({type:'opaqueredirect',status:0}),/sign in again/);
  assert.equal(await submit(Response.json({error:'Provider rate or spending limit reached.'},{status:502})),'Provider rate or spending limit reached.');
+ assert.equal(await submit(Response.json({error:'Check the key.',provider:'openai',providerStatus:401},{status:502})),'OpenAI HTTP 401 · Check the key.');
  assert.match(await submit(Response.json({answer:'Source [r1]',sources:inventory.records,warning:'Check the source.'})),/Briefing generated/);
  assert.match(node('#byo-answer').innerHTML,/Source \[r1\]/);
 });

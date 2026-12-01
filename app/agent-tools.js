@@ -14,7 +14,12 @@
   let data;
   try{data=await response.json();}catch(error){if(error.name!=='SyntaxError')throw error;}
   if(!response.ok){
-   if(typeof data?.error==='string'&&data.error.trim())throw new Error(data.error);
+   if(typeof data?.error==='string'&&data.error.trim()){
+    const upstream=data.providerStatus;
+    const name=data.provider==='openai'?'OpenAI':data.provider==='anthropic'?'Anthropic':'';
+    const prefix=name&&Number.isInteger(upstream)&&upstream>=400&&upstream<=599?name+' HTTP '+upstream+' · ':'';
+    throw new Error(prefix+data.error);
+   }
    const message=status===401?'Refresh the dashboard and sign in again, then submit your question.':
     status===403?'Access was denied. Sign in on the dashboard and try again.':
     status===504?'The briefing service timed out. Try again in a moment.':
