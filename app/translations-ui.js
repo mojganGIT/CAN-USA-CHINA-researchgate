@@ -8540,5 +8540,6 @@
 "Each commodity panel retains its original physical units; the series are not added together.":["Chaque panneau conserve ses unités physiques originales; les séries ne sont pas additionnées.", "各商品分图保留其原始实物单位；不同序列不相加。"],
 "This is a dated 2025 meeting recording. It is not footage of a later meeting or proof that an agreement took effect. Playback waits for Play.":["Cet enregistrement date de 2025. Il ne montre pas une rencontre ultérieure et ne prouve pas l’entrée en vigueur d’un accord. La lecture attend le bouton Lecture.", "这是注明日期的2025年会晤录像，并非后续会议画面或协议生效的证明。点击播放后才开始。"],
 "This is a Canadian domestic policy briefing, not a U.S.–Canada leaders’ meeting. Announced funding and projected jobs are separate from delivered spending and measured employment. Playback waits for Play.":["Il s’agit d’un point de presse canadien sur la politique intérieure. Les financements annoncés et emplois projetés sont distincts des dépenses réalisées et emplois mesurés. La lecture attend le bouton Lecture.", "这是加拿大国内政策简报，并非美加领导人会晤。宣布的资金及预期就业与已交付支出及已测量就业分别标注。点击播放后才开始。"]
+,"Historical source visual":["Visuel historique de la source","来源历史图表"]
 };if(typeof module!=="undefined"&&module.exports)module.exports=data;if(g)g.POLICY_TRANSLATIONS_UI=data;})(typeof window==="undefined"?null:window);
 

@@ -7,6 +7,8 @@
  const RM=common?require('./regional-trade-model.js'):null;
  const N=common?require('./policy-narrative.js'):global.PolicyNarrative;
  const V=common?require('./source-media.js'):global.SourceMedia;
+ const Energy=common?require('./energy-trade.js'):global.EnergyTrade;
+ const historicalEnergy=['eia-canada-energy-value-2025','eia-canada-energy-volumes-2025'];
  const timeZone = 'America/Toronto';
  const visitKey = 'policy-dashboard-daily-visit';
  const calendar = new Intl.DateTimeFormat('en-CA', {
@@ -147,7 +149,7 @@
   });
  }
 
- function buildBriefing({feed = {}, register, range = 'today', previousVisit, filters = {}, now = Date.now(),history,tradeData,framework=F}) {
+ function buildBriefing({feed = {}, register, range = 'today', previousVisit, filters = {}, now = Date.now(),history,tradeData,energyData,framework=F}) {
   const today = dayKey(now);
   const visitTime = timestamp(previousVisit?.at);
   const since = range === 'since' && visitTime < now;
@@ -187,7 +189,7 @@
   return {
    today, range, start, firstVisit, previousVisit: since ? previousVisit.at : null,filters:selected,
    featured, latest, instruments, stale:!freshness,framework,
-   comparison:I.compare(history,today,selected),trade:I.trade(tradeData,selected,RM||global?.RegionalTradeModel),
+   comparison:I.compare(history,today,selected),trade:I.trade(tradeData,selected,RM||global?.RegionalTradeModel),energy:Energy?.snapshot(energyData,{now}),
    sectorRows:Object.entries(topics).map(([topic,name])=>({topic,name,events:events.filter(e=>e.record.topics?.includes(topic)),fresh:featured.filter(e=>e.record.topics?.includes(topic))})),
    earlier: [...new Map(events.filter(event=>event.day<start).sort((a,b)=>b.day.localeCompare(a.day)).map(e=>[e.record.id,e])).values()].slice(0,8),
    groups, scanCount, next:nextDates({records:(register?.records||[]).filter(r=>matches({record:r}))},today)
@@ -259,7 +261,7 @@
    <p class="daily-memo-status"><span class="daily-tag" data-stage="${escape(proof.stage.id)}">${escape(proof.stage.label)}</span><span>Evidence confidence: ${escape(proof.observationConfidence)}</span></p>
    <p class="daily-meta">${record.reviewState?'Official source · analyst review pending':record.kind==='analysis'?'Reviewed research source':'Reviewed primary source'} · ${escape(proof.attribution)}</p>
    ${proof.changed?`<p class="daily-stale">${escape(proof.confidenceReason)}</p>`:''}
-   ${recordMemo(record,feed)}${V?.recordHTML(record,{},feed,{keyPrefix:'daily-'+key})||''}
+   ${recordMemo(record,feed)}${V?.recordHTML(record,{},feed,{keyPrefix:'daily-'+key,historicalIds:historicalEnergy})||''}
    <p class="daily-actions">${officialLink(sources[0].url, 'Open original source')}
     ${mapLink(record, 'Explore on the Canada map')}</p>
    <details class="daily-detail" data-daily-detail="${escape(`evidence-${key}`)}">
@@ -438,7 +440,8 @@
  function sectorPanel(model,language,feed={}){
   return `<section class="daily-section" id="daily-sectors" aria-labelledby="daily-sectors-title"><h3 id="daily-sectors-title">Sector updates</h3><p class="daily-meta">All eight categories use the same evidence register. A report may concern several sectors; record counts are not additive economic effects.</p>
    <div class="daily-sector-grid">${model.sectorRows.map(row=>{const latest=[...row.events].sort((a,b)=>b.record.date.localeCompare(a.record.date))[0];return `<article class="daily-sector"><h4>${escape(model.framework?.sectors[row.topic]?.name||row.name)}</h4><p class="daily-tag">${row.fresh.length?'Evidence in selected window':'Retained context'}</p>${latest?`<p>${officialLink(latest.record.sources[0].url,latest.record.title)}</p><p class="daily-meta">${formatDate(latest.record.date,language)} · ${escape(I.stage(latest.record,model.today).label)}</p>${model.framework?.sectors[row.topic]?.overall?`<p class="daily-sector-story">${escape(model.framework.sectors[row.topic].overall)}</p><p class="daily-meta">National sector context · Reviewed: ${formatDate(model.framework.reviewedAt,language)}</p>`:''}<details class="daily-detail" data-daily-detail="sector-memo-${row.topic}"><summary>Read the latest record memo</summary>${recordMemo(latest.record)}<p>${officialLink(latest.record.sources[0].url,'Open original source')}</p></details>`:'<p>No matching dated evidence is recorded.</p>'}<button type="button" class="daily-text-button" data-daily-topic="${row.topic}">Focus this sector</button></article>`;}).join('')}</div>
-   ${tradePanel(model,language)}${V?.collection(model.filters,feed,{keyPrefix:'daily-library'})||''}
+   ${['all','Canada-USA'].includes(model.filters.relationship)&&['all','energy'].includes(model.filters.topic)?Energy?.html(model.energy,{language,view:model.energyView})||'':''}
+   ${tradePanel(model,language)}${V?.collection(model.filters,feed,{keyPrefix:'daily-library',historicalIds:historicalEnergy})||''}
   </section>`;
  }
 
@@ -538,8 +541,8 @@
  let previousVisit = null;
  let range = 'today';
  let filters = {relationship:'all',topic:'all',stage:'all',priority:'all',region:'CA',chart:'value',partner:'all'};
- let resources={history:null,tradeData:null},resourcesLoading=false,resourcesAt=0,resourcesPromise=null,renderAfterPrint=false;
- function refreshResources(){if(resourcesLoading)return resourcesPromise;if(Date.now()-resourcesAt<60000)return Promise.resolve();resourcesLoading=true;return resourcesPromise=(async()=>{const rs=await Promise.allSettled(['daily-editions.json','regional-statistics.json'].map(async path=>{const response=await fetch(path,{cache:'no-store'});if(!response.ok)throw Error();return response.json();}));resources={history:rs[0].status==='fulfilled'?rs[0].value:null,tradeData:rs[1].status==='fulfilled'?rs[1].value:null};resourcesAt=Date.now();resourcesLoading=false;render();})();}
+ let resources={history:null,tradeData:null,energyData:null},resourcesLoading=false,resourcesAt=0,resourcesPromise=null,renderAfterPrint=false,energyView='total';
+ function refreshResources(){if(resourcesLoading)return resourcesPromise;if(Date.now()-resourcesAt<60000)return Promise.resolve();resourcesLoading=true;return resourcesPromise=(async()=>{const rs=await Promise.allSettled(['daily-editions.json','regional-statistics.json','energy-trade-statistics.json'].map(async path=>{const response=await fetch(path,{cache:'no-store'});if(!response.ok)throw Error();return response.json();}));resources={history:rs[0].status==='fulfilled'?rs[0].value:null,tradeData:rs[1].status==='fulfilled'?rs[1].value:null,energyData:rs[2].status==='fulfilled'?rs[2].value:resources.energyData};resourcesAt=Date.now();resourcesLoading=false;render();})();}
  let displayedDay = '';
 
  function readVisit() {
@@ -556,6 +559,7 @@
   const now = Date.now();
   const model = buildBriefing({feed: currentFeed, register: global.PolicyResearchRegister, previousVisit, range, filters, now,...resources});
   model.activeSection=activeSection;
+  model.energyView=energyView;
   displayedDay = model.today;
   const language = global.DashboardI18n?.language || 'en';
   const open = new Set([...page.querySelectorAll('details[open][data-daily-detail]')].map(item => item.dataset.dailyDetail));
@@ -592,7 +596,7 @@
   filters = {relationship:'all',topic:'all',stage:'all',priority:'all',region:'CA',chart:'value',partner:'all'};
   root.innerHTML = '<section class="wrap daily-briefing" aria-labelledby="daily-heading"></section>';
   page = root.querySelector('.daily-briefing');
-  page.addEventListener('change',event=>{const id=event.target.dataset.dailyFilter;if(!Object.hasOwn(filters,id))return;filters[id]=event.target.value;render();page.querySelector(`[data-daily-filter="${id}"]`)?.focus({preventScroll:true});});
+  page.addEventListener('change',event=>{if(event.target.dataset.dailyEnergyView!==undefined){energyView=['total','exports','imports'].includes(event.target.value)?event.target.value:'total';render();page.querySelector('[data-daily-energy-view]')?.focus({preventScroll:true});return;}const id=event.target.dataset.dailyFilter;if(!Object.hasOwn(filters,id))return;filters[id]=event.target.value;render();page.querySelector(`[data-daily-filter="${id}"]`)?.focus({preventScroll:true});});
   page.addEventListener('click', event => {
    const jump=event.target.closest('[data-daily-jump]')?.dataset.dailyJump;
    if(jump){jumpToSection(jump);return;}

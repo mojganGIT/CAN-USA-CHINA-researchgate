@@ -34,6 +34,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Refresh the current energy-trade chart before deployment
+        env:
+          ENERGY_TRADE_REQUIRED: '1'
+        run: node monitor/refresh-energy-trade.mjs
       - name: Validate shared evidence and interaction boundaries
         run: |
           node scripts/validate-evidence.mjs

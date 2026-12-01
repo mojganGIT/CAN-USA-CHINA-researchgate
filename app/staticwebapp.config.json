@@ -4,6 +4,12 @@
   },
   "routes": [
     {
+      "route": "/energy-trade-statistics.json",
+      "headers": {
+        "cache-control": "no-store"
+      }
+    },
+    {
       "route": "/assets/source-visuals/*",
       "headers": {
         "cache-control": "no-cache"
@@ -122,4 +128,3 @@
     ]
   }
 }
-
