@@ -1,9 +1,961 @@
 {
   "schemaVersion": 1,
-  "status": "not_run",
+  "status": "success",
   "table": "12-10-0175-01",
   "sourceURL": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1210017501",
-  "retrievedAt": null,
-  "lastAttempt": null,
-  "series": []
+  "retrievedAt": "2026-12-01T01:24:51.401Z",
+  "lastAttempt": "2026-12-01T01:24:51.401Z",
+  "releaseTime": "2026-11-04T08:30",
+  "dataThrough": "2026-09-01",
+  "basis": "Canada–United States energy merchandise trade; Canadian exports are domestic exports plus re-exports, imports are from the United States. Customs basis, not seasonally adjusted, current Canadian dollars. Not inflation-adjusted and not directly comparable to EIA’s historical U.S.-dollar chart.",
+  "series": [
+    {
+      "region": "Canada",
+      "partner": "United States",
+      "commodity": "Energy products",
+      "flow": "Import",
+      "coordinate": "1.1.3.2.0.0.0.0.0.0",
+      "selection": [
+        {
+          "dimension": "Geography",
+          "member": "Canada"
+        },
+        {
+          "dimension": "Trade",
+          "member": "Import"
+        },
+        {
+          "dimension": "North American Product Classification System (NAPCS)",
+          "member": "Energy products"
+        },
+        {
+          "dimension": "Principal trading partners",
+          "member": "United States"
+        }
+      ],
+      "vectorId": 1567082962,
+      "points": [
+        {
+          "period": "2023-10-01",
+          "value": 2599278,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2023-11-01",
+          "value": 2701984,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2023-12-01",
+          "value": 2643397,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-01-01",
+          "value": 2507001,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-02-01",
+          "value": 2527373,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-03-01",
+          "value": 2880932,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-04-01",
+          "value": 2755692,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-05-01",
+          "value": 2252121,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-06-01",
+          "value": 2543245,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-07-01",
+          "value": 2432176,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-08-01",
+          "value": 2555527,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-09-01",
+          "value": 2302549,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-10-01",
+          "value": 2008222,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-11-01",
+          "value": 2384583,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-12-01",
+          "value": 2165167,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2025-01-01",
+          "value": 2471393,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-02-01",
+          "value": 2414571,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-03-01",
+          "value": 2463685,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-04-01",
+          "value": 1990739,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-05-01",
+          "value": 1753959,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-06-01",
+          "value": 2294243,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-07-01",
+          "value": 2976371,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-08-01",
+          "value": 2478282,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-09-01",
+          "value": 2402581,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-10-01",
+          "value": 2206807,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-11-01",
+          "value": 2289455,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-12-01",
+          "value": 2612014,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-01-01",
+          "value": 2371409,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-02-01",
+          "value": 3078325,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-03-01",
+          "value": 3142588,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-04-01",
+          "value": 3286426,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-05-01",
+          "value": 2927530,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-06-01",
+          "value": 3025554,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-07-01",
+          "value": 2738568,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-08-01",
+          "value": 3040430,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-09-01",
+          "value": 3054188,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        }
+      ]
+    },
+    {
+      "region": "Canada",
+      "partner": "United States",
+      "commodity": "Energy products",
+      "flow": "Domestic export",
+      "coordinate": "1.2.3.2.0.0.0.0.0.0",
+      "selection": [
+        {
+          "dimension": "Geography",
+          "member": "Canada"
+        },
+        {
+          "dimension": "Trade",
+          "member": "Domestic export"
+        },
+        {
+          "dimension": "North American Product Classification System (NAPCS)",
+          "member": "Energy products"
+        },
+        {
+          "dimension": "Principal trading partners",
+          "member": "United States"
+        }
+      ],
+      "vectorId": 1567083339,
+      "points": [
+        {
+          "period": "2023-10-01",
+          "value": 14677339,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2023-11-01",
+          "value": 15759857,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2023-12-01",
+          "value": 13372898,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-01-01",
+          "value": 15434083,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-02-01",
+          "value": 13066254,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-03-01",
+          "value": 13079128,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-04-01",
+          "value": 14267034,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-05-01",
+          "value": 14744517,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-06-01",
+          "value": 14058651,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-07-01",
+          "value": 16732525,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-08-01",
+          "value": 14273440,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-09-01",
+          "value": 13646731,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-10-01",
+          "value": 13784338,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-11-01",
+          "value": 12967609,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-12-01",
+          "value": 15651567,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2025-01-01",
+          "value": 17740667,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-02-01",
+          "value": 15471425,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-03-01",
+          "value": 13781873,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-04-01",
+          "value": 12649888,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-05-01",
+          "value": 11884716,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-06-01",
+          "value": 11313231,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-07-01",
+          "value": 13200768,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-08-01",
+          "value": 12280516,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-09-01",
+          "value": 12374530,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-10-01",
+          "value": 12220229,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-11-01",
+          "value": 11575970,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-12-01",
+          "value": 14632949,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-01-01",
+          "value": 14107669,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-02-01",
+          "value": 12278409,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-03-01",
+          "value": 13471851,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-04-01",
+          "value": 15566982,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-05-01",
+          "value": 16566941,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-06-01",
+          "value": 17401542,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-07-01",
+          "value": 16324193,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-08-01",
+          "value": 16883671,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-09-01",
+          "value": 16061030,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        }
+      ]
+    },
+    {
+      "region": "Canada",
+      "partner": "United States",
+      "commodity": "Energy products",
+      "flow": "Re-export",
+      "coordinate": "1.3.3.2.0.0.0.0.0.0",
+      "selection": [
+        {
+          "dimension": "Geography",
+          "member": "Canada"
+        },
+        {
+          "dimension": "Trade",
+          "member": "Re-export"
+        },
+        {
+          "dimension": "North American Product Classification System (NAPCS)",
+          "member": "Energy products"
+        },
+        {
+          "dimension": "Principal trading partners",
+          "member": "United States"
+        }
+      ],
+      "vectorId": 1567083716,
+      "points": [
+        {
+          "period": "2023-10-01",
+          "value": 1102,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2023-11-01",
+          "value": 1053,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2023-12-01",
+          "value": 957,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-01-01",
+          "value": 906,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-02-01",
+          "value": 906,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-03-01",
+          "value": 1037,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-04-01",
+          "value": 1096,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-05-01",
+          "value": 1155,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-06-01",
+          "value": 1023,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-07-01",
+          "value": 1239,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-08-01",
+          "value": 1138,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-09-01",
+          "value": 5047,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-10-01",
+          "value": 933,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-11-01",
+          "value": 812,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2024-12-01",
+          "value": 917,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-02-19T08:30"
+        },
+        {
+          "period": "2025-01-01",
+          "value": 904,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-02-01",
+          "value": 837,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-03-01",
+          "value": 967,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-04-01",
+          "value": 998,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-05-01",
+          "value": 5923,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-06-01",
+          "value": 12216,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-07-01",
+          "value": 30950,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-08-01",
+          "value": 30567,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-09-01",
+          "value": 50374,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-10-01",
+          "value": 6230,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-11-01",
+          "value": 4332,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2025-12-01",
+          "value": 2547,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-01-01",
+          "value": 1015,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-02-01",
+          "value": 898,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-03-01",
+          "value": 1141,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-04-01",
+          "value": 1262,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-05-01",
+          "value": 1444,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-06-01",
+          "value": 13392,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-07-01",
+          "value": 14230,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-08-01",
+          "value": 31217,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        },
+        {
+          "period": "2026-09-01",
+          "value": 6711,
+          "scalarFactorCode": 3,
+          "statusCode": 0,
+          "securityLevelCode": 0,
+          "releaseTime": "2026-11-04T08:30"
+        }
+      ]
+    }
+  ]
 }
