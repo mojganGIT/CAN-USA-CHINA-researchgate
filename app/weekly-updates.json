@@ -245,94 +245,239 @@
       "observations": [
         {
           "id": "auto-0b62404adf3523b3364c",
-          "title": "Joint Statement between ASEAN chair and Canada on the Substantial Conclusion of the ASEAN-Canada Free Trade Agreement (ACAFTA) Negotiations",
+          "title": "Canada–ASEAN: negotiations substantially concluded",
           "url": "https://www.international.gc.ca/news-nouvelles/2026/2026-11-14-acafta-aleac.aspx?lang=eng",
           "detectedAt": "2026-11-22T22:45:18.750Z",
-          "publicationDate": "2026-11-14",
-          "kind": "Source first indexed · not necessarily a new policy",
+          "publicationDate": null,
+          "kind": "Reviewed record context",
           "story": {
-            "changed": "Source discovery detected 2026-11-22T22:45:18.750Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is whether Canadian firms can serve customers and manage cross-border financial risks. Foreign earnings are different from services exported from Canada.",
-            "regions": "Financial centres and firms across Canada may be exposed; these bilateral or company figures do not assign activity or employment to a province. Geographic effects still require substantive review."
-          }
+            "changed": "The joint statement reports substantial conclusion of textual negotiations. Technical work remains and signing is targeted for 2027.",
+            "why": "Prepare firms to assess future openings while distinguishing them from existing market rights.",
+            "regions": "Not yet in force; no current tariff preferences or realized Canadian sales follow from the negotiating milestone alone. Statement dated 15 November; source page modified 14 November."
+          },
+          "sourceChangeType": "new_source",
+          "policyContextVersion": 1,
+          "sourceTitle": "Joint Statement between ASEAN chair and Canada on the Substantial Conclusion of the ASEAN-Canada Free Trade Agreement (ACAFTA) Negotiations",
+          "observedPublicationDate": "2026-11-14",
+          "modifiedDate": null,
+          "policyRecords": [
+            {
+              "id": "sc-asean-substantial-conclusion-2026",
+              "title": "Canada–ASEAN: negotiations substantially concluded",
+              "recordDate": "2026-11-15",
+              "dateType": "statement_date",
+              "publicationDate": null,
+              "modifiedDate": null,
+              "effectiveDate": null,
+              "registrationDate": null,
+              "reviewedAt": "2026-11-22",
+              "status": "Negotiating milestone; not in force"
+            }
+          ]
         },
         {
           "id": "auto-30bbe17f5b51830210dc",
-          "title": "Order Amending the United States Surtax Remission Order (2025): SOR/2026-235",
+          "title": "Canada implements expanded U.S. surtax remission",
           "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/sor-dors235-eng.html",
           "detectedAt": "2026-11-22T22:45:18.750Z",
           "publicationDate": "2026-11-18",
-          "kind": "Source first indexed · not necessarily a new policy",
+          "kind": "Reviewed record context",
           "story": {
-            "changed": "Source discovery detected 2026-11-22T22:45:18.750Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is whether Canadian growers and processors retain buyers, and whether higher-value processing stays in Canada.",
-            "regions": "Prairie growers and processors, and relevant food and seafood communities elsewhere, may face different demand and tariff effects; provincial magnitudes need local data. Geographic effects still require substantive review."
-          }
+            "changed": "SOR/2026-235 was registered November 5, took effect November 9 and was published in the November 18 Gazette. It extends and expands eligible remission, including public education and specified mining and energy uses. Finance identifies later exclusions for certain trailers and aluminum/paperboard products.",
+            "why": "Canadian importers should check tariff classification, end-use eligibility and the transition dates before changing sourcing decisions.",
+            "regions": "The order establishes legal relief subject to conditions. It does not measure realized importer savings, Canadian substitution or protected jobs."
+          },
+          "sourceChangeType": "new_source",
+          "policyContextVersion": 1,
+          "sourceTitle": "Order Amending the United States Surtax Remission Order (2025): SOR/2026-235",
+          "observedPublicationDate": "2026-11-18",
+          "modifiedDate": null,
+          "policyRecords": [
+            {
+              "id": "ca-us-remission-amendment-november-2026",
+              "title": "Canada implements expanded U.S. surtax remission",
+              "recordDate": "2026-11-18",
+              "dateType": "publication_date",
+              "publicationDate": "2026-11-18",
+              "modifiedDate": null,
+              "effectiveDate": "2026-11-09",
+              "registrationDate": "2026-11-05",
+              "reviewedAt": "2026-11-22",
+              "status": "In force · eligibility conditions apply"
+            }
+          ]
         },
         {
           "id": "auto-94eba2e3f2560e48d90f",
-          "title": "Backgrounder - Expanding trade between Canada and China",
+          "title": "Expanded China tariff relief: next implementation gate is January 2027 / Updated Canadian backgrounder reports shipments and EV arrivals",
           "url": "https://www.international.gc.ca/country_news-pays_nouvelles/2026-11-16-china-chine.aspx?lang=eng",
           "detectedAt": "2026-11-22T22:45:18.750Z",
-          "publicationDate": "2026-10-23",
-          "kind": "Source first indexed · not necessarily a new policy",
+          "publicationDate": null,
+          "kind": "Reviewed record context",
           "story": {
-            "changed": "Source discovery detected 2026-11-22T22:45:18.750Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is whether market access sustains Canadian assembly and parts production, or changes competition for Canadian producers.",
-            "regions": "Watch assembly and battery communities in Ontario and Quebec; a national trade total cannot establish their local jobs result. Geographic effects still require substantive review."
-          }
+            "changed": "Canada announced additional relief for covered pork and seafood and longer steel/aluminum remissions. The updated backgrounder specifies removal of China’s additional 25% tariffs on listed products from January 1, 2027 through December 31, 2028. The backgrounder updated November 20 reports C$1.74 billion in canola-seed exports in March–August 2026, up 43% from the same 2025 period, and 16,211 EV imports since March.",
+            "why": "Prairie producers and Atlantic and Pacific seafood exporters have potential access gains; downstream manufacturers need the exact remission schedules. These provide realized trade indicators to compare with Canadian production and regional employment. EV arrivals are different from permit allocations.",
+            "regions": "Historic trade values describe covered products, not new sales. The future relief and its Canadian employment effects are not established as realized outcomes. The source attributes growth to the arrangement; a before/after comparison alone does not isolate causation. The November 20 date is a page update, not a November trade reference period."
+          },
+          "sourceChangeType": "new_source",
+          "policyContextVersion": 1,
+          "sourceTitle": "Backgrounder - Expanding trade between Canada and China",
+          "observedPublicationDate": "2026-10-23",
+          "modifiedDate": "2026-11-20",
+          "policyRecords": [
+            {
+              "id": "cc-expanded-tariff-arrangement-november-2026",
+              "title": "Expanded China tariff relief: next implementation gate is January 2027",
+              "recordDate": "2026-11-17",
+              "dateType": "announcement",
+              "publicationDate": null,
+              "modifiedDate": "2026-11-20",
+              "effectiveDate": null,
+              "registrationDate": null,
+              "reviewedAt": "2026-11-22",
+              "status": "Source report; implementation must be checked"
+            },
+            {
+              "id": "cc-november-backgrounder-realized-trade",
+              "title": "Updated Canadian backgrounder reports shipments and EV arrivals",
+              "recordDate": "2026-11-20",
+              "dateType": "source_modified",
+              "publicationDate": null,
+              "modifiedDate": "2026-11-20",
+              "effectiveDate": null,
+              "registrationDate": null,
+              "reviewedAt": "2026-11-22",
+              "status": "Source report; implementation must be checked"
+            }
+          ]
         },
         {
           "id": "auto-aba0fd89b7428e851aef",
-          "title": "Monthly trade report: September 2026",
+          "title": "September 2026 Canada–U.S. merchandise trade snapshot",
           "url": "https://international.canada.ca/en/global-affairs/corporate/reports/chief-economist/monthly/2026-09",
           "detectedAt": "2026-11-22T22:45:18.750Z",
-          "publicationDate": "2026-11-06",
-          "kind": "Source first indexed · not necessarily a new policy",
+          "publicationDate": null,
+          "kind": "Reviewed record context",
           "story": {
-            "changed": "Source discovery detected 2026-11-22T22:45:18.750Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is whether market access sustains Canadian assembly and parts production, or changes competition for Canadian producers.",
-            "regions": "Watch assembly and battery communities in Ontario and Quebec; a national trade total cannot establish their local jobs result. Geographic effects still require substantive review."
-          }
+            "changed": "September goods exports to the U.S. were C$55,169.8 million and imports C$42,836.8 million, up 0.7% and 0.4% from August. January–September exports rose 8.9% and imports 6.4% versus the same 2025 period.",
+            "why": "The figures establish the scale and direction of Canada’s largest bilateral goods relationship. Analysts can compare this national benchmark with provincial and sector data before claiming that policy changes improved local outcomes.",
+            "regions": "These are seasonally adjusted, current-dollar, balance-of-payments goods values, not volumes or Canadian value added; one month cannot isolate tariff effects or establish provincial gains."
+          },
+          "sourceChangeType": "new_source",
+          "policyContextVersion": 1,
+          "sourceTitle": "Monthly trade report: September 2026",
+          "observedPublicationDate": "2026-11-06",
+          "modifiedDate": "2026-11-06",
+          "policyRecords": [
+            {
+              "id": "ca-us-2026-september-goods-trade",
+              "title": "September 2026 Canada–U.S. merchandise trade snapshot",
+              "recordDate": "2026-11-04",
+              "dateType": "statistical release date; GAC report page modified 2026-11-06",
+              "publicationDate": null,
+              "modifiedDate": "2026-11-06",
+              "effectiveDate": null,
+              "registrationDate": null,
+              "reviewedAt": "2026-11-10",
+              "status": "Official statistics"
+            }
+          ]
         },
         {
           "id": "auto-a68217057ef3f7fb483a",
-          "title": "WTO | dispute settlement - DS636: China � Additional Import Duties on Certain Agricultural and Fishery Products from Canada",
+          "title": "China applies additional tariffs to selected Canadian agricultural and fishery products",
           "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds636_e.htm",
           "detectedAt": "2026-11-22T22:45:18.750Z",
           "publicationDate": null,
-          "kind": "Source first indexed · not necessarily a new policy",
+          "kind": "Reviewed record context",
           "story": {
-            "changed": "Source discovery detected 2026-11-22T22:45:18.750Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is whether Canadian growers and processors retain buyers, and whether higher-value processing stays in Canada.",
-            "regions": "Prairie growers and processors, and relevant food and seafood communities elsewhere, may face different demand and tariff effects; provincial magnitudes need local data. Geographic effects still require substantive review."
-          }
+            "changed": "China applied additional 100% duties to covered canola oil, meal and peas and 25% duties to specified pork, fish and seafood products. Canada requested WTO consultations on the same day.",
+            "why": "The product distinction matters: Canadian canola-meal exports to China were C$920.9 million in 2024, while canola-oil exports were approximately C$21 million. Prairie processing and coastal seafood exposure therefore differed.",
+            "regions": "These figures are pre-tariff sales, not estimated losses. Selected products subsequently received 2026 relief; do not apply the original tariff treatment to every current shipment."
+          },
+          "sourceChangeType": "new_source",
+          "policyContextVersion": 1,
+          "sourceTitle": "WTO | dispute settlement - DS636: China � Additional Import Duties on Certain Agricultural and Fishery Products from Canada",
+          "observedPublicationDate": null,
+          "modifiedDate": null,
+          "policyRecords": [
+            {
+              "id": "cc-2025-agricultural-tariffs",
+              "title": "China applies additional tariffs to selected Canadian agricultural and fishery products",
+              "recordDate": "2025-03-20",
+              "dateType": "effective_date",
+              "publicationDate": null,
+              "modifiedDate": null,
+              "effectiveDate": "2025-03-20",
+              "registrationDate": null,
+              "reviewedAt": "2026-11-10",
+              "status": "Historical policy; later relief must be checked"
+            }
+          ]
         },
         {
           "id": "auto-65bb02d73080be5cee9c",
-          "title": "WTO | dispute settlement - DS589: China - Measures Concerning the Importation of Canola Seed from Canada",
+          "title": "Canada requests WTO consultations on China’s canola restrictions",
           "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds589_e.htm",
           "detectedAt": "2026-11-22T22:45:18.750Z",
           "publicationDate": null,
-          "kind": "Source first indexed · not necessarily a new policy",
+          "kind": "Reviewed record context",
           "story": {
-            "changed": "Source discovery detected 2026-11-22T22:45:18.750Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is whether Canadian growers and processors retain buyers, and whether higher-value processing stays in Canada.",
-            "regions": "Prairie growers and processors, and relevant food and seafood communities elsewhere, may face different demand and tariff effects; provincial magnitudes need local data. Geographic effects still require substantive review."
-          }
+            "changed": "Canada opened WTO dispute DS589 over restrictions affecting canola seed from two Canadian companies and enhanced inspections on Canadian canola seed. A panel was established in July 2021.",
+            "why": "Prairie exporters need product- and establishment-specific access, not simply lower tariffs. The case illustrates how sanitary measures and dispute procedures can influence Canadian options alongside commercial negotiations.",
+            "regions": "The consultation request asserted Canadian claims; it was not a finding of breach. The panel suspended work in August 2022 and its authority lapsed in August 2023."
+          },
+          "sourceChangeType": "new_source",
+          "policyContextVersion": 1,
+          "sourceTitle": "WTO | dispute settlement - DS589: China - Measures Concerning the Importation of Canola Seed from Canada",
+          "observedPublicationDate": null,
+          "modifiedDate": null,
+          "policyRecords": [
+            {
+              "id": "cc-2019-canola-wto-case",
+              "title": "Canada requests WTO consultations on China’s canola restrictions",
+              "recordDate": "2019-09-09",
+              "dateType": "consultations_requested",
+              "publicationDate": null,
+              "modifiedDate": null,
+              "effectiveDate": null,
+              "registrationDate": null,
+              "reviewedAt": "2026-11-10",
+              "status": "Consultations requested; no finding of breach"
+            }
+          ]
         },
         {
           "id": "auto-5217f5b31cd5f5f65f0c",
-          "title": "Deputy Minister of Foreign Affairs appearance before the House of Commons Special Committee on Canada-China Relations (CACN) – Briefing material",
+          "title": "2018 Canada–China merchandise trade baseline",
           "url": "https://international.canada.ca/en/global-affairs/corporate/transparency/briefing-documents/parliamentary-committee/2020-01-30-cacn",
           "detectedAt": "2026-11-22T22:45:18.750Z",
-          "publicationDate": "2025-08-25",
-          "kind": "Source first indexed · not necessarily a new policy",
+          "publicationDate": "2020-01-30",
+          "kind": "Reviewed record context",
           "story": {
-            "changed": "Source discovery detected 2026-11-22T22:45:18.750Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is whether Canadian growers and processors retain buyers, and whether higher-value processing stays in Canada.",
-            "regions": "Prairie growers and processors, and relevant food and seafood communities elsewhere, may face different demand and tariff effects; provincial magnitudes need local data. Geographic effects still require substantive review."
-          }
+            "changed": "Global Affairs Canada reported C$103.2 billion in two-way merchandise trade for 2018: C$27.6 billion in Canadian exports to China and C$75.6 billion in imports from China.",
+            "why": "Use this dated baseline to assess how the scale and composition of Canadian trade changed. Oilseeds, wood products and minerals exposed different Canadian industries to Chinese demand.",
+            "regions": "These are historical nominal merchandise values reported in a 2020 briefing. Do not mix this vintage with revised monthly data or interpret a deficit as a welfare loss."
+          },
+          "sourceChangeType": "new_source",
+          "policyContextVersion": 1,
+          "sourceTitle": "Deputy Minister of Foreign Affairs appearance before the House of Commons Special Committee on Canada-China Relations (CACN) – Briefing material",
+          "observedPublicationDate": "2025-08-25",
+          "modifiedDate": null,
+          "policyRecords": [
+            {
+              "id": "cc-2018-merchandise-baseline",
+              "title": "2018 Canada–China merchandise trade baseline",
+              "recordDate": "2018-12-31",
+              "dateType": "reference_period_end",
+              "publicationDate": "2020-01-30",
+              "modifiedDate": null,
+              "effectiveDate": null,
+              "registrationDate": null,
+              "reviewedAt": "2026-11-10",
+              "status": "Historical statistics"
+            }
+          ]
         },
         {
           "id": "auto-bb51ccabb06bea3857df",
@@ -343,15 +488,19 @@
           "kind": "Source first indexed · not necessarily a new policy",
           "story": {
             "changed": "Source discovery detected 2026-11-22T22:45:18.750Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is how Canadian cooperation, enforcement and supplier choices address security risks while sustaining legitimate trade.",
-            "regions": "Provincial infrastructure, border communities and defence suppliers may have different exposure; operational results and local effects require their own evidence. Geographic effects still require substantive review."
-          }
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "sourceChangeType": "new_source",
+          "policyContextVersion": 1
         }
       ],
       "reviewedChangeCount": 0,
       "reviewed": [],
       "statisticalUpdates": [],
-      "watch": "For comparative analysis, match units, scope and reference periods. For policy analysis, check the operative instrument. For trend analysis, separate revisions and price changes from volumes and outcomes."
+      "watch": "For comparative analysis, match units, scope and reference periods. For policy analysis, check the operative instrument. For trend analysis, separate revisions and price changes from volumes and outcomes.",
+      "correctedAt": "2026-12-01T14:07:31.115Z",
+      "correctionNote": "Policy scope, dates and status reconciled with reviewed records. Original edition dates and monitoring detection dates are retained."
     },
     {
       "id": "week-2026-11-16",
@@ -374,9 +523,11 @@
           "kind": "Source revision · substantive review pending",
           "story": {
             "changed": "Source revision detected 2026-11-14T11:52:09.180Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is whether Canadian growers and processors retain buyers, and whether higher-value processing stays in Canada.",
-            "regions": "Prairie growers and processors, and relevant food and seafood communities elsewhere, may face different demand and tariff effects; provincial magnitudes need local data. Geographic effects still require substantive review."
-          }
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "sourceChangeType": "source_revision",
+          "policyContextVersion": 1
         },
         {
           "id": "auto-bd00781a469e8b826fc5",
@@ -387,9 +538,11 @@
           "kind": "Source revision · substantive review pending",
           "story": {
             "changed": "Source revision detected 2026-11-13T12:06:55.494Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is how reliable export demand and alternative buyers affect Canadian producers’ options. Prices, volumes and operating capacity tell different stories.",
-            "regions": "Check producing regions and transport routes separately, including Alberta, Saskatchewan, British Columbia and Newfoundland and Labrador; national totals do not allocate local benefits. Geographic effects still require substantive review."
-          }
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "sourceChangeType": "source_revision",
+          "policyContextVersion": 1
         },
         {
           "id": "auto-36cbd87310f9c6cf2eaa",
@@ -400,9 +553,11 @@
           "kind": "Source revision · substantive review pending",
           "story": {
             "changed": "Source revision detected 2026-11-13T12:06:55.494Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is whether Canadian growers and processors retain buyers, and whether higher-value processing stays in Canada.",
-            "regions": "Prairie growers and processors, and relevant food and seafood communities elsewhere, may face different demand and tariff effects; provincial magnitudes need local data. Geographic effects still require substantive review."
-          }
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "sourceChangeType": "source_revision",
+          "policyContextVersion": 1
         },
         {
           "id": "auto-68d8a1f08247030c722c",
@@ -413,9 +568,11 @@
           "kind": "Source revision · substantive review pending",
           "story": {
             "changed": "Source revision detected 2026-11-12T12:09:33.489Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is whether Canadian growers and processors retain buyers, and whether higher-value processing stays in Canada.",
-            "regions": "Prairie growers and processors, and relevant food and seafood communities elsewhere, may face different demand and tariff effects; provincial magnitudes need local data. Geographic effects still require substantive review."
-          }
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "sourceChangeType": "source_revision",
+          "policyContextVersion": 1
         },
         {
           "id": "auto-a83606eeaaac2c974384",
@@ -426,9 +583,11 @@
           "kind": "Source revision · substantive review pending",
           "story": {
             "changed": "Source revision detected 2026-11-10T23:58:15.350Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is how reliable export demand and alternative buyers affect Canadian producers’ options. Prices, volumes and operating capacity tell different stories.",
-            "regions": "Check producing regions and transport routes separately, including Alberta, Saskatchewan, British Columbia and Newfoundland and Labrador; national totals do not allocate local benefits. Geographic effects still require substantive review."
-          }
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "sourceChangeType": "source_revision",
+          "policyContextVersion": 1
         },
         {
           "id": "auto-e756fd6250452b9e0f68",
@@ -439,9 +598,11 @@
           "kind": "Source revision · substantive review pending",
           "story": {
             "changed": "Source revision detected 2026-11-10T11:59:55.307Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is whether Canadian growers and processors retain buyers, and whether higher-value processing stays in Canada.",
-            "regions": "Prairie growers and processors, and relevant food and seafood communities elsewhere, may face different demand and tariff effects; provincial magnitudes need local data. Geographic effects still require substantive review."
-          }
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "sourceChangeType": "source_revision",
+          "policyContextVersion": 1
         },
         {
           "id": "auto-e0107cd25f21df259e82",
@@ -452,9 +613,11 @@
           "kind": "Source revision · substantive review pending",
           "story": {
             "changed": "Source revision detected 2026-11-10T11:59:55.307Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is whether Canadian growers and processors retain buyers, and whether higher-value processing stays in Canada.",
-            "regions": "Prairie growers and processors, and relevant food and seafood communities elsewhere, may face different demand and tariff effects; provincial magnitudes need local data. Geographic effects still require substantive review."
-          }
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "sourceChangeType": "source_revision",
+          "policyContextVersion": 1
         },
         {
           "id": "auto-fad50eab88a043851b17",
@@ -465,9 +628,11 @@
           "kind": "Source revision · substantive review pending",
           "story": {
             "changed": "Source revision detected 2026-11-10T11:59:55.307Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is whether market access sustains Canadian assembly and parts production, or changes competition for Canadian producers.",
-            "regions": "Watch assembly and battery communities in Ontario and Quebec; a national trade total cannot establish their local jobs result. Geographic effects still require substantive review."
-          }
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "sourceChangeType": "source_revision",
+          "policyContextVersion": 1
         }
       ],
       "reviewedChangeCount": 0,
@@ -485,7 +650,9 @@
           "note": "Collected statistical values or coverage changed. Compare the source vintages before treating this as an economic change; revisions may affect earlier periods."
         }
       ],
-      "watch": "For comparative analysis, match units, scope and reference periods. For policy analysis, check the operative instrument. For trend analysis, separate revisions and price changes from volumes and outcomes."
+      "watch": "For comparative analysis, match units, scope and reference periods. For policy analysis, check the operative instrument. For trend analysis, separate revisions and price changes from volumes and outcomes.",
+      "correctedAt": "2026-12-01T14:05:33.111Z",
+      "correctionNote": "Policy scope, dates and status reconciled with reviewed records. Original edition dates and monitoring detection dates are retained."
     },
     {
       "id": "week-2026-11-09",
@@ -508,9 +675,11 @@
           "kind": "Source revision · substantive review pending",
           "story": {
             "changed": "Source revision detected 2026-11-09T12:08:45.382Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is whether Canadian growers and processors retain buyers, and whether higher-value processing stays in Canada.",
-            "regions": "Prairie growers and processors, and relevant food and seafood communities elsewhere, may face different demand and tariff effects; provincial magnitudes need local data. Geographic effects still require substantive review."
-          }
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "sourceChangeType": "source_revision",
+          "policyContextVersion": 1
         },
         {
           "id": "auto-7503854db4f9333e5b59",
@@ -521,9 +690,11 @@
           "kind": "Source revision · substantive review pending",
           "story": {
             "changed": "Source revision detected 2026-11-07T11:50:53.061Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is whether Canadian growers and processors retain buyers, and whether higher-value processing stays in Canada.",
-            "regions": "Prairie growers and processors, and relevant food and seafood communities elsewhere, may face different demand and tariff effects; provincial magnitudes need local data. Geographic effects still require substantive review."
-          }
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "sourceChangeType": "source_revision",
+          "policyContextVersion": 1
         },
         {
           "id": "auto-882fafb49cf4d87b4688",
@@ -534,9 +705,11 @@
           "kind": "Source revision · substantive review pending",
           "story": {
             "changed": "Source revision detected 2026-11-07T11:50:53.061Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is whether Canadian growers and processors retain buyers, and whether higher-value processing stays in Canada.",
-            "regions": "Prairie growers and processors, and relevant food and seafood communities elsewhere, may face different demand and tariff effects; provincial magnitudes need local data. Geographic effects still require substantive review."
-          }
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "sourceChangeType": "source_revision",
+          "policyContextVersion": 1
         },
         {
           "id": "auto-a26cf57e8ea2cbd5a039",
@@ -547,9 +720,11 @@
           "kind": "Source revision · substantive review pending",
           "story": {
             "changed": "Source revision detected 2026-11-07T11:50:53.061Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is whether market access sustains Canadian assembly and parts production, or changes competition for Canadian producers.",
-            "regions": "Watch assembly and battery communities in Ontario and Quebec; a national trade total cannot establish their local jobs result. Geographic effects still require substantive review."
-          }
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "sourceChangeType": "source_revision",
+          "policyContextVersion": 1
         },
         {
           "id": "auto-87742e13b8f8edae2791",
@@ -560,9 +735,11 @@
           "kind": "Source revision · substantive review pending",
           "story": {
             "changed": "Source revision detected 2026-11-06T12:00:13.114Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is whether Canadian growers and processors retain buyers, and whether higher-value processing stays in Canada.",
-            "regions": "Prairie growers and processors, and relevant food and seafood communities elsewhere, may face different demand and tariff effects; provincial magnitudes need local data. Geographic effects still require substantive review."
-          }
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "sourceChangeType": "source_revision",
+          "policyContextVersion": 1
         },
         {
           "id": "auto-97ee0d3b41760b7e1a10",
@@ -573,9 +750,11 @@
           "kind": "Source revision · substantive review pending",
           "story": {
             "changed": "Source revision detected 2026-11-06T12:00:13.114Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is whether Canadian growers and processors retain buyers, and whether higher-value processing stays in Canada.",
-            "regions": "Prairie growers and processors, and relevant food and seafood communities elsewhere, may face different demand and tariff effects; provincial magnitudes need local data. Geographic effects still require substantive review."
-          }
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "sourceChangeType": "source_revision",
+          "policyContextVersion": 1
         },
         {
           "id": "auto-234e9b3b692299774df2",
@@ -586,9 +765,11 @@
           "kind": "Source revision · substantive review pending",
           "story": {
             "changed": "Source revision detected 2026-11-06T03:33:29.954Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is whether Canadian growers and processors retain buyers, and whether higher-value processing stays in Canada.",
-            "regions": "Prairie growers and processors, and relevant food and seafood communities elsewhere, may face different demand and tariff effects; provincial magnitudes need local data. Geographic effects still require substantive review."
-          }
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "sourceChangeType": "source_revision",
+          "policyContextVersion": 1
         },
         {
           "id": "auto-fa6bf5940152a740ae3e",
@@ -599,9 +780,11 @@
           "kind": "Source revision · substantive review pending",
           "story": {
             "changed": "Source revision detected 2026-11-04T21:19:10.045Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is whether market access sustains Canadian assembly and parts production, or changes competition for Canadian producers.",
-            "regions": "Watch assembly and battery communities in Ontario and Quebec; a national trade total cannot establish their local jobs result. Geographic effects still require substantive review."
-          }
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "sourceChangeType": "source_revision",
+          "policyContextVersion": 1
         }
       ],
       "reviewedChangeCount": 0,
@@ -631,7 +814,9 @@
           "note": "Collected statistical values or coverage changed. Compare the source vintages before treating this as an economic change; revisions may affect earlier periods."
         }
       ],
-      "watch": "For comparative analysis, match units, scope and reference periods. For policy analysis, check the operative instrument. For trend analysis, separate revisions and price changes from volumes and outcomes."
+      "watch": "For comparative analysis, match units, scope and reference periods. For policy analysis, check the operative instrument. For trend analysis, separate revisions and price changes from volumes and outcomes.",
+      "correctedAt": "2026-12-01T14:05:33.111Z",
+      "correctionNote": "Policy scope, dates and status reconciled with reviewed records. Original edition dates and monitoring detection dates are retained."
     },
     {
       "id": "week-2026-11-02",
@@ -647,16 +832,35 @@
       "observations": [
         {
           "id": "auto-9a8a3a22e2197ff52811",
-          "title": "Customs Notice 26-23: United States Surtax Order (2026)",
+          "title": "United States Surtax Order 2026 takes effect",
           "url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn26-23-eng.html",
           "detectedAt": "2026-11-03T20:25:46.807Z",
-          "publicationDate": "2026-09-07",
-          "kind": "Source first indexed · not necessarily a new policy",
+          "publicationDate": null,
+          "kind": "Reviewed record context",
           "story": {
-            "changed": "Source discovery detected 2026-11-03T20:25:46.807Z. A changed page does not establish a new policy or an economic result.",
-            "why": "The policy question is whether Canadian growers and processors retain buyers, and whether higher-value processing stays in Canada.",
-            "regions": "Prairie growers and processors, and relevant food and seafood communities elsewhere, may face different demand and tariff effects; provincial magnitudes need local data. Geographic effects still require substantive review."
-          }
+            "changed": "CBSA’s implementation notice applies 15%, 25% or 50% surtaxes to specified U.S.-origin goods from September 8, according to the order’s schedules. Its October 23 update clarifies exemptions involving Chapters 98 and 99.",
+            "why": "Importers and Canadian producers need product codes, origin and exemption rules to assess costs. CUSMA tariff eligibility alone does not resolve exposure, so provincial impacts require evidence about each affected supply chain.",
+            "regions": "Rates are product-specific and exclusions matter; no blanket rate applies to all U.S. goods, and customs rules alone cannot quantify provincial economic effects."
+          },
+          "sourceChangeType": "new_source",
+          "policyContextVersion": 1,
+          "sourceTitle": "Customs Notice 26-23: United States Surtax Order (2026)",
+          "observedPublicationDate": "2026-09-07",
+          "modifiedDate": null,
+          "policyRecords": [
+            {
+              "id": "ca-us-2026-surtax-order",
+              "title": "United States Surtax Order 2026 takes effect",
+              "recordDate": "2026-09-08",
+              "dateType": "effective date; customs notice issued 2026-09-07 and updated 2026-10-23",
+              "publicationDate": null,
+              "modifiedDate": null,
+              "effectiveDate": "2026-09-08",
+              "registrationDate": null,
+              "reviewedAt": "2026-11-10",
+              "status": "Official policy record"
+            }
+          ]
         }
       ],
       "reviewedChangeCount": 0,
@@ -770,7 +974,10 @@
           "note": "Opening data baseline. A recent retrieval date is not a new economic observation or evidence of a policy effect."
         }
       ],
-      "watch": "For comparative analysis, match units, scope and reference periods. For policy analysis, check the operative instrument. For trend analysis, separate revisions and price changes from volumes and outcomes."
+      "watch": "For comparative analysis, match units, scope and reference periods. For policy analysis, check the operative instrument. For trend analysis, separate revisions and price changes from volumes and outcomes.",
+      "correctedAt": "2026-12-01T14:07:31.115Z",
+      "correctionNote": "Policy scope, dates and status reconciled with reviewed records. Original edition dates and monitoring detection dates are retained."
     }
-  ]
+  ],
+  "updatedAt": "2026-12-01T14:07:31.115Z"
 }

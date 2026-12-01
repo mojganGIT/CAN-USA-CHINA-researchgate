@@ -12,7 +12,9 @@ export function validateEvidence(d){
   assert(r.value===null||Number.isFinite(r.value),'Invalid numeric value '+r.id);assert(r.unit&&r.period&&r.periodStart,'Missing units or dates '+r.id);
   assert(r.periodStart<=d.asOf,'Future observation '+r.id);assert(metrics.has(r.metric),'Unknown metric '+r.id);assert(r.topics.every(t=>topics.has(t)));
   assert(r.regions.every(c=>d.regions[c]));assert(r.observationRegions.every(c=>d.regions[c]));assert(r.relationships.every(p=>d.relationships.includes(p)));assert(r.sourceIds.length);
-  assert.equal(r.reviewStatus,'reviewed_snapshot');assert.equal(r.reviewedAt,d.asOf);
+  assert.equal(r.reviewStatus,'reviewed_snapshot');
+  assert(r.reviewedAt===d.asOf||(r.policyReview===true&&r.metric==='tariffs'&&r.originalReviewedAt===d.asOf&&r.reviewedAt===d.policyUpdatedAt),'Untracked review date '+r.id);
+  if(r.extensionAnnouncement){const e=r.extensionAnnouncement;assert.equal(e.status,'announced');assert(e.date<=r.reviewedAt&&e.through>r.originalExpiryDate);assert(e.sourceIds.every(id=>r.sourceIds.includes(id)&&d.sources[id]));}
   for(const id of r.sourceIds){const s=d.sources[id];assert(s,'Missing source '+id);const u=new URL(s.url);assert.equal(u.protocol,'https:');assert(s.publisher&&s.publicationLabel&&s.reviewedAt);}
  }
  for(const r of Object.values(d.regions))assert(r.recordIds.every(id=>ids.has(id)));

@@ -464,6 +464,15 @@
       "url": "https://www.pm.gc.ca/en/news/statements/2026/01/16/canada-china-economic-and-trade-cooperation-roadmap",
       "reviewedAt": "2026-11-03",
       "publisherType": "government"
+    },
+    "S29": {
+      "id": "S29",
+      "publisher": "Global Affairs Canada",
+      "title": "Extension of favourable access for canola meal, peas, lobster and crab through 2028",
+      "url": "https://www.canada.ca/en/global-affairs/news/2026/11/minister-sidhu-announces-extension-of-favourable-market-access-for-canadian-canola-meal-peas-lobsters-and-crab-through-2028.html",
+      "publicationLabel": "4 November 2026 announcement",
+      "publicationDate": "2026-11-04",
+      "reviewedAt": "2026-12-01"
     }
   },
   "records": [
@@ -1054,22 +1063,25 @@
       "metric": "tariffs",
       "value": null,
       "unit": "product-specific suspension",
-      "period": "1 March–31 December 2026",
+      "period": "Original suspension: 1 March–31 December 2026; extension through 31 December 2028 announced 4 November 2026",
       "periodStart": "2026-03-01",
       "periodEnd": "2026-12-31",
       "sourceIds": [
-        "S03"
+        "S03",
+        "S29"
       ],
-      "summary": "Specified additional tariffs on canola meal, peas, lobster and crab suspended through year-end.",
-      "limitation": "Improved access is established; province-specific shipment, investment and job gains are unquantified.",
+      "summary": "The original suspension of specified additional tariffs on canola meal, peas, lobster and crab ran to 31 December 2026. On 4 November, Canada announced an agreed extension through 31 December 2028.",
+      "limitation": "The March 2026 suspension is implemented. The November announcement documents an agreed extension; its customs implementation requires separate verification. Province-specific shipment, investment and job gains remain unquantified.",
       "regions": [
         "AB",
         "SK",
         "MB",
+        "BC",
         "NB",
         "NS",
         "PE",
-        "NL"
+        "NL",
+        "QC"
       ],
       "geography": "Canada",
       "geographyLevel": "national",
@@ -1080,11 +1092,22 @@
       "outcome": "access",
       "attribution": "policy_only",
       "reviewStatus": "reviewed_snapshot",
-      "reviewedAt": "2026-11-03",
+      "reviewedAt": "2026-12-01",
       "policyIds": [
         "china-market-access"
       ],
-      "observationRegions": []
+      "observationRegions": [],
+      "originalReviewedAt": "2026-11-03",
+      "policyReview": true,
+      "originalExpiryDate": "2026-12-31",
+      "extensionAnnouncement": {
+        "date": "2026-11-04",
+        "through": "2028-12-31",
+        "status": "announced",
+        "sourceIds": [
+          "S29"
+        ]
+      }
     },
     {
       "id": "ev-quota-permits",
@@ -2969,13 +2992,16 @@
         "AB",
         "SK",
         "MB",
+        "BC",
         "NB",
         "NS",
         "PE",
-        "NL"
+        "NL",
+        "QC"
       ],
       "sourceIds": [
-        "S03"
+        "S03",
+        "S29"
       ],
       "recordIds": [
         "canola-seed-tariff",
@@ -2983,11 +3009,20 @@
         "canola-seed-china",
         "canola-meal-china"
       ],
-      "summary": "Product-specific relief implemented; later national shipments are observations, not an isolated policy effect.",
+      "summary": "Product-specific relief took effect on 1 March 2026, with an original expiry of 31 December 2026. The 4 November announcement extends the covered canola-meal, pea, lobster and crab access through 31 December 2028; implementation of the extension remains to verify.",
       "effectiveDate": "2026-03-01",
       "expiryDate": "2026-12-31",
       "attribution": "No isolated Canadian causal effect established.",
-      "reviewedAt": "2026-11-03"
+      "reviewedAt": "2026-12-01",
+      "originalReviewedAt": "2026-11-03",
+      "extensionAnnouncement": {
+        "date": "2026-11-04",
+        "through": "2028-12-31",
+        "status": "announced",
+        "sourceIds": [
+          "S29"
+        ]
+      }
     },
     {
       "id": "china-ev-access",
@@ -3149,7 +3184,8 @@
     "Operating headcounts, layoff percentages, broad labour estimates and model-supported jobs cannot be netted across incompatible definitions.",
     "Policy status is independent of commercial outcome status. A signed MOU is not an implemented tariff or a realized gain.",
     "A causal effect requires an appropriate comparison and controls for prices, exchange rates, seasonality, production and other policy shocks.",
-    "Daily monitoring preserves reviewed values and flags changed sources for review. Detection date, effective date, source publication and reference period remain separate."
+    "Daily monitoring preserves reviewed values and flags changed sources for review. Detection date, effective date, source publication and reference period remain separate.",
+    "The 3 November outcome baseline is retained. Individual policy corrections carry their own review dates; an announced extension is distinct from independently verified customs implementation."
   ],
   "geometrySource": "https://github.com/chadbeebe/Canadian_Provinces/blob/Provinces/canada.geojson",
   "rawStatistics": {
@@ -3226,5 +3262,7 @@
     "quota_utilization_pct": 33.073469387755104,
     "manulife_china_CSM_CER_H1_change_pct": -6.632653061224492,
     "manulife_us_CSM_CER_H1_change_pct": 7.870370370370372
-  }
+  },
+  "policyUpdatedAt": "2026-12-01",
+  "policyRevision": "2026-12-01.scope-dates"
 }
