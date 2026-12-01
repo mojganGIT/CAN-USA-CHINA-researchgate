@@ -1,1 +1,6 @@
-const{app}=require('@azure/functions');app.http('health',{methods:['GET'],authLevel:'anonymous',route:'health',handler:async()=>({jsonBody:{ok:true,version:'5.0.0'}})});
+import {app} from '@azure/functions';
+
+app.http('health',{
+ route:'health',methods:['GET'],authLevel:'anonymous',
+ handler:async()=>({jsonBody:{ok:true,version:'5.0.0',service:'research-source-validator'}})
+});

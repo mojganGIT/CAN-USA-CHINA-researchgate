@@ -8,6 +8,24 @@
  function safeLink(url,label){try{const u=new URL(url);return u.protocol==='https:'?`<a href="${E(u.href)}" target="_blank" rel="noopener noreferrer">${E(label)} ↗</a>`:'';}catch{return '';}}
  function updates(){window.DailyBriefing.show(root,feed);}
  function isDailyRoute(){return location.hash.split('?')[0]==='#daily-updates';}
+ async function readBriefing(response){
+  const status=response.status;
+  if(response.type==='opaqueredirect')throw new Error('Refresh the dashboard and sign in again, then submit your question.');
+  let data;
+  try{data=await response.json();}catch(error){if(error.name!=='SyntaxError')throw error;}
+  if(!response.ok){
+   if(typeof data?.error==='string'&&data.error.trim())throw new Error(data.error);
+   const message=status===401?'Refresh the dashboard and sign in again, then submit your question.':
+    status===403?'Access was denied. Sign in on the dashboard and try again.':
+    status===504?'The briefing service timed out. Try again in a moment.':
+    'The briefing service is unavailable. Try again in a moment.';
+   throw new Error(message+' (HTTP '+status+')');
+  }
+  if(typeof data?.answer!=='string'||!data.answer.trim()||!Array.isArray(data.sources)){
+   throw new Error('The briefing service returned an incomplete reply. Try again in a moment. (HTTP '+status+')');
+  }
+  return data;
+ }
  function llm(){
 
   root.innerHTML=`<div class="wrap"><section class="panel automation"><h2>Bring your own LLM</h2><p>Use your OpenAI or Anthropic API account for a source-grounded briefing. Explanations use the reviewed outcomes records, preserving source dates, geography and attribution limits. Up to 12 relevant records are supplied per request. Your question, selected public evidence and key pass through this dashboard’s authenticated API to your chosen provider. Provider usage is billed to your account. Responses are AI interpretations, not changes to the public research inventory.</p><p>${signedIn?'You are signed in.':'Sign in to send a request: <a href="/.auth/login/github?post_login_redirect_uri=/%23your-llm">GitHub</a> or <a href="/.auth/login/aad?post_login_redirect_uri=/%23your-llm">Microsoft</a>.'}</p><form id="byo-form"><div class="automation-fields"><label for="byo-provider">Provider<select id="byo-provider"><option value="openai" ${provider==='openai'?'selected':''}>OpenAI</option><option value="anthropic" ${provider==='anthropic'?'selected':''}>Anthropic</option></select></label><label for="byo-model">Model ID<input id="byo-model" value="${E(model)}" placeholder="Model ID available in your provider account" required maxlength="160" autocomplete="off"></label></div><label for="byo-key">Provider API key<input id="byo-key" type="password" placeholder="Session only; never saved" required autocomplete="off" maxlength="1000"></label><p class="note">The key stays in this page’s memory until cleared, refreshed or closed. It is not written to cookies, local storage, the repository or application logs.</p><label for="byo-question">Policy question<textarea id="byo-question" required minlength="5" maxlength="5000" rows="4" placeholder="For example: compare Canada’s EV market-access approach with U.S. restrictions."></textarea></label><label class="consent"><input id="byo-scope" type="checkbox" ${evidenceSelection?'checked':''}> Use the selected evidence only (${E(evidenceSelection?.label||window.PolicyExplorer?.model()?.topic.name||'no selection')})</label><label class="consent"><input id="byo-consent" type="checkbox" required> I agree to send my question and the selected public source records to this provider using my API key.</label><div class="chips"><button type="submit" class="btn primary" ${signedIn?'':'disabled'}>Generate cited briefing</button><button type="button" class="btn" id="byo-clear">Clear key and answer</button><button type="button" class="btn" data-agent-view="explorer">Back to evidence explorer</button></div><p id="byo-status" role="status" aria-live="polite"></p></form><section id="byo-answer" aria-live="polite">${answerHTML()}</section></section></div>`;
@@ -20,12 +38,13 @@
    e.preventDefault();if(!signedIn||!root.querySelector('#byo-consent').checked)return;
    const status=root.querySelector('#byo-status'),button=e.submitter;button.disabled=true;status.textContent='Requesting a source-grounded briefing from your provider…';
    try{
+    if(provider==='openai'&&/^proj_/i.test(model.trim()))throw new Error('Enter a model ID in the Model ID field. The value entered is an OpenAI project ID.');
     const question=root.querySelector('#byo-question').value;
     const selection=window.PolicyExplorer?.model();
     const scoped=root.querySelector('#byo-scope').checked;
     const recordIds=scoped?(evidenceSelection?.ids||selection?.items?.map(r=>r.id)||[]):[];
-    const response=await fetch('/api/llm',{method:'POST',credentials:'same-origin',headers:{'content-type':'application/json'},body:JSON.stringify({provider,model,apiKey:key,question,recordIds,requireSelection:scoped,language:window.DashboardI18n?.language||'en',retrievalQuery:(window.DashboardI18n?.searchQuery(question)||'').slice(0,500)}),signal:AbortSignal.timeout(45000)});
-    const data=await response.json();if(!response.ok)throw new Error(data.error||'The request failed. Sign in and check your provider settings.');
+    const response=await fetch('/api/llm',{method:'POST',redirect:'manual',credentials:'same-origin',headers:{'content-type':'application/json'},body:JSON.stringify({provider,model:model.trim(),apiKey:key,question,recordIds,requireSelection:scoped,language:window.DashboardI18n?.language||'en',retrievalQuery:(window.DashboardI18n?.searchQuery(question)||'').slice(0,500)}),signal:AbortSignal.timeout(45000)});
+    const data=await readBriefing(response);
     answer=data.answer;answerSources=data.sources;warning=data.warning;root.querySelector('#byo-answer').innerHTML=answerHTML();status.textContent='Briefing generated. Check the source IDs and dates below.';
    }catch(e){status.textContent=e.name==='TimeoutError'?'Request timed out. Try again.':e.message;}finally{button.disabled=false;}
   });

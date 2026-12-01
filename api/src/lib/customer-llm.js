@@ -13,6 +13,7 @@ export function selectContext(question,ids,inventory,updates,evidence){
 export async function answerCustomer(body,{inventory,updates,evidence,fetchImpl=fetch}){
  if(!body||typeof body!=='object'||Array.isArray(body))return {status:400,jsonBody:{error:'Invalid request.'}};
  if(!PROVIDERS.includes(body.provider))return {status:400,jsonBody:{error:'Choose OpenAI or Anthropic.'}};
+ if(body.provider==='openai'&&typeof body.model==='string'&&/^proj_/i.test(body.model.trim()))return {status:400,jsonBody:{error:'Enter a model ID in the Model ID field. The value entered is an OpenAI project ID.'}};
  if(typeof body.question!=='string'||body.question.trim().length<5||body.question.length>5000)return {status:400,jsonBody:{error:'Enter a question between 5 and 5,000 characters.'}};
  if(body.recordIds!==undefined&&(!Array.isArray(body.recordIds)||body.recordIds.length>100||body.recordIds.some(x=>typeof x!=='string')))return {status:400,jsonBody:{error:'Invalid evidence selection.'}};
  if(body.requireSelection===true&&!body.recordIds?.length)return {status:422,jsonBody:{error:'The selected filters contain no evidence to explain. Choose another topic or region.'}};
@@ -25,6 +26,6 @@ export async function answerCustomer(body,{inventory,updates,evidence,fetchImpl=
   const unknown=[...new Set(citations.filter(id=>!context.some(r=>r.id===id)))];
   if(context.some(r=>r.snapshotVersion)&&(!citations.length||unknown.length))return {status:422,jsonBody:{error:'The model returned missing or unsupported record citations. No explanation was published; try a more specific question.'}};
   return {status:200,jsonBody:{answer:out.text,sources:context,provider:body.provider,model:body.model,warning:unknown.length?'Some model citations do not match the supplied evidence. Check the listed sources.':'AI interpretation; check the supplied source records and their dates.'}};
- }catch(e){const known=['Unsupported provider.','A valid provider API key is required.','Enter a model ID from your provider.','Provider rejected the key or model access.','Provider rate or spending limit reached.','Provider request failed.','The provider returned no answer. Try another model or a shorter question.'];return {status:502,jsonBody:{error:e.name==='TimeoutError'?'Provider timed out. Please try again.':known.includes(e.message)?e.message:'Provider connection failed. Check your settings and try again.'}};}
+ }catch(e){const known=['Unsupported provider.','A valid provider API key is required.','Enter a model ID from your provider.','Provider rejected the key or model access.','Provider rate or spending limit reached.','Provider request failed.','The AI provider returned an incomplete reply. Try again in a moment.','The provider returned no answer. Try another model or a shorter question.'];return {status:502,jsonBody:{error:e.name==='TimeoutError'?'Provider timed out. Please try again.':known.includes(e.message)?e.message:'Provider connection failed. Check your settings and try again.'}};}
 }
 

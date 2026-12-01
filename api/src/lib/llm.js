@@ -10,8 +10,12 @@ export async function complete({provider,apiKey,model,system,input,maxTokens=120
   method:'POST',redirect:'error',signal:AbortSignal.timeout(35000),headers:{'content-type':'application/json',...(openai?{authorization:'Bearer '+apiKey}:{'x-api-key':apiKey,'anthropic-version':'2023-06-01'})},body:JSON.stringify(body)
  });
  if(!response.ok){const kind=response.status===401||response.status===403?'Provider rejected the key or model access.':response.status===429?'Provider rate or spending limit reached.':'Provider request failed.';throw new Error(kind);}
- const data=await response.json();
- const answer=openai?(data.output||[]).flatMap(x=>x.content||[]).filter(x=>x.type==='output_text').map(x=>x.text).join('\n'):(data.content||[]).filter(x=>x.type==='text').map(x=>x.text).join('\n');
+ let data;
+ try{data=await response.json();}catch(error){
+  if(error.name!=='SyntaxError')throw error;
+  throw new Error('The AI provider returned an incomplete reply. Try again in a moment.');
+ }
+ const answer=openai?(data?.output||[]).flatMap(x=>x.content||[]).filter(x=>x.type==='output_text').map(x=>x.text).join('\n'):(data?.content||[]).filter(x=>x.type==='text').map(x=>x.text).join('\n');
  if(!answer.trim())throw new Error('The provider returned no answer. Try another model or a shorter question.');
  return {text:answer.slice(0,24000),usage:data.usage||null};
 }

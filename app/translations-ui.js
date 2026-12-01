@@ -1,4 +1,11 @@
 (function(g){const data={
+ "Enter a model ID in the Model ID field. The value entered is an OpenAI project ID.":["Entrez un identifiant de modèle dans le champ prévu. La valeur saisie est un identifiant de projet OpenAI.", "请在模型 ID 栏中输入模型标识。当前填写的是 OpenAI 项目标识。"],
+ "Refresh the dashboard and sign in again, then submit your question.":["Actualisez le tableau de bord, reconnectez-vous et soumettez votre question.", "请刷新仪表板并重新登录，然后提交问题。"],
+ "Access was denied. Sign in on the dashboard and try again.":["L’accès a été refusé. Connectez-vous au tableau de bord et réessayez.", "访问被拒绝。请登录仪表板后重试。"],
+ "The briefing service timed out. Try again in a moment.":["Le délai de réponse du service de breffage a expiré. Réessayez dans un moment.", "简报服务响应超时，请稍后重试。"],
+ "The briefing service is unavailable. Try again in a moment.":["Le service de breffage est indisponible. Réessayez dans un moment.", "简报服务暂时不可用，请稍后重试。"],
+ "The briefing service returned an incomplete reply. Try again in a moment.":["Le service de breffage a renvoyé une réponse incomplète. Réessayez dans un moment.", "简报服务返回了不完整的答复，请稍后重试。"],
+ "The AI provider returned an incomplete reply. Try again in a moment.":["Le fournisseur d’IA a renvoyé une réponse incomplète. Réessayez dans un moment.", "AI 服务提供方返回了不完整的答复，请稍后重试。"],
  "Alberta energy and Canada’s export growth to China — view the finding and calculation in Daily Update":["Énergie de l’Alberta et hausse des exportations canadiennes vers la Chine — voir le constat et le calcul dans le bulletin quotidien", "阿尔伯塔省能源与加拿大对华出口增长：在每日简报中查看分析和计算"],
  "Domestic merchandise exports":["Exportations de marchandises d’origine nationale", "本国产货物出口"],
  "Data through":["Données jusqu’en", "数据截至"],
