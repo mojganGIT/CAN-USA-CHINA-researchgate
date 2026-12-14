@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-23T12:09:11.053Z",
+  "generatedAt": "2026-12-14T02:31:08.994Z",
   "cadence": "Weekly, Monday after the daily monitor; GitHub scheduling may be delayed.",
   "feedURL": "https://ambitious-field-09c66cd10.1.azurestaticapps.net/weekly-updates.xml",
   "recordSignatures": {
@@ -20,7 +20,7 @@
     "ca:canola-oil-us-share": "f1deb614dd92b57ddcf783e1a3d31ad2d13651f1c88693e8539c1d9d2d872aae",
     "ca:canola-meal-us-share": "d2685e6a877671c78c1ce4771676e19a1950bbba1662c2ae0b71aa5ef0951b3d",
     "ca:canola-seed-tariff": "b0f8b1306d81b8207c9634ea6d26a7e5d8a38664bafb04866602c7ce5d2985d6",
-    "ca:china-seafood-relief": "505499a5646007e916a45b201044f2e836887ca18dbecfcb7ebe403269c30fcb",
+    "ca:china-seafood-relief": "f3194864de47dfdda88b01d65c255c233e19931c5bb2cd82b2e75dcea4e1868b",
     "ca:ev-quota-permits": "ee8a8311072aa7ffa71a0b8b83f21e4c3f20a6dd61c08f2c066c98f4b624429f",
     "ca:ev-quota-tariff": "d4b2d95fc665ea0b3700c1ebf979dd7eadebc8b8431cd091de5c727314b4aff4",
     "ca:auto-us-exports": "e408a26bd269e07509774cb7d9959868a92fad61a318cf33a12a5a754219c746",
@@ -226,11 +226,241 @@
     "us:us-bea-inward-affiliate_income-china-2025": "6ace3fb69dd96918d969523e3cc46290941d51db31901ff44ecb3f43b7cf7f48"
   },
   "statisticalSignatures": {
-    "goods": "27b184b1cdfa608b042b5f680380c4d5be67a39092611ef57e3f3faac359dd38",
+    "goods": "a3b79371f9321ac3f6fd0eb7aeb12d7093cc829a506d27e3f649fa3cc7a63a48",
     "investment": "00042ac4df8992d2038d3388f854caeb4d12ed9164885fd71fe293b557740f5b",
-    "regional": "d5009bb3e79e03e29d454616317045991c354f223d210363865f39e2fcdee335"
+    "regional": "4708d0b22a70870ce8c3fb2830f2440bb68b7ed7b1efa098b8f1e268ba64c541"
   },
   "issues": [
+    {
+      "id": "week-2026-12-14",
+      "publishedAt": "2026-12-14T02:31:08.994Z",
+      "windowStart": "2026-12-07T02:31:08.994Z",
+      "windowEnd": "2026-12-14T02:31:08.994Z",
+      "title": "Canada policy briefing · week of 2026-12-14",
+      "lead": "Follow this week’s source developments, then ask whether implemented rules or measured Canadian outcomes changed.",
+      "sourceStatus": "partial",
+      "sourceLastSuccessfulRun": "2026-12-14T02:30:22.501Z",
+      "sourceFailures": 35,
+      "observationCount": 29,
+      "observations": [
+        {
+          "id": "auto-90a00a5264ac211dfaf5",
+          "title": "Minister Anand announces additional sanctions against Iranian individuals and entities",
+          "url": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-anand-announces-additional-sanctions-against-iranian-individuals-and-entities.html",
+          "detectedAt": "2026-12-14T02:30:22.501Z",
+          "publicationDate": "2026-12-10",
+          "sourceChangeType": "new_source",
+          "topics": [
+            "security"
+          ],
+          "story": {
+            "changed": "Source discovery detected 2026-12-14T02:30:22.501Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source first indexed · not necessarily a new policy"
+        },
+        {
+          "id": "auto-8a954b3a5882cb6f8ff3",
+          "title": "Minister Anand launches North Star: Canada’s Foreign Policy to strengthen Canadian strategic autonomy and national resilience",
+          "url": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-anand-launches-north-star-canadas-foreign-policy-to-strengthen-canadian-strategic-autonomy-and-national-resilience.html",
+          "detectedAt": "2026-12-14T02:30:22.501Z",
+          "publicationDate": "2026-12-09",
+          "sourceChangeType": "new_source",
+          "topics": [
+            "agriculture",
+            "energy",
+            "security",
+            "investment",
+            "agreements"
+          ],
+          "story": {
+            "changed": "Source discovery detected 2026-12-14T02:30:22.501Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source first indexed · not necessarily a new policy"
+        },
+        {
+          "id": "auto-ac7e6f25c03399f675a4",
+          "title": "Remarks by the Honourable Anita Anand, Minister of Foreign Affairs, unveiling North Star: Canada's Foreign Policy",
+          "url": "https://www.canada.ca/en/global-affairs/news/2026/12/remarks-by-the-honourable-anita-anand-minister-of-foreign-affairs-unveiling-north-star-canadas-foreign-policy.html",
+          "detectedAt": "2026-12-14T02:30:22.501Z",
+          "publicationDate": "2026-12-09",
+          "sourceChangeType": "new_source",
+          "topics": [
+            "agriculture",
+            "energy",
+            "finance",
+            "technology",
+            "security",
+            "investment",
+            "agreements"
+          ],
+          "story": {
+            "changed": "Source discovery detected 2026-12-14T02:30:22.501Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source first indexed · not necessarily a new policy"
+        },
+        {
+          "id": "auto-aa95790935b71fbeb3c6",
+          "title": "How China makes the case for a better world at the G20",
+          "url": "https://english.www.gov.cn/news/202612/13/content_WS6b1ea413c6d00ca5f9a0edc3.html",
+          "detectedAt": "2026-12-14T02:30:22.501Z",
+          "publicationDate": "2026-12-13",
+          "sourceChangeType": "new_source",
+          "topics": [
+            "technology",
+            "agreements"
+          ],
+          "story": {
+            "changed": "Source discovery detected 2026-12-14T02:30:22.501Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source first indexed · not necessarily a new policy"
+        },
+        {
+          "id": "auto-d454b0bfac02820eef10",
+          "title": "From APEC to G20, China's vision and actions for global economic cooperation",
+          "url": "https://english.www.gov.cn/news/202612/14/content_WS6b1f42d7c6d00ca5f9a0edea.html",
+          "detectedAt": "2026-12-14T02:30:22.501Z",
+          "publicationDate": "2026-12-14",
+          "sourceChangeType": "new_source",
+          "topics": [
+            "energy",
+            "technology",
+            "investment",
+            "agreements"
+          ],
+          "story": {
+            "changed": "Source discovery detected 2026-12-14T02:30:22.501Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source first indexed · not necessarily a new policy"
+        },
+        {
+          "id": "auto-c0c2df6a8e5b64493784",
+          "title": "China basically achieves zero out-of-pocket costs for childbirth under maternity insurance",
+          "url": "https://english.www.gov.cn/news/202612/12/content_WS6b1d322bc6d00ca5f9a0edab.html",
+          "detectedAt": "2026-12-13T02:59:00.757Z",
+          "publicationDate": "2026-12-12",
+          "sourceChangeType": "new_source",
+          "topics": [
+            "finance",
+            "technology",
+            "security"
+          ],
+          "story": {
+            "changed": "Source discovery detected 2026-12-13T02:59:00.757Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source first indexed · not necessarily a new policy"
+        },
+        {
+          "id": "auto-0f03584950d466ab917d",
+          "title": "Op-Ed by Ambassador Jamieson Greer: Why Trump’s targeted tariffs are needed",
+          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/op-ed-ambassador-jamieson-greer-why-trumps-targeted-tariffs-are-needed",
+          "detectedAt": "2026-12-12T04:14:35.657Z",
+          "publicationDate": null,
+          "sourceChangeType": "new_source",
+          "topics": [
+            "vehicles",
+            "energy",
+            "finance",
+            "technology",
+            "investment",
+            "agreements"
+          ],
+          "story": {
+            "changed": "Source discovery detected 2026-12-12T04:14:35.657Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source first indexed · not necessarily a new policy"
+        },
+        {
+          "id": "auto-59506b3304b279f6e0f4",
+          "title": "Xi to attend G20 summit in U.S.",
+          "url": "https://english.www.gov.cn/news/202612/11/content_WS6b1bd2fbc6d00ca5f9a0ed6e.html",
+          "detectedAt": "2026-12-12T04:14:35.657Z",
+          "publicationDate": "2026-12-11",
+          "sourceChangeType": "new_source",
+          "topics": [
+            "agreements"
+          ],
+          "story": {
+            "changed": "Source discovery detected 2026-12-12T04:14:35.657Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source first indexed · not necessarily a new policy"
+        }
+      ],
+      "reviewedChangeCount": 1,
+      "reviewed": [
+        {
+          "id": "china-seafood-relief",
+          "title": "Specified seafood and agricultural tariff relief",
+          "period": "Original suspension: 1 March–31 December 2026; extension through 31 December 2028 announced 4 November 2026",
+          "reviewedAt": "2026-12-01",
+          "baseline": false,
+          "story": {
+            "changed": "The original suspension of specified additional tariffs on canola meal, peas, lobster and crab ran to 31 December 2026. On 4 November, Canada announced an agreed extension through 31 December 2028.",
+            "why": "The policy question is whether Canadian growers and processors retain buyers, and whether higher-value processing stays in Canada.",
+            "regions": "Prairie growers and processors, and relevant food and seafood communities elsewhere, may face different demand and tariff effects; provincial magnitudes need local data."
+          },
+          "sources": [
+            {
+              "title": "Implemented China market-access and tariff changes",
+              "url": "https://www.canada.ca/en/global-affairs/news/2026/03/canada-secures-renewed-market-access-with-china-to-boost-exports-and-strengthen-economic-collaboration.html"
+            },
+            {
+              "title": "Extension of favourable access for canola meal, peas, lobster and crab through 2028",
+              "url": "https://www.canada.ca/en/global-affairs/news/2026/11/minister-sidhu-announces-extension-of-favourable-market-access-for-canadian-canola-meal-peas-lobsters-and-crab-through-2028.html"
+            }
+          ]
+        }
+      ],
+      "statisticalUpdates": [
+        {
+          "key": "goods",
+          "title": "U.S. goods trade",
+          "baseline": false,
+          "periods": [
+            "Canada: 2026-10",
+            "China: 2026-10"
+          ],
+          "status": "success",
+          "url": "https://ambitious-field-09c66cd10.1.azurestaticapps.net/#us-trade?view=overview",
+          "note": "Collected statistical values or coverage changed. Compare the source vintages before treating this as an economic change; revisions may affect earlier periods."
+        },
+        {
+          "key": "regional",
+          "title": "Canadian provincial exports",
+          "baseline": false,
+          "periods": [
+            "2026-10"
+          ],
+          "status": "success",
+          "url": "https://ambitious-field-09c66cd10.1.azurestaticapps.net/#canada-implications?layer=trade",
+          "note": "Collected statistical values or coverage changed. Compare the source vintages before treating this as an economic change; revisions may affect earlier periods."
+        }
+      ],
+      "watch": "For comparative analysis, match units, scope and reference periods. For policy analysis, check the operative instrument. For trend analysis, separate revisions and price changes from volumes and outcomes."
+    },
     {
       "id": "week-2026-11-23",
       "publishedAt": "2026-11-23T12:09:11.053Z",
@@ -978,6 +1208,5 @@
       "correctedAt": "2026-12-01T14:07:31.115Z",
       "correctionNote": "Policy scope, dates and status reconciled with reviewed records. Original edition dates and monitoring detection dates are retained."
     }
-  ],
-  "updatedAt": "2026-12-01T14:07:31.115Z"
+  ]
 }
