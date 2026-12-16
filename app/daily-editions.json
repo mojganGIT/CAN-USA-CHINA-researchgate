@@ -129342,8 +129342,8 @@
     },
     {
       "date": "2026-12-16",
-      "generatedAt": "2026-12-16T05:03:49.548Z",
-      "scanAt": "2026-12-16T05:03:49.548Z",
+      "generatedAt": "2026-12-16T20:19:37.792Z",
+      "scanAt": "2026-12-16T20:19:37.792Z",
       "status": "partial",
       "records": [
         {
@@ -130733,6 +130733,27 @@
       ],
       "sourceSummaries": [
         {
+          "id": "brief-5eaef6bdebaf34586872",
+          "title": "Xi says China, U.S. should remain committed to constructive relationship of strategic stability",
+          "relationship": "USA-China",
+          "topics": [
+            "agreements"
+          ],
+          "kind": "policy",
+          "reviewState": "source_reported",
+          "url": "https://english.www.gov.cn/news/202612/16/content_WS6b223df8c6d00ca5f9a0eff0.html",
+          "digest": "63e073cdd451516fc8fbba8dffe7771edefbfd929a64f0cd6c81a99ec66e9269",
+          "date": "2026-12-16",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "summary": {
+            "text": "MIAMI, United States, Dec. 15 -- Chinese President Xi Jinping said Tuesday that China and the United States should remain committed to their constructive relationship",
+            "method": "source_excerpt",
+            "label": "Automatic source summary",
+            "automatic": true,
+            "truncated": true
+          }
+        },
+        {
           "id": "brief-74ded32d3bf079ac918c",
           "title": "Lower crude oil prices reduced U.S.-Canada energy trade value in 2025 - U.S. Energy Information Administration (EIA)",
           "relationship": "Canada-USA",
@@ -130745,7 +130766,7 @@
           "url": "https://www.eia.gov/todayinenergy/detail.php?id=67904",
           "digest": "581ec6057d634ce63d7e1d2646bb0c723ae499673186cb9c4bb8c5f410fabb1f",
           "date": "2026-07-29",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "The value of energy trade between the United States and Canada fell by 11% in 2025 to an estimated $137 billion, according to data from",
             "method": "source_excerpt",
@@ -130875,7 +130896,7 @@
           "url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn26-23-eng.html",
           "digest": "f8ea75151c3b42e1161896a1507bcb54106fea02f49c0eca994a2ecb962ad435",
           "date": "2026-09-07",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "The surtax is introduced by Canada in response to the U.S. ’ imposition of Section 338 tariffs on goods imported into the U.S. from Canada.",
             "method": "source_excerpt",
@@ -130943,7 +130964,7 @@
           "url": "https://www.eia.gov/dnav/pet/pet_move_expc_dc_nus-nch_mbbl_a.htm",
           "digest": "57f63eb04cf1905e42f9e347402a95495353c3e2cee60607ac690c9cab23f4a2",
           "date": null,
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "This page uses JavaScipt Please use Internet Explorer 3+ or Netscape Navigator 3+ Make sure that JavaScript is enabled in your browser Exports by Destination",
             "method": "source_excerpt",
@@ -130964,7 +130985,7 @@
           "url": "https://www.eia.gov/dnav/ng/ng_move_poe2_dcu_NUS-NCH_a.htm",
           "digest": "6571cbb0da4b18923f7f205f9e662e5e70122d79e18957f78b3381a1b690730a",
           "date": null,
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "This page uses JavaScipt Please use Internet Explorer 3+ or Netscape Navigator 3+ Make sure that JavaScript is enabled in your browser U.S. Natural Gas",
             "method": "source_excerpt",
@@ -131057,7 +131078,7 @@
           "url": "https://english.www.gov.cn/news/202611/25/content_WS6b06c4b4c6d00ca5f9a0e99f.html",
           "digest": "ac9b0bd2f781f4dcf2f2f1bc4c501452e04e705df7698854f77dd39146aef210",
           "date": "2026-11-25",
-          "checkedAt": "2026-12-03T13:30:33.421Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "Both sides will continue to strengthen communication through the working group and work toward addressing each other's concerns in the agricultural sector to promote sound,",
             "method": "source_excerpt",
@@ -131080,7 +131101,7 @@
           "url": "https://international.canada.ca/en/global-affairs/consultations/trade/2026-04-07-electric-vehicules",
           "digest": "7cf2cd7914e76348b4fd7ef646da733592c4bc0346a03d90b75b04059bb3bf6b",
           "date": "2026-04-02",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "As part of the preliminary joint arrangement between Canada and the People’s Republic of China, Canada committed to establish an annual import quota for electric",
             "method": "source_excerpt",
@@ -131126,7 +131147,7 @@
           "url": "https://international.canada.ca/en/global-affairs/corporate/reports/chief-economist/monthly/2026-08",
           "digest": "bc94d966b2cbb75bdadc403bb22ae4f50139985d82ab9a0e68127243b037dac9",
           "date": "2026-08-06",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "Canada’s exports of goods and services increased 2.1% in August (see the m/m column in Table 1).",
             "method": "source_excerpt",
@@ -131147,7 +131168,7 @@
           "url": "https://www.international.gc.ca/trade-commerce/controls-controles/notices-avis/1168.aspx?lang=eng",
           "digest": "aa260e524709e63e1b1522baff37d16b4df53d9a2d776194fbfdb471cefae216",
           "date": "2015-11-17",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "1.1 EVs: Items 195 (1) to (3) of the Import Control List , namely vehicles that originate in China and are classified under tariff item",
             "method": "source_excerpt",
@@ -131171,7 +131192,7 @@
           "url": "https://international.canada.ca/en/global-affairs/corporate/reports/chief-economist/state-trade/2026",
           "digest": "996103bb0f0978b2688c4bd37a58bca7abaf1569f5459fcc82b2bc3cd273fd42",
           "date": "2025-06-23",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "I am pleased to present Canada’s 2026 State of Trade Report, which offers a comprehensive snapshot of Canada’s international trade and economic performance in 2025.",
             "method": "source_excerpt",
@@ -131195,7 +131216,7 @@
           "url": "https://international.canada.ca/en/global-affairs/corporate/reports/chief-economist/state-trade/2026",
           "digest": "996103bb0f0978b2688c4bd37a58bca7abaf1569f5459fcc82b2bc3cd273fd42",
           "date": "2025-06-23",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "I am pleased to present Canada’s 2026 State of Trade Report, which offers a comprehensive snapshot of Canada’s international trade and economic performance in 2025.",
             "method": "source_excerpt",
@@ -131217,7 +131238,7 @@
           "url": "https://www.norad.mil/About-NORAD/NORAD-Missions/",
           "digest": "b01a6a0ebba699019c70e449a9d48f8affe128edbaea44c64226ea2e2163e76a",
           "date": null,
-          "checkedAt": "2026-12-15T08:42:30.707Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "The renewal of the NORAD Agreement in May 2006 added a maritime warning mission, which entails a shared awareness and understanding of the activities conducted",
             "method": "source_excerpt",
@@ -131240,7 +131261,7 @@
           "url": "https://international.canada.ca/en/global-affairs/corporate/transparency/briefing-documents/parliamentary-committee/2020-01-30-cacn",
           "digest": "b01e65087efd52316d9e37aacba3bb20f59cef1e279bb34e27443bffbf3a5dfd",
           "date": "2025-08-25",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "In the House of Commons on December 10, 2019, Albas discussed Canada’s changing relationship with China.",
             "method": "source_excerpt",
@@ -131262,7 +131283,7 @@
           "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds589_e.htm",
           "digest": "810cede93a3b0d755d953975d3d485ca844588b4be9caf4128ac28d4de240756",
           "date": null,
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "On 9 September 2019, Canada requested consultations with China regarding the following two sets of measures allegedly affecting the importation of canola seed (intended for",
             "method": "source_excerpt",
@@ -131285,7 +131306,7 @@
           "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds636_e.htm",
           "digest": "0ca302785ea4e844724020279883a921c97b8683320e77e93dbb2004374b0a98",
           "date": null,
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "On 20 March 2025, Canada requested consultations with China with respect to measures, adopted pursuant to a domestic “antidiscrimination investigation”, imposing a 100% ad valorem",
             "method": "source_excerpt",
@@ -131308,7 +131329,7 @@
           "url": "https://www.international.gc.ca/country_news-pays_nouvelles/2026-11-16-china-chine.aspx?lang=eng",
           "digest": "92f85bc6c623f988774ed0bc6d0188d96ae4c9a91c1dba563f1366086a0ac753",
           "date": "2026-10-23",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "Building on the momentum of the joint trade arrangement from January 2026, Canada and China are increasing bilateral trade through a series of new measures.",
             "method": "source_excerpt",
@@ -131332,7 +131353,7 @@
           "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/sor-dors235-eng.html",
           "digest": "2432862511f34701ecf9b69f9c360e690f9735d5c7b31857cd6cb33be127eec0",
           "date": "2026-11-18",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, makes the annexed Order Amending the United States Surtax Remission",
             "method": "source_excerpt",
@@ -131354,7 +131375,7 @@
           "url": "https://www.pm.gc.ca/en/news/statements/2021/02/23/roadmap-renewed-us-canada-partnership",
           "digest": "21778eb97d404cc2ca6f69376f9a36310cdb9e2e6b9a5c29b5e8fd4b28a3708d",
           "date": "2021-02-23",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "They agreed to strengthen comprehensive and cross-sectoral efforts to control the pandemic, collaborate on public health responses, and build resilience against future outbreaks.",
             "method": "source_excerpt",
@@ -131375,7 +131396,7 @@
           "url": "https://inspection.canada.ca/en/exporting-food-plants-animals/food-exports/requirements-library/peoples-republic-china-cifer",
           "digest": "806eb5bf7ca38e944404abef423c14b38f15d117e272adc691b65c938b904ccc",
           "date": "2022-07-25",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "Starting June 1, 2026 , China is implementing changes to its requirements for registration in the China Import Food Enterprise Registration (CIFER) system, which are",
             "method": "source_excerpt",
@@ -131398,7 +131419,7 @@
           "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260429/dq260429b-eng.htm",
           "digest": "cc2e14c7dce6a1817257ec458d2d68ca9b1af2815abe54be8b6972312835a0e9",
           "date": "2026-04-29",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "The stock of foreign direct investment in Canada increased by $103.0 billion (+6.9%) to reach $1,600.5 billion by the end of 2025.",
             "method": "source_excerpt",
@@ -131421,7 +131442,7 @@
           "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260429/dq260429b-eng.htm",
           "digest": "cc2e14c7dce6a1817257ec458d2d68ca9b1af2815abe54be8b6972312835a0e9",
           "date": "2026-04-29",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "The stock of foreign direct investment in Canada increased by $103.0 billion (+6.9%) to reach $1,600.5 billion by the end of 2025.",
             "method": "source_excerpt",
@@ -131443,7 +131464,7 @@
           "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261104/dq261104a-eng.htm",
           "digest": "ffe493475bb3a076b064f23cfcd57ee0a5be967cda57b2aeaca01b3d84104533",
           "date": "2026-11-04",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "In September, Canada's merchandise exports edged up 0.2%, while imports decreased 0.3%.",
             "method": "source_excerpt",
@@ -131465,7 +131486,7 @@
           "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261104/dq261104a-eng.htm",
           "digest": "ffe493475bb3a076b064f23cfcd57ee0a5be967cda57b2aeaca01b3d84104533",
           "date": "2026-11-04",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "In September, Canada's merchandise exports edged up 0.2%, while imports decreased 0.3%.",
             "method": "source_excerpt",
@@ -131488,7 +131509,7 @@
           "url": "https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/",
           "digest": "d1c6f66a17934bd4468fb1d16370e275e7d02725591dd37f2992ec433d78575b",
           "date": "2026-11-19",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "The three heads of state had an in-depth exchange of views on the current international situation and committed to maintaining strategic stability and international security.",
             "method": "source_excerpt",
@@ -131698,7 +131719,7 @@
           "url": "https://www.canada.ca/en/privy-council/services/canada-fentanyl-czar.html",
           "digest": "492aa1a54ea9ec6470e4d495a6b0db0d8d4b65f8e9eab6c8f5205447990f03d6",
           "date": "2025-03-13",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "summary": {
             "text": "Since 2025, the Government of Canada has tabled significant legislation to strengthen criminal laws and give police tools to address and dismantle the illegal fentanyl",
             "method": "source_excerpt",
@@ -131713,35 +131734,35 @@
           "url": "https://www.canada.ca/en/global-affairs/news/2026/03/canada-secures-renewed-market-access-with-china-to-boost-exports-and-strengthen-economic-collaboration.html",
           "digest": "d6b8911041079155deb23e5ec9a7ed188485a697a0529633ad044568beccd238",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-03T20:25:46.807Z"
         },
         {
           "url": "https://www.canada.ca/en/department-finance/news/2024/08/surtax-on-chinese-made-electric-vehicles.html",
           "digest": "60d84e63a55cc870023d5dff6a7aa9bb5c8005396d79d309c07853b1e5fe7014",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-03T20:25:46.807Z"
         },
         {
           "url": "https://www.international.gc.ca/transparency-transparence/indo-pacific-indo-pacifique/index.aspx?lang=eng",
           "digest": "33856671feb5f743fffbcb6d17c706ecc385433ec52d5d4e0a19f54277e6aeb9",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T22:45:18.750Z"
         },
         {
           "url": "https://www.canada.ca/en/department-national-defence/corporate/reports-publications/north-strong-free-2024.html",
           "digest": "205dc67de22ddb3117823ef8f30c07181aea20ca3397694876794fed1780181f",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-03T20:25:46.807Z"
         },
         {
           "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2022/05/policy-statement--securing-canadas-telecommunications-system.html",
           "digest": "7d746f4db7a441eaf1420869616ed6b19d100ef9904d5b30f8547f6140ee6cf4",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-03T20:25:46.807Z"
         },
         {
@@ -131755,14 +131776,14 @@
           "url": "https://international.canada.ca/en/global-affairs/consultations/trade/2026-04-07-electric-vehicules",
           "digest": "7cf2cd7914e76348b4fd7ef646da733592c4bc0346a03d90b75b04059bb3bf6b",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T22:45:18.750Z"
         },
         {
           "url": "https://inspection.canada.ca/en/exporting-food-plants-animals/food-exports/requirements-library/peoples-republic-china-cifer",
           "digest": "806eb5bf7ca38e944404abef423c14b38f15d117e272adc691b65c938b904ccc",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:16:57.665Z"
         },
         {
@@ -131776,7 +131797,7 @@
           "url": "https://ised-isde.canada.ca/site/investment-canada-act/en/policy-regarding-foreign-investments-state-owned-enterprises-critical-minerals-under-investment",
           "digest": "ce3883138cb59e54222c28aaeb4ca3e09c10867d11715508958d4a42dfc2c432",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:16:57.665Z"
         },
         {
@@ -131818,7 +131839,7 @@
           "url": "https://www.canada.ca/en/privy-council/services/canada-fentanyl-czar/implementation-update.html",
           "digest": "0c6d2e1a26df9722d8502cb455d299577f1f0cf918387220ca9dfcf421ef04df",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-03T20:25:46.807Z"
         },
         {
@@ -131839,14 +131860,14 @@
           "url": "https://www.canada.ca/en/natural-resources-canada/news/2020/01/canada-and-us-finalize-joint-action-plan-on-critical-minerals-collaboration.html",
           "digest": "35482894390df5c9113548009ebe2677b537ec065d70c1ca04b11131d0f72cab",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-03T20:25:46.807Z"
         },
         {
           "url": "https://ustr.gov/issue-areas/enforcement/section-301-investigations/tariff-actions",
           "digest": "68adbfdd8db69eb348e734d3fe9c3ffbbb48b7a935fc957e04818c839a3cdd3d",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-03T20:25:46.807Z"
         },
         {
@@ -131867,7 +131888,7 @@
           "url": "https://www.fcc.gov/supplychain/coveredlist",
           "digest": "8db85193d82b7c5273581dbbbd51d95a8baa796eb56857f2cfb62748ca5ed462",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-16T05:03:49.548Z"
         },
         {
@@ -131895,7 +131916,7 @@
           "url": "https://ustr.gov/phase-one",
           "digest": "0d657a60e7216e8ebc59b226ff2be1d86b1a1b853c209afdaaddadf1f8ef6329",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:27:03.879Z"
         },
         {
@@ -131909,21 +131930,21 @@
           "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
           "digest": "2d73b8ef20c45b9c0a1931fda88647a2c4d63271cef7ef5093aa4c525968321e",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:16:57.665Z"
         },
         {
           "url": "https://www.whitehouse.gov/presidential-actions/2025/03/immediate-measures-to-increase-american-mineral-production/",
           "digest": "30ef5dc1addf546fd27f323701ab8d736a5494aeb039f81dc7743ba6b68f479a",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:16:57.665Z"
         },
         {
           "url": "https://international.canada.ca/en/global-affairs/corporate/reports/chief-economist/monthly/2026-08",
           "digest": "bc94d966b2cbb75bdadc403bb22ae4f50139985d82ab9a0e68127243b037dac9",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T22:45:18.750Z"
         },
         {
@@ -131937,14 +131958,14 @@
           "url": "https://www.eics-scei.gc.ca/report-rapport/Imports_of_electric_vehicles_from_China.htm",
           "digest": "487f6a43091d8bbb84351c7d60818aa354199fd468d75115e9c635c1a81eb48f",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-12T04:14:35.657Z"
         },
         {
           "url": "https://www.international.gc.ca/trade-commerce/controls-controles/notices-avis/1168.aspx?lang=eng",
           "digest": "aa260e524709e63e1b1522baff37d16b4df53d9a2d776194fbfdb471cefae216",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T22:45:18.750Z"
         },
         {
@@ -131958,7 +131979,7 @@
           "url": "https://lgcorp.com/media/release/30700",
           "digest": "c2392610741e7c3dfff8a2c5809fa249b5a982a7610c8b0254963c8181f4cdf7",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:27:03.879Z"
         },
         {
@@ -131972,14 +131993,14 @@
           "url": "https://www.cer-rec.gc.ca/en/data-analysis/facilities-we-regulate/canadas-pipeline-system/2026/crude-oil/",
           "digest": "544d9794d46fa1a0191338c1b31ed565422ca9a774cd067587abe494f5ba20c6",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T22:45:18.750Z"
         },
         {
           "url": "https://cer-rec.gc.ca/en/data-analysis/facilities-we-regulate/canadas-pipeline-system/2026/natural-gas/index.html",
           "digest": "48c012411f08524720f5290022e4abc268fd335f741be612cef5d838b1d59ef3",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-08T22:26:50.352Z"
         },
         {
@@ -131993,98 +132014,98 @@
           "url": "https://www.lngcanada.ca/news/media-kit/",
           "digest": "f5af9a40452b06257ea3f824b9d3b4d7eefdc744a541bd9a7b7c2ba82085d8f6",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-04T03:37:21.285Z"
         },
         {
           "url": "https://www.sec.gov/Archives/edgar/data/1086888/000108688826000080/q22026pressrelease.htm",
           "digest": "1615d7c13a735d84e2825b573803eb12bfe5848c4e60b9c8afdfe1e42f8382ce",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:16:57.665Z"
         },
         {
           "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260429/cg-b002-eng.htm",
           "digest": "c472369f171db169363d2f33f76025c93addea21f7997b66ba749c91d82005f9",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-24T12:12:14.571Z"
         },
         {
           "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260429/dq260429b-eng.htm",
           "digest": "cc2e14c7dce6a1817257ec458d2d68ca9b1af2815abe54be8b6972312835a0e9",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:16:57.665Z"
         },
         {
           "url": "https://international.canada.ca/en/global-affairs/corporate/reports/chief-economist/state-trade/2026",
           "digest": "996103bb0f0978b2688c4bd37a58bca7abaf1569f5459fcc82b2bc3cd273fd42",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T22:45:18.750Z"
         },
         {
           "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/03/minister-jolys-statement-on-the-outcome-of-the-further-national-security-review-of-tiktok-technology-canada-inc-under-the-investment-canada-act.html",
           "digest": "cf1cdbfe0b79ac0b884cfb8585478f03e9508e7bf201e8a5b12c4e7ecc43992d",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-04T03:37:21.285Z"
         },
         {
           "url": "https://www.whitehouse.gov/presidential-actions/2026/10/further-modifying-the-scope-of-products-of-canada-subject-to-the-additional-duties-imposed-to-offset-canadian-discrimination-against-the-commerce-of-the-united-states-with-respect-to-motor-vehicles/",
           "digest": "be5495e0423afbd96548d2d10d3cd56b20b680dd6c6d5e7d806a0acd0e2df496",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:16:57.665Z"
         },
         {
           "url": "https://www.tradecommissioner.gc.ca/en/market-industry-info/search-country-region/country/canada-united-states-export/us-tariffs/answers-common-questions-tariffs.html",
           "digest": "839033b4d7fb137221a07920a3bf24df370ab10adbd6ca9ec0d62e9ea0cddf22",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-04T03:37:21.285Z"
         },
         {
           "url": "https://www.canada.ca/en/department-finance/programs/financial-sector-policy/joint-statement-on-launch-canada-china-financial-working-group.html",
           "digest": "012eabb235460f63ea3d1e1d507dc1e99061931b225006c28c89e5fd353aa980",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-04T03:37:21.285Z"
         },
         {
           "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-05/html/2026-20341.htm",
           "digest": "c893c9c7fef3536d32435053bf2051c1f2f6c72fc9f8c97efc72f8857854bd00",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-04T03:37:21.285Z"
         },
         {
           "url": "https://ised-isde.canada.ca/site/ised/en/research-and-business-intelligence/industry-sector-intelligence/manufacturing-industries/aerospace-and-defence/state-canadas-defence-industry",
           "digest": "a3079d70bf46064f94cf29458d138e4968fa210111db71708c0bee656aa4e4c4",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:16:57.665Z"
         },
         {
           "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261009/dq261009a-eng.htm",
           "digest": "a3c930fb52bd2dfd45a02a5354ded8df6a199993d46505a3d7b75eda0adcd9d4",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-24T12:12:14.571Z"
         },
         {
           "url": "https://agriculture.canada.ca/en/sector/crops/reports-statistics/canada-outlook-principal-field-crops-2026-09-25",
           "digest": "22eeb5b7eb611fbe36f331163046d2e2edf30640497677e018c739af0ad2861f",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:16:57.665Z"
         },
         {
           "url": "https://open.canada.ca/data/dataset/4ff317bb-fd06-480d-a14c-3d00837f1c13",
           "digest": "78dd5ca0b3be803b82235413426931d4519526e1f717a2b7fc14067afd9cde5f",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-16T05:03:49.548Z"
         },
         {
@@ -132098,35 +132119,35 @@
           "url": "https://www.pm.gc.ca/en/news/statements/2026/01/16/canada-china-economic-and-trade-cooperation-roadmap",
           "digest": "89b2340a076cba0ca078335ac2c46e474d19de4a9726ae35e7d71574b70ff998",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-04T03:37:21.285Z"
         },
         {
           "url": "https://www.census.gov/foreign-trade/balance/c1220.html",
           "digest": "7ec6f544326167a1d7bb40bd8f138171ea76559276f7787a812f02dbc57460df",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-08T22:26:50.352Z"
         },
         {
           "url": "https://www.census.gov/foreign-trade/balance/c5700.html",
           "digest": "673505277e9f7f9aba7cae4106187cd2ef65f046a4e651a5115178dfab369478",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-08T22:26:50.352Z"
         },
         {
           "url": "https://www.ustr.gov/countries-regions/americas/canada",
           "digest": "4ad40a5604360dc352e1ce6184a218604603d86f7650ec7688f3722363c06be1",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-04T05:07:24.407Z"
         },
         {
           "url": "https://www.ustr.gov/countries-regions/china-mongolia-taiwan/peoples-republic-china",
           "digest": "54cb61a7b3b23f1bcfd7b530acb6de02d979eb1ee912e18f55852aa40f6b1ef2",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-04T05:07:24.407Z"
         },
         {
@@ -132154,48 +132175,48 @@
           "url": "https://www.eia.gov/todayinenergy/detail.php?id=67904",
           "digest": "581ec6057d634ce63d7e1d2646bb0c723ae499673186cb9c4bb8c5f410fabb1f",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-15T08:42:30.707Z"
         },
         {
           "url": "https://www.eia.gov/dnav/pet/pet_move_expc_dc_nus-nch_mbbl_a.htm",
           "digest": "57f63eb04cf1905e42f9e347402a95495353c3e2cee60607ac690c9cab23f4a2",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-01T00:06:56.749Z"
         },
         {
           "url": "https://www.eia.gov/dnav/ng/ng_move_poe2_dcu_NUS-NCH_a.htm",
           "digest": "6571cbb0da4b18923f7f205f9e662e5e70122d79e18957f78b3381a1b690730a",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-01T00:06:56.749Z"
         },
         {
           "url": "https://www.bea.gov/news/2026/direct-investment-country-and-industry-2025",
           "digest": "528923ec8147dbf742f2e489bf2fdd6b3d87ddd351cc1c072d4e4dccc1ec1824",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-04T05:07:24.407Z"
         },
         {
           "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2024/september/ustr-finalizes-action-china-tariffs-following-statutory-four-year-review",
           "digest": "d7a199a1c321ca49bff2a5ed78a458e8b249814d2c40d9b0dcbad03524a50d41",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-04T05:07:24.407Z"
         },
         {
           "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/3b85471",
           "digest": "3d07b370e3c95596fa55d47b104ab8452d20d42676870e6ecff0713936f608b9",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-04T05:07:24.407Z"
         },
         {
           "url": "https://www.bis.gov/connected-vehicles",
           "digest": "80b4b2a32dadd6d212513fe2e7527bed54959b3d4bdec4db16c75f153fc8ab4c",
-          "status": "success",
+          "status": "failed",
           "checkedAt": "2026-12-16T05:03:49.548Z",
           "lastChanged": "2026-11-22T15:27:03.879Z"
         },
@@ -132203,34 +132224,34 @@
           "url": "https://ustr.gov/trade-agreements/free-trade-agreements/united-states-mexico-canada-agreement/fact-sheets/rebalancing",
           "digest": "e3e367b3b28226120f4edc8a2e1329a5e6b519e8863b09ca556bcd6567403cfc",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-04T05:07:24.407Z"
         },
         {
           "url": "https://www.ustr.gov/about-us/policy-offices/press-office/press-releases/2020/february/ustr-announces-formation-bilateral-evaluation-and-dispute-resolution-office-pursuant-us-china-phase",
           "digest": "b4ed39836263536a3473ba3818cab980b688ba8bd527a7b7fac39ccb9abc6ca4",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-04T05:07:24.407Z"
         },
         {
           "url": "https://www.ustr.gov/trade-agreements/free-trade-agreements/united-states-mexico-canada-agreement/fact-sheets/supporting",
           "digest": "04e02042542fa9666e82f863a5a286c97adcdf99f266e53a1879828f2c16762c",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-04T05:07:24.407Z"
         },
         {
           "url": "https://www.ustr.gov/trade-agreements/free-trade-agreements/united-states-mexico-canada-agreement/fact-sheets/modernizing",
           "digest": "aca96dfc7527dcae6a65b4318426a9cfbe29e4f936a4be37d2205066e679a3d4",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-04T05:07:24.407Z"
         },
         {
           "url": "https://media.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples",
           "digest": "0e8af4e8d2226a580519849daac897e4fc44e0b9c7f7fe39bc8ccbea787363e7",
-          "status": "success",
+          "status": "failed",
           "checkedAt": "2026-12-16T05:03:49.548Z",
           "lastChanged": "2026-11-22T15:27:03.879Z"
         },
@@ -132238,42 +132259,42 @@
           "url": "https://home.treasury.gov/news/press-releases/sb0667",
           "digest": "2d73b8ef20c45b9c0a1931fda88647a2c4d63271cef7ef5093aa4c525968321e",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:16:57.665Z"
         },
         {
           "url": "https://home.treasury.gov/news/press-releases/sb0652/",
           "digest": "2d73b8ef20c45b9c0a1931fda88647a2c4d63271cef7ef5093aa4c525968321e",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:16:57.665Z"
         },
         {
           "url": "https://www.cfius.gov/resources/excepted-foreign-states/",
           "digest": "73422323cf04af47f6b49992b307f19c6d58a9cffce123a00dfdf5c15a3527bf",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:16:57.665Z"
         },
         {
           "url": "https://www.cfius.gov/resources/faqs/",
           "digest": "9115afde1d6527cfc7bc6642c22037b394022a50d4969145e3243b2416128fc7",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:16:57.665Z"
         },
         {
           "url": "https://ofac.treasury.gov/faqs/898",
           "digest": "5422be4eb60fb98f3c6cc9a24f51bfdbc3c3a4b6b4de0a2a7d67c6221abbb66d",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:16:57.665Z"
         },
         {
           "url": "https://www.norad.mil/About-NORAD/NORAD-Missions/",
           "digest": "b01a6a0ebba699019c70e449a9d48f8affe128edbaea44c64226ea2e2163e76a",
-          "status": "failed",
-          "checkedAt": "2026-12-15T08:42:30.707Z",
+          "status": "success",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T22:45:18.750Z"
         },
         {
@@ -132294,14 +132315,14 @@
           "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/389465e",
           "digest": "d7f1caa3987641d0204cee28c1463c7ae6e0e9ffea104a53541ae0a58d0ea7ef",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-04T05:07:24.407Z"
         },
         {
           "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2018/june/ustr-issues-tariffs-chinese-products",
           "digest": "f0d218199efbc29d6841fa441c39be75cd4b941636cd29ae290b24407fb3cf20",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-04T05:07:24.407Z"
         },
         {
@@ -132322,13 +132343,13 @@
           "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/september/ambassador-greer-issues-statement-announcement-recommendations-us-china-board-trade",
           "digest": "e16abd784ef7a5f81637c8471d6b6b6d29d48c797117e5662e3f31354442c037",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-04T05:07:24.407Z"
         },
         {
           "url": "https://english.mofcom.gov.cn/News/SignificantNews/art/2026/art_4563e1bf2d9a45d38a4663496815d2e0.html",
           "digest": "0c2cefc49f96907a82365d58b715c3e4c24dd2f5313d8741df14c3fd58947306",
-          "status": "success",
+          "status": "failed",
           "checkedAt": "2026-12-16T05:03:49.548Z",
           "lastChanged": "2026-11-04T05:07:24.407Z"
         },
@@ -132336,7 +132357,7 @@
           "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/430e931",
           "digest": "1f330e6408dff3ea5e97b6515571dd3474ee6037ba64d54423020cfa0cc3552d",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-04T05:07:24.407Z"
         },
         {
@@ -132357,112 +132378,112 @@
           "url": "https://www.whitehouse.gov/releases/2026/02/ninth-meeting-of-the-north-american-drug-dialogue/",
           "digest": "b55348384c1deb48557212972991e50c3c5a3a0a003f0ee9ca912c29bd701d83",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:16:57.665Z"
         },
         {
           "url": "https://www.canada.ca/en/privy-council/services/canada-fentanyl-czar.html",
           "digest": "492aa1a54ea9ec6470e4d495a6b0db0d8d4b65f8e9eab6c8f5205447990f03d6",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-04T19:08:39.406Z"
         },
         {
           "url": "https://international.canada.ca/en/global-affairs/corporate/transparency/briefing-documents/parliamentary-committee/2020-01-30-cacn",
           "digest": "b01e65087efd52316d9e37aacba3bb20f59cef1e279bb34e27443bffbf3a5dfd",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T22:45:18.750Z"
         },
         {
           "url": "https://www.canada.ca/en/global-affairs/news/2018/11/joint-outcomes-of-the-first-canada-china-economic-and-financial-strategic-dialogue.html",
           "digest": "4f1b9e961ccd7790159bbe68b30781cb1e92fe700c864331706f7eec04452fb8",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-11T00:36:21.214Z"
         },
         {
           "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds589_e.htm",
           "digest": "810cede93a3b0d755d953975d3d485ca844588b4be9caf4128ac28d4de240756",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T22:45:18.750Z"
         },
         {
           "url": "https://www.canada.ca/en/global-affairs/news/2020/07/canada-takes-action-following-passage-of-national-security-legislation-for-hong-kong.html",
           "digest": "f95644548e9c1ea662fa0523145767a628eca98d95b38823fa698732064f8ced",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-11T00:36:21.214Z"
         },
         {
           "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2022/10/government-of-canada-orders-the-divestiture-of-investments-by-foreign-companies-in-canadian-critical-mineral-companies.html",
           "digest": "9407c707ae83fbffec2f2312b5169fa6d10ab7b02d5899454e4f16eb205eeb0c",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-11T00:36:21.214Z"
         },
         {
           "url": "https://www.ised-isde.canada.ca/site/investment-canada-act/en/national-security-decisions",
           "digest": "0f9a7271281da1510b6cbf88ac1e65ceb04cafde98993c172de30a7d54ce22f7",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:16:57.665Z"
         },
         {
           "url": "https://www.canada.ca/en/government/system/digital-government/policies-standards/policy-service-digital-announcements/direction-tiktok.html",
           "digest": "68c5514fedc3476df22e3634edca00f1586b263a704c4c8e532b589780a962d5",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-11T00:36:21.214Z"
         },
         {
           "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2023/02/statement-by-minister-fortier-announcing-a-ban-on-the-use-of-tiktok-on-government-mobile-devices.html",
           "digest": "bc063ede54fd25efb659367a6416dd877b77ad805e76f45d07d60d9faf595a31",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-11T00:36:21.214Z"
         },
         {
           "url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn24-32-eng.html",
           "digest": "f62bd042757bc0a827a4a115d7db71a0ffe1179959f6811c36815de34c7f22a2",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-11T00:36:21.214Z"
         },
         {
           "url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn24-36-eng.html",
           "digest": "78f73c04e1855f82ecefc245e9c2c30de658953c54643a63b8c606ef47d5ca40",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-11T00:36:21.214Z"
         },
         {
           "url": "https://www.canada.ca/en/global-affairs/news/2025/03/statement-by-ministers-ng-macaulay-and-lebouthillier-on-chinas-anti-discrimination-investigation.html",
           "digest": "5ec1284a25d910b41421e6facc29c751408932b5f4f18e5e143af63f2f9cb804",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-11T00:36:21.214Z"
         },
         {
           "url": "https://www.canada.ca/en/agriculture-agri-food/news/2025/03/government-of-canada-announces-support-for-agricultural-sector-following-the-imposition-of-tariffs-by-china.html",
           "digest": "4267e4902290e5c30e2005c32f6fe5d5ff27075586474186603248696370c857",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-11T00:36:21.214Z"
         },
         {
           "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds636_e.htm",
           "digest": "0ca302785ea4e844724020279883a921c97b8683320e77e93dbb2004374b0a98",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T22:45:18.750Z"
         },
         {
           "url": "https://www.canada.ca/en/global-affairs/news/2025/08/statement-by-ministers-sidhu-and-macdonald-on-chinas-preliminary-anti-dumping-measures-on-imports-of-canola-seed-from-canada.html",
           "digest": "8fd9c962feec051b3b4e0bad57fe1fa1edd2567548453065c9cca6a8bc2f3322",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-11T00:36:21.214Z"
         },
         {
@@ -132476,34 +132497,34 @@
           "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2020/february/ustr-announces-formation-bilateral-evaluation-and-dispute-resolution-office-pursuant-us-china-phase",
           "digest": "b4ed39836263536a3473ba3818cab980b688ba8bd527a7b7fac39ccb9abc6ca4",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-11T00:36:21.214Z"
         },
         {
           "url": "https://home.treasury.gov/news/press-releases/jy1760",
           "digest": "2d73b8ef20c45b9c0a1931fda88647a2c4d63271cef7ef5093aa4c525968321e",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:16:57.665Z"
         },
         {
           "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program/program-regulations",
           "digest": "2d73b8ef20c45b9c0a1931fda88647a2c4d63271cef7ef5093aa4c525968321e",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:16:57.665Z"
         },
         {
           "url": "https://home.treasury.gov/news/press-releases/jy2687",
           "digest": "2d73b8ef20c45b9c0a1931fda88647a2c4d63271cef7ef5093aa4c525968321e",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:16:57.665Z"
         },
         {
           "url": "https://www.bis.gov/press-release/commerce-finalizes-rule-secure-connected-vehicle-supply-chains-foreign-adversary-threats",
           "digest": "41b32e9c36ae8384b83f668932f9c7ddb602625c3f248ee3388840dc6ed308e3",
-          "status": "success",
+          "status": "failed",
           "checkedAt": "2026-12-16T05:03:49.548Z",
           "lastChanged": "2026-11-22T15:27:03.879Z"
         },
@@ -132511,125 +132532,125 @@
           "url": "https://www.canada.ca/en/department-finance/programs/international-trade-finance-policy/measures-steel-aluminum-businesses/countermeasures-response-unjustified-tariffs-canadian-steel-aluminum-products.html",
           "digest": "47eb85edba5e9178f8dc647c4e4c8432083d7696064a88f49d04ab96185f9cd1",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-11T00:36:21.214Z"
         },
         {
           "url": "https://www.canada.ca/en/department-finance/news/2019/05/canada-eliminates-countermeasures-as-the-united-states-lifts-tariffs-on-canadian-steel-and-aluminum.html",
           "digest": "4e2ffe0fbd1c7977702f5cb3eb8d7d3e2329da10b6e5696b405e67bd14ed7fb5",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-11T00:36:21.214Z"
         },
         {
           "url": "https://www.canada.ca/en/global-affairs/news/2019/05/joint-statement-by-the-united-states-and-canada-on-section-232-duties-on-steel-and-aluminum.html",
           "digest": "10f10a1d535215d4c71cd416dca521d1af21335a5a9b70c328368608253f62bf",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-11T00:36:21.214Z"
         },
         {
           "url": "https://www.pm.gc.ca/en/news/statements/2021/02/23/roadmap-renewed-us-canada-partnership",
           "digest": "21778eb97d404cc2ca6f69376f9a36310cdb9e2e6b9a5c29b5e8fd4b28a3708d",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:27:03.879Z"
         },
         {
           "url": "https://www.canada.ca/en/department-national-defence/corporate/reports-publications/proactive-disclosure/nddn-main-estimates-2-may-2023/domestic-continental-defence.html",
           "digest": "a2b3c23f8be0a5255cf3167a4dabe03d02e9c672334a6646c2a5aa00b857c612",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-11T00:36:21.214Z"
         },
         {
           "url": "https://www.canada.ca/en/department-national-defence/news/2022/06/north-american-aerospace-defense-command-norad.html",
           "digest": "64def1b216a1c5a6e5c5db05f7c64c45cf1447dc7e6caa361b1354fa00d3f201",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-11T00:36:21.214Z"
         },
         {
           "url": "https://www.pm.gc.ca/en/news/statements/2023/03/24/prime-minister-trudeau-and-president-biden-joint-statement",
           "digest": "1e05f09150bb61f0f6ce09450708f19b89e8d4da8ad606363a6135cfb5a1ab8c",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-11T00:36:21.214Z"
         },
         {
           "url": "https://www.canada.ca/en/natural-resources-canada/news/2024/05/government-of-canada-and-the-united-states-co-invest-to-strengthen-critical-mineral-value-chains.html",
           "digest": "14db241e0f022cad71904ec717f32e3a29ddd479b700e66b0aa7f2362aa3b449",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-11T00:36:21.214Z"
         },
         {
           "url": "https://www.canada.ca/en/department-finance/news/2025/04/canada-announces-entry-into-force-of-countermeasures-against-auto-imports-from-the-united-states.html",
           "digest": "2c6a8866f671f6ba40c6618017e0ed1f62f72f423740e8b0d67e35da6ac5a4f6",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-11T00:36:21.214Z"
         },
         {
           "url": "https://www.canada.ca/en/department-finance/programs/international-trade-finance-policy/canadas-response-us-tariffs.html",
           "digest": "914385a51bca045f134e68a57552693605881eec2ec5f97111c45f01e0ef8d5f",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-11T00:36:21.214Z"
         },
         {
           "url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn26-23-eng.html",
           "digest": "f8ea75151c3b42e1161896a1507bcb54106fea02f49c0eca994a2ecb962ad435",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-03T13:30:33.421Z"
         },
         {
           "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261104/dq261104a-eng.htm",
           "digest": "ffe493475bb3a076b064f23cfcd57ee0a5be967cda57b2aeaca01b3d84104533",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-24T12:12:14.571Z"
         },
         {
           "url": "https://international.canada.ca/en/global-affairs/corporate/reports/chief-economist/monthly/2026-09",
-          "digest": "418e5de6ebadef454ae9e9d410c90f34162f926e0c69df0b9c921e306f387708",
+          "digest": "e4339b57e9895d91de03f3f22881871181b0df9425c22309db65196c3b1f6239",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
-          "lastChanged": "2026-12-15T08:42:30.707Z"
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "lastChanged": "2026-12-16T20:19:37.792Z"
         },
         {
           "url": "https://www.canada.ca/en/global-affairs/news/2026/11/minister-sidhu-announces-extension-of-favourable-market-access-for-canadian-canola-meal-peas-lobsters-and-crab-through-2028.html",
           "digest": "7d5daa82e47b895c62bb42c2a0bbe3c0468645fa779b1e195a364f7e55013747",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-06T03:33:29.954Z"
         },
         {
           "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261104/t001a-eng.htm",
           "digest": "83d19d89dff7de4d38ff7ed1db38159c653a548f1765ad96c496ba6bc729d762",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-24T12:12:14.571Z"
         },
         {
           "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-september-2026",
           "digest": "bf12569439e095c2acc36dc8a8118e603631247f7dbcbd1848c94ac0cb607ebe",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-08T22:26:50.352Z"
         },
         {
           "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/11/joint-readout-of-the-first-canada-china-ministerial-dialogue-on-energy.html",
           "digest": "2c225edf36134958e7d1686e5f9f5734058aaadf02051e4f9dcb50b5d6a5cc52",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-06T03:33:29.954Z"
         },
         {
           "url": "https://english.mofcom.gov.cn/News/SignificantNews/art/2026/art_149a7dde819c4192be07d226cff098fb.html",
           "digest": "5515b88e5250107f075bb5c0b1373d6f816db752b9e781feaa6799d52ed6877a",
-          "status": "success",
+          "status": "failed",
           "checkedAt": "2026-12-16T05:03:49.548Z",
           "lastChanged": "2026-11-06T03:33:29.954Z"
         },
@@ -132637,20 +132658,20 @@
           "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/september/ambassador-greer-issues-statement-announcement-recommendations-us-china-board-trade",
           "digest": "e16abd784ef7a5f81637c8471d6b6b6d29d48c797117e5662e3f31354442c037",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-06T03:33:29.954Z"
         },
         {
           "url": "https://www.canada.ca/en/global-affairs/news/2026/07/statement-by-minister-leblanc-following-trilateral-cusma-joint-review-meeting.html",
           "digest": "dcb2034f43f19d1f0a63464952666858914f2b12971e60ad48bb91d4610aac49",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-06T03:33:29.954Z"
         },
         {
           "url": "https://english.mofcom.gov.cn/News/PressConference/art/2026/art_87a9606dc3b1480fb39cb3c5b77c3b81.html",
           "digest": "6a0e39c7477f2f250bb3d2b6404552a9c448c352b11d87f29d9b56129e25f0b4",
-          "status": "success",
+          "status": "failed",
           "checkedAt": "2026-12-16T05:03:49.548Z",
           "lastChanged": "2026-11-06T03:33:29.954Z"
         },
@@ -132658,62 +132679,62 @@
           "url": "https://www.pm.gc.ca/en/news/statements/2026/01/16/joint-statement-canada-china-leaders-meeting",
           "digest": "5068b4a15384c0f2422c476ee7ddfb6522b877f10a18960837eaa80268c25baa",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-06T03:33:29.954Z"
         },
         {
           "url": "https://www.canada.ca/en/global-affairs/news/2022/11/canada-launches-indo-pacific-strategy-to-support-long-term-growth-prosperity-and-security-for-canadians.html",
           "digest": "71959d3772e9549bf1b24b1da51616a82e3800c317c852314bd5c52d64438c31",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-06T03:33:29.954Z"
         },
         {
           "url": "https://www.canada.ca/en/global-affairs/news/2026/04/minister-leblanc-chairs-first-meeting-of-the-new-advisory-committee-on-canadaus-economic-relations.html",
           "digest": "5ba0edee571e05faf8821e4ddcbf2d852ac4fa5b7f819ab669cfc16ccceb5fdd",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-06T03:33:29.954Z"
         },
         {
           "url": "https://www.ustr.gov/issue-areas/enforcement/dispute-settlement-proceedings/wto-dispute-settlement/pending-wto-disputes/tariff-measures-certain-goods-china",
           "digest": "bc8db581d6ed45b40e4670029341fca396170ed84a28ddbd283a54ee2541d88a",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-06T03:33:29.954Z"
         },
         {
           "url": "https://www.canada.ca/en/department-finance/news/2026/11/joint-factsheet-second-canadachina-economic-and-financial-strategic-dialogue.html",
           "digest": "5a769b45faa3cf81c94389442db2ab09e22d1572ae157492e1f587155da20040",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:10:17.876Z"
         },
         {
           "url": "https://www.pm.gc.ca/en/news/news-releases/2026/11/17/prime-minister-carney-advances-canadas-strategic-partnership-china",
           "digest": "b1dd57b621d8074a0629644f4538c5623963df0efb214479a79a5ffbb07f9c5d",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:10:17.876Z"
         },
         {
           "url": "https://www.international.gc.ca/country_news-pays_nouvelles/2026-11-16-china-chine.aspx?lang=eng",
           "digest": "92f85bc6c623f988774ed0bc6d0188d96ae4c9a91c1dba563f1366086a0ac753",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T22:45:18.750Z"
         },
         {
           "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/readout-ambassador-greers-call-chinas-vice-premier-he-lifeng",
           "digest": "2fd1c6cad90803f885ba45cda241fde0170b1f63d466461974f73504c6b85aac",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:10:17.876Z"
         },
         {
           "url": "https://english.mofcom.gov.cn/News/PressConference/art/2026/art_63ad1064241e4f45b46e299fdff44d90.html",
           "digest": "348bfdd133306e0ecbf07b7da1c205562a4d4540cc6618186d03641690c99c8a",
-          "status": "success",
+          "status": "failed",
           "checkedAt": "2026-12-16T05:03:49.548Z",
           "lastChanged": "2026-11-22T15:10:17.876Z"
         },
@@ -132721,63 +132742,63 @@
           "url": "https://www.canada.ca/en/global-affairs/news/2026/11/advisory-committee-on-canada-us-economic-relations-meets-to-discuss-trade-priorities-and-support-for-canadian-businesses.html",
           "digest": "77613ee8f52e45959bbc1d80b63b26534a61c68956c3ea01115adaca33b2e2de",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:10:17.876Z"
         },
         {
           "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/sor-dors235-eng.html",
           "digest": "2432862511f34701ecf9b69f9c360e690f9735d5c7b31857cd6cb33be127eec0",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-04T19:44:43.200Z"
         },
         {
           "url": "https://www.canada.ca/en/department-finance/news/2026/11/canada-modifies-tariff-relief-measures-to-better-support-workers-and-businesses.html",
           "digest": "99095bb99b58c43c3b12ee042f62fea78f24838fbbd7b11c6d3561e3dfb9e4e2",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:10:17.876Z"
         },
         {
           "url": "https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/",
           "digest": "d1c6f66a17934bd4468fb1d16370e275e7d02725591dd37f2992ec433d78575b",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:16:57.665Z"
         },
         {
           "url": "https://www.canada.ca/en/privy-council/services/publications/plan-stronger-canada/national-security-canadians.html",
           "digest": "af2c83851ab2692d31161ce26983796a8b341ab78c197702d7929feb0c889d6d",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T19:54:24.251Z"
         },
         {
           "url": "https://www.international.gc.ca/news-nouvelles/2026/2026-11-14-acafta-aleac.aspx?lang=eng",
           "digest": "c44520773b5225ccaee518418d87d1059e8dd884b5c62946137415d93fd554cd",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T22:45:18.750Z"
         },
         {
           "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/indonesia-indonesie/cepa-apeg/index.aspx?lang=eng",
           "digest": "7ae301e74ff829eaba4abd687cdfbe5691fcb66a9bf681f0f90e20f394b38467",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-03T13:30:33.421Z"
         },
         {
           "url": "https://www.canada.ca/en/global-affairs/news/2026/02/canada-advances-defence-industrial-strategy-to-strengthen-security-sovereignty-and-prosperity.html",
           "digest": "3278cbd95e104d046a5ad7a9d4f196c687c58d77a8c15e6f03d5f9790fd3e5df",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T19:54:24.251Z"
         },
         {
           "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/09/canada-celebrates-progress-on-the-mcilvenna-bay-mine-production-underway-jobs-created-supply-chains-strengthened.html",
           "digest": "b7b8133e3ad5caa8b8e5e56271be03d057dc6e36b976f3aa0eda1e2031466d88",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T22:11:55.392Z"
         },
         {
@@ -132791,7 +132812,7 @@
           "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22867.htm",
           "digest": "51078b65effc18e63412759bd52dd1cc705906f05d7e5efd8055c1f22624fe05",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T22:11:55.392Z"
         },
         {
@@ -132826,21 +132847,21 @@
           "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/09/canadian-lng-project-signs-third-international-offtake-deal.html",
           "digest": "ef88ff40273b5294b40941914ca8529330de2e0b4337163cd92581f54233584c",
           "status": "success",
-          "checkedAt": "2026-12-08T00:33:11.825Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:16:57.665Z"
         },
         {
           "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/09/canada-strengthens-global-energy-partnerships-at-the-g20-energy-abundance-ministerial-meeting.html",
           "digest": "83d8c1fa2d2afb8fb6da3d8956d0da97712a4a1421a37a2c92539bfc2bcf4f0d",
           "status": "success",
-          "checkedAt": "2026-12-08T00:33:11.825Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:16:57.665Z"
         },
         {
           "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/10/minister-mcknight-tours-westridge-marine-terminal-showcasing-canadas-ability-to-build-major-energy-infrastructure-responsibly0.html",
           "digest": "a42eebb97b6939b2716a0c78f560bb10eb4502d2784d99c4a6833c2bbf90b109",
           "status": "success",
-          "checkedAt": "2026-12-08T00:33:11.825Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T15:16:57.665Z"
         },
         {
@@ -133393,7 +133414,7 @@
           "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/11/parliamentary-secretary-hanley-to-make-a-critical-minerals-announcement-in-yukon.html",
           "digest": "db1e376d76ebd5e2e2bfba3949d06297ff688392dbb499538d3eb9469bd60631",
           "status": "success",
-          "checkedAt": "2026-12-03T13:30:33.421Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T22:16:08.435Z"
         },
         {
@@ -133407,21 +133428,21 @@
           "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/11/parliamentary-secretary-guay-to-make-a-digital-core-scanning-announcement.html",
           "digest": "7870b000a6836fa300000160ab3a77213e9c903366f6bb2c424449c7da5d960e",
           "status": "success",
-          "checkedAt": "2026-12-03T13:30:33.421Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T22:16:08.435Z"
         },
         {
           "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/11/parliamentary-secretary-hogan-to-deliver-remarks-at-scaling-up-conference.html",
           "digest": "142f097c7bc51d7e9d8b2bc75db1c4d0e78dddea3ab03a502343b3c52521ccc2",
           "status": "success",
-          "checkedAt": "2026-12-03T13:30:33.421Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T22:16:08.435Z"
         },
         {
           "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/11/parliamentary-secretary-guay-to-speak-at-irpp-fall-lecture.html",
           "digest": "f0c2f687a3ee5d08db5b909850f6495e770ab4fa65805f5c3718d4ab12e6d012",
           "status": "success",
-          "checkedAt": "2026-12-03T13:30:33.421Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-22T22:16:08.435Z"
         },
         {
@@ -134086,56 +134107,56 @@
           "url": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
           "digest": "c064dfec19509dc400668af66d1dbed3db0b15bd90f8a113bc4dd5c493efb02a",
           "status": "success",
-          "checkedAt": "2026-12-03T13:30:33.421Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-25T12:17:42.118Z"
         },
         {
           "url": "https://english.www.gov.cn/news/202611/25/content_WS6b06c4b4c6d00ca5f9a0e99f.html",
           "digest": "ac9b0bd2f781f4dcf2f2f1bc4c501452e04e705df7698854f77dd39146aef210",
           "status": "success",
-          "checkedAt": "2026-12-03T13:30:33.421Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-25T12:17:42.118Z"
         },
         {
           "url": "https://english.www.gov.cn/news/202611/25/content_WS6b064dc7c6d00ca5f9a0e97a.html",
           "digest": "c1352e7bc8f61a01a831501866a1f096db22a4a7bcf70d937e84bfadae5e1372",
           "status": "success",
-          "checkedAt": "2026-12-03T13:30:33.421Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-25T12:17:42.118Z"
         },
         {
           "url": "https://english.www.gov.cn/news/202611/25/content_WS6b064855c6d00ca5f9a0e96f.html",
           "digest": "4eeabbba96b008aa02914adc29e0bdb9a03a6417577013034dd2d120336176d4",
           "status": "success",
-          "checkedAt": "2026-12-03T13:30:33.421Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-25T12:17:42.118Z"
         },
         {
           "url": "https://english.www.gov.cn/news/202611/25/content_WS6b0643ecc6d00ca5f9a0e96d.html",
           "digest": "eabb3633a89c82a4ea7a86152f0b322584695f24b739fe8b43f86c843ff9c0ee",
           "status": "success",
-          "checkedAt": "2026-12-03T13:30:33.421Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-25T12:17:42.118Z"
         },
         {
           "url": "https://english.www.gov.cn/news/202611/25/content_WS6b06c413c6d00ca5f9a0e994.html",
           "digest": "5c47310c738e743f2a81ca53afcb7418a5d685557f6d91ac4efef0b88d824d84",
           "status": "success",
-          "checkedAt": "2026-12-03T13:30:33.421Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-03T13:30:33.421Z"
         },
         {
           "url": "https://english.www.gov.cn/news/202611/25/content_WS6b06ba34c6d00ca5f9a0e98b.html",
           "digest": "c58c61145afc8659e2142aadd97e968cb7691655f9a66e50595032171e202d98",
           "status": "success",
-          "checkedAt": "2026-12-03T13:30:33.421Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-25T12:17:42.118Z"
         },
         {
           "url": "https://english.www.gov.cn/news/202611/25/content_WS6b06936bc6d00ca5f9a0e980.html",
           "digest": "bc173f085ea2559a58cce87f9a81a506ed695ab60de7b287f96541ee5bea48a7",
           "status": "success",
-          "checkedAt": "2026-12-03T13:30:33.421Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-25T12:17:42.118Z"
         },
         {
@@ -134149,42 +134170,42 @@
           "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/joint-statement-by-the-minister-of-industry-of-canada-and-the-minister-responsible-for-canada-economic-development-for-quebec-regions-and-the-minis.html",
           "digest": "8f2f3f0fe22db0ccd34c8f072dcf876c2bc4dfcd478beea71c400ec22fe4f7b9",
           "status": "success",
-          "checkedAt": "2026-12-03T13:30:33.421Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-25T12:17:42.118Z"
         },
         {
           "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/parliamentary-secretary-bardeesy-to-deliver-remarks-at-the-canadian-science-and-innovation-policy-conference.html",
           "digest": "c88f90f68c004d3b20664c73a39e49a9040ff0cb5d0455428121317830ab1e23",
           "status": "success",
-          "checkedAt": "2026-12-03T13:30:33.421Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-25T12:17:42.118Z"
         },
         {
           "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/statement-from-minister-joly-on-her-meeting-with-telecommunication-ceos.html",
           "digest": "b79432d53b35985f1288ed65babca3e5b2b0c22a2f483c17738fd62494eeee1f",
           "status": "success",
-          "checkedAt": "2026-12-03T13:30:33.421Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-25T12:17:42.118Z"
         },
         {
           "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-secures-reunification-of-nine-additional-children-with-their-families/",
           "digest": "875468c746db22d2d21f232ba374a02cc09837ed380510f650135fe58df57cf9",
           "status": "success",
-          "checkedAt": "2026-12-03T13:30:33.421Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-25T12:17:42.118Z"
         },
         {
           "url": "https://www.whitehouse.gov/releases/2026/11/gas-prices-plunge-ahead-of-thanksgiving-just-as-president-trump-predicted/",
           "digest": "d1edc33307341b4c81ca39b29f849996642707a4e300c57c8195faad405c8244",
           "status": "success",
-          "checkedAt": "2026-12-03T13:30:33.421Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-25T12:17:42.118Z"
         },
         {
           "url": "https://www.canada.ca/en/department-finance/news/2026/11/canada-moves-forward-with-final-safeguard-measure-on-canned-vegetables-imports-to-protect-canadian-producers.html",
           "digest": "b706b389d3388150b08918151d9143491bfbb528a395d3f1610793665c0c1241",
           "status": "success",
-          "checkedAt": "2026-12-03T13:30:33.421Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-11-26T12:15:18.841Z"
         },
         {
@@ -134765,69 +134786,69 @@
           "url": "https://www.cyber.gc.ca/en/guidance/cyber-threat-bulletin-peoples-republic-china-sponsored-cyber-activity-against-canadian-provincial-territorial-indigenous-and-municipal-governments",
           "digest": "9c7b2de429e5ab5fc720a3859751446d8d18b82733522eca221883d30d959d67",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-02T09:03:23.612Z"
         },
         {
           "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/joint-review-examen-conjoint.aspx?lang=eng",
           "digest": "ae9c17fa1c09a07d263439f6fc86459c740d6c823d558d74ac9fde3e59f86b88",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-02T09:03:23.612Z"
         },
         {
           "url": "https://www.govinfo.gov/content/pkg/DCPD-202500209/html/DCPD-202500209.htm",
           "digest": "73702117c73039ef250f7a27c717539e7fc22c14a9520674641febb506f6e780",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-02T09:03:23.612Z"
         },
         {
           "url": "https://www.canada.ca/en/health-canada/services/publications/healthy-living/statement-canada-us-joint-action-plan-opioids.html",
           "digest": "a57b99b893914e9d028b60680eb1cc7ef9aee7c29d9a26a515a6eea343c6257f",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-02T09:03:23.612Z"
         },
         {
           "url": "https://www.canada.ca/en/public-safety-canada/news/2024/12/the-government-of-canadas-border-plan-significant-investments-to-strengthen-border-security-and-our-immigration-system.html",
           "digest": "8541b8c477a970a0df3bc2c321d1e74095595672bd6f127b8b1aa63d4bb89b70",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-02T09:03:23.612Z"
         },
         {
           "url": "https://www.canada.ca/en/department-national-defence/news/2022/06/minister-anand-announces-continental-defence-modernization-to-protect-canadians.html",
           "digest": "03e42ac553c0144d628e945cb579afb5d77fa159c6cc8144d2489d0152b9deb1",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-02T09:03:23.612Z"
         },
         {
           "url": "https://www.pm.gc.ca/en/news/news-releases/2024/04/25/honda-build-canadas-first-comprehensive-electric-vehicle-supply-chain",
           "digest": "91da8d82ecdab4eca49326230503a12512487bcd81759eda793509ecdaf6d1ab",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-02T09:03:23.612Z"
         },
         {
           "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/text-texte/03.aspx?lang=eng",
           "digest": "c0702d93f55fc0dea4eb477108ddba76d8702283f3ef29bae8e88c13bad93216",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-02T09:03:23.612Z"
         },
         {
           "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/text-texte/17.aspx?lang=eng",
           "digest": "102b76865507c06cac00ff9675ac3c4ba8a8c1e15ddd9d11b9c51464031eca43",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-02T09:03:23.612Z"
         },
         {
           "url": "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples",
           "digest": "0e8af4e8d2226a580519849daac897e4fc44e0b9c7f7fe39bc8ccbea787363e7",
-          "status": "success",
+          "status": "failed",
           "checkedAt": "2026-12-16T05:03:49.548Z",
           "lastChanged": "2026-12-02T09:03:23.612Z"
         },
@@ -134835,7 +134856,7 @@
           "url": "https://ustr.gov/trade-topics/enforcement/section-301-investigations/section-301-china-technology-transfer/china-section-301-tariff-actions-and-exclusion-process/four-year-review",
           "digest": "888f01168203dd41fc73f63d2464193872d573d7b20f24476585ed50f9962551",
           "status": "success",
-          "checkedAt": "2026-12-16T05:03:49.548Z",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
           "lastChanged": "2026-12-11T04:27:03.896Z"
         },
         {
@@ -136741,6 +136762,160 @@
           "status": "success",
           "checkedAt": "2026-12-16T05:03:49.548Z",
           "lastChanged": "2026-12-16T05:03:49.548Z"
+        },
+        {
+          "url": "https://english.www.gov.cn/news/202612/16/content_WS6b229f06c6d00ca5f9a0f047.html",
+          "digest": "47bfdd96f00e0227ec0e7d62e41a68e8b0adb5968f4c411453e38570b96c68c7",
+          "status": "success",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "lastChanged": "2026-12-16T20:19:37.792Z"
+        },
+        {
+          "url": "https://english.www.gov.cn/news/202612/16/content_WS6b223df8c6d00ca5f9a0eff0.html",
+          "digest": "63e073cdd451516fc8fbba8dffe7771edefbfd929a64f0cd6c81a99ec66e9269",
+          "status": "success",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "lastChanged": "2026-12-16T20:19:37.792Z"
+        },
+        {
+          "url": "https://english.www.gov.cn/news/202612/16/content_WS6b222bb0c6d00ca5f9a0efeb.html",
+          "digest": "bfd441acb1e3d08d38efd90c946398d302b7b651fe466dacb380154dfb5717c4",
+          "status": "success",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "lastChanged": "2026-12-16T20:19:37.792Z"
+        },
+        {
+          "url": "https://english.www.gov.cn/news/202612/16/content_WS6b22abe0c6d00ca5f9a0f048.html",
+          "digest": "f65d35b36708c6b7592bc4e81f53d46139e22d44fc542741ba492909ea31e372",
+          "status": "success",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "lastChanged": "2026-12-16T20:19:37.792Z"
+        },
+        {
+          "url": "https://www.pm.gc.ca/en/news/statements/2026/12/15/doral-declaration",
+          "digest": "1bc15e458d0f17ccb99a49cb4c722cd84f59b1c6dfcdc9edbdd2b4845cb79f95",
+          "status": "success",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "lastChanged": "2026-12-16T20:19:37.792Z"
+        },
+        {
+          "url": "https://english.www.gov.cn/news/202612/16/content_WS6b229789c6d00ca5f9a0f03d.html",
+          "digest": "cddbc673537c4e72dfed175cfbac3f7f402870771d613b806d4e8a16f4fb6ed6",
+          "status": "success",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "lastChanged": "2026-12-16T20:19:37.792Z"
+        },
+        {
+          "url": "https://english.www.gov.cn/news/202612/16/content_WS6b227d6dc6d00ca5f9a0f021.html",
+          "digest": "0c1051a75d7aa5596acd07424f814b663789a6bda623d73f96760a985e32248a",
+          "status": "success",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "lastChanged": "2026-12-16T20:19:37.792Z"
+        },
+        {
+          "url": "https://english.www.gov.cn/news/202612/16/content_WS6b226842c6d00ca5f9a0f00a.html",
+          "digest": "716f838c9c673692a37e09a07a716bb30ed6a0286263de4d0ad3959dd5d1d683",
+          "status": "success",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "lastChanged": "2026-12-16T20:19:37.792Z"
+        },
+        {
+          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-calls-more-member-driven-world-trade-organization-achieve-meaningful-reform-and-secure",
+          "digest": "aea0ce1fd11d9cd546aaa6940584c54f5f39fa1d81c70e7dc2526c14df709bfa",
+          "status": "success",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "lastChanged": "2026-12-16T20:19:37.792Z"
+        },
+        {
+          "url": "https://english.www.gov.cn/news/202612/16/content_WS6b22681bc6d00ca5f9a0f008.html",
+          "digest": "cde410cb25f3f7af3e387c27026b24d551052d396fbe7e6083023f15f9936ab4",
+          "status": "success",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "lastChanged": "2026-12-16T20:19:37.792Z"
+        },
+        {
+          "url": "https://english.www.gov.cn/news/202612/16/content_WS6b2267bcc6d00ca5f9a0f006.html",
+          "digest": "2b6d38c4941a346032d33a5df6c75d9b387622468a81d863536eb8b46380d8fb",
+          "status": "success",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "lastChanged": "2026-12-16T20:19:37.792Z"
+        },
+        {
+          "url": "https://english.www.gov.cn/news/202612/16/content_WS6b2224e4c6d00ca5f9a0efe8.html",
+          "digest": "cc1f159a32f1cbb6921afd2bfcf91e9a5ba0b99fa269f372487b88f07ef110e0",
+          "status": "success",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "lastChanged": "2026-12-16T20:19:37.792Z"
+        },
+        {
+          "url": "https://english.www.gov.cn/news/202612/16/content_WS6b2222e7c6d00ca5f9a0efd8.html",
+          "digest": "16cf65cc95f4551fcae60d67c7e81097782da7f06a2d4169d51657cc2d5927f8",
+          "status": "success",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "lastChanged": "2026-12-16T20:19:37.792Z"
+        },
+        {
+          "url": "https://www.canada.ca/en/global-affairs/news/2026/12/ministerial-joint-statement-on-the-canada-india-talent-and-innovation-strategy.html",
+          "digest": "4a70becee7cf07e93329bd7203d88e3c49090c749e7bc2d179c0002a7d91ab1e",
+          "status": "success",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "lastChanged": "2026-12-16T20:19:37.792Z"
+        },
+        {
+          "url": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-anand-to-deliver-remarks-at-the-canadian-club-of-toronto-on-canadas-foreign-policy-priorities.html",
+          "digest": "cf0f64584f6241f763b529c4bdac4801cd267f4e60755a6d15d6310da8813a5c",
+          "status": "success",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "lastChanged": "2026-12-16T20:19:37.792Z"
+        },
+        {
+          "url": "https://www.canada.ca/en/global-affairs/news/2026/12/biographical-note.html",
+          "digest": "16f51112ef7425ad86a735cf1104dacb0e2c761dca0e332abf2e98a224c58948",
+          "status": "success",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "lastChanged": "2026-12-16T20:19:37.792Z"
+        },
+        {
+          "url": "https://www.canada.ca/en/global-affairs/news/2026/12/announcement-of-new-diplomatic-appointment.html",
+          "digest": "c911d653561caff35359beac17a00f40fea210111e37f8183e52a64c88304f2b",
+          "status": "success",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "lastChanged": "2026-12-16T20:19:37.792Z"
+        },
+        {
+          "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-highlights-launch-of-free-ai-literacy-course-for-canadians.html",
+          "digest": "7cf95e79baebb44a3daf854fd0869b4313237d875253afa1e012c52eb17a4344",
+          "status": "success",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "lastChanged": "2026-12-16T20:19:37.792Z"
+        },
+        {
+          "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-highlights-more-than-142-million-to-grow-canadas-food-processing-sector.html",
+          "digest": "b9806137edfb6f1c1baca0a586aa7bf404dcdeb1d0a867741a5fe539696f1120",
+          "status": "success",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "lastChanged": "2026-12-16T20:19:37.792Z"
+        },
+        {
+          "url": "https://www.whitehouse.gov/releases/2026/12/blockbuster-g20-summit-delivers-historic-trade-and-security-wins-for-america/",
+          "digest": "2e01f8af4afbaabe044fdb3f550b9c4a1ab93568f92d54eda6c2df94e625181b",
+          "status": "success",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "lastChanged": "2026-12-16T20:19:37.792Z"
+        },
+        {
+          "url": "https://www.whitehouse.gov/releases/2026/12/time-has-now-run-out-dni-jay-clayton-issues-grave-warning-to-congress-urging-immediate-reauthorization-of-critical-national-security-tool/",
+          "digest": "4b5d84f95a86c02d8586a6dc074904cede0586ca3710e5305cb360cb0186d430",
+          "status": "success",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "lastChanged": "2026-12-16T20:19:37.792Z"
+        },
+        {
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/",
+          "digest": "1bc92b80dc3013c096aff8fed2378031bdd8c2a5691b1f154f0f6b99a450ee7d",
+          "status": "success",
+          "checkedAt": "2026-12-16T20:19:37.792Z",
+          "lastChanged": "2026-12-16T20:19:37.792Z"
         }
       ],
       "countryCoverage": {
