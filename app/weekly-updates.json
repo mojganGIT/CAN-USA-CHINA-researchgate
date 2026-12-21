@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T02:31:08.994Z",
+  "generatedAt": "2026-12-21T20:18:00.412Z",
   "cadence": "Weekly, Monday after the daily monitor; GitHub scheduling may be delayed.",
   "feedURL": "https://ambitious-field-09c66cd10.1.azurestaticapps.net/weekly-updates.xml",
   "recordSignatures": {
@@ -231,6 +231,187 @@
     "regional": "4708d0b22a70870ce8c3fb2830f2440bb68b7ed7b1efa098b8f1e268ba64c541"
   },
   "issues": [
+    {
+      "id": "week-2026-12-21",
+      "publishedAt": "2026-12-21T20:18:00.412Z",
+      "windowStart": "2026-12-14T20:18:00.412Z",
+      "windowEnd": "2026-12-21T20:18:00.412Z",
+      "title": "Canada policy briefing · week of 2026-12-21",
+      "lead": "Follow this week’s source developments, then ask whether implemented rules or measured Canadian outcomes changed.",
+      "sourceStatus": "partial",
+      "sourceLastSuccessfulRun": "2026-12-21T20:17:14.319Z",
+      "sourceFailures": 35,
+      "observationCount": 49,
+      "observations": [
+        {
+          "id": "auto-ae55e1a6f9c8b0062e9d",
+          "title": "Minister Champagne welcomes IMF recognition of Canada's economic resilience and investment agenda",
+          "url": "https://www.canada.ca/en/department-finance/news/2026/12/minister-champagne-welcomes-imf-recognition-of-canadas-economic-resilience-and-investment-agenda.html",
+          "detectedAt": "2026-12-21T20:17:14.319Z",
+          "publicationDate": "2026-12-21",
+          "sourceChangeType": "new_source",
+          "topics": [
+            "finance",
+            "investment",
+            "agreements"
+          ],
+          "story": {
+            "changed": "Source discovery detected 2026-12-21T20:17:14.319Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source first indexed · not necessarily a new policy"
+        },
+        {
+          "id": "auto-cf7dbb2d1222f06f9299",
+          "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching | CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+          "detectedAt": "2026-12-19T15:55:57.432Z",
+          "publicationDate": "2026-12-14",
+          "sourceChangeType": "source_revision",
+          "topics": [
+            "technology",
+            "security",
+            "agreements"
+          ],
+          "story": {
+            "changed": "Source revision detected 2026-12-19T15:55:57.432Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source revision · substantive review pending"
+        },
+        {
+          "id": "auto-3a222d8f71dd0a38cc4a",
+          "title": "EVS-VE",
+          "url": "https://www.eics-scei.gc.ca/report-rapport/Imports_of_electric_vehicles_from_China.htm",
+          "detectedAt": "2026-12-19T15:55:57.432Z",
+          "publicationDate": null,
+          "sourceChangeType": "source_revision",
+          "topics": [
+            "vehicles"
+          ],
+          "story": {
+            "changed": "Source revision detected 2026-12-19T15:55:57.432Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source revision · substantive review pending"
+        },
+        {
+          "id": "auto-6a2b9fe49e7999cc3cae",
+          "title": "USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity and Production in Manufacturing Sectors",
+          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+          "detectedAt": "2026-12-18T16:48:19.828Z",
+          "publicationDate": null,
+          "sourceChangeType": "source_revision",
+          "topics": [
+            "vehicles",
+            "energy",
+            "finance",
+            "technology",
+            "security",
+            "investment",
+            "agreements"
+          ],
+          "story": {
+            "changed": "Source revision detected 2026-12-18T16:48:19.828Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source revision · substantive review pending"
+        },
+        {
+          "id": "auto-3068bd11881f09ea3ce1",
+          "title": "G7 Finance Ministers final meeting of the year takes aim at global imbalances, economic impacts of Middle East conflict, and reaffirms unwavering support of Ukraine",
+          "url": "https://www.canada.ca/en/department-finance/news/2026/12/g7-finance-ministers-final-meeting-of-the-year-takes-aim-at-global-imbalances-economic-impacts-of-middle-east-conflict-and-reaffirms-unwavering-sup.html",
+          "detectedAt": "2026-12-18T16:48:19.828Z",
+          "publicationDate": "2026-12-18",
+          "sourceChangeType": "new_source",
+          "topics": [
+            "finance",
+            "security",
+            "investment",
+            "agreements"
+          ],
+          "story": {
+            "changed": "Source discovery detected 2026-12-18T16:48:19.828Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source first indexed · not necessarily a new policy"
+        },
+        {
+          "id": "auto-002f1c8f74dd1158c2de",
+          "title": "Government of Canada announces surtax expansion to protect Canada’s steel and aluminum industries",
+          "url": "https://www.canada.ca/en/department-finance/news/2026/12/government-of-canada-announces-surtax-expansion-to-protect-canadas-steel-and-aluminum-industries.html",
+          "detectedAt": "2026-12-18T16:48:19.828Z",
+          "publicationDate": "2026-12-18",
+          "sourceChangeType": "new_source",
+          "topics": [
+            "energy",
+            "security",
+            "agreements"
+          ],
+          "story": {
+            "changed": "Source discovery detected 2026-12-18T16:48:19.828Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source first indexed · not necessarily a new policy"
+        },
+        {
+          "id": "auto-7a63fc2ec4580ad5e9ef",
+          "title": "Lower crude oil prices reduced U.S.-Canada energy trade value in 2025 - U.S. Energy Information Administration (EIA)",
+          "url": "https://www.eia.gov/todayinenergy/detail.php?id=67904",
+          "detectedAt": "2026-12-18T16:48:19.828Z",
+          "publicationDate": "2026-07-29",
+          "sourceChangeType": "source_revision",
+          "topics": [
+            "energy",
+            "finance",
+            "security",
+            "agreements"
+          ],
+          "story": {
+            "changed": "Source revision detected 2026-12-18T16:48:19.828Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source revision · substantive review pending"
+        },
+        {
+          "id": "auto-00582477a71f4c97875c",
+          "title": "President Trump Delivers Lasting Wins for American Farmers, Workers, and Businesses at the G20 Leaders’ Summit",
+          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/president-trump-delivers-lasting-wins-american-farmers-workers-and-businesses-g20-leaders-summit",
+          "detectedAt": "2026-12-17T17:14:34.334Z",
+          "publicationDate": null,
+          "sourceChangeType": "new_source",
+          "topics": [
+            "agriculture",
+            "agreements"
+          ],
+          "story": {
+            "changed": "Source discovery detected 2026-12-17T17:14:34.334Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source first indexed · not necessarily a new policy"
+        }
+      ],
+      "reviewedChangeCount": 0,
+      "reviewed": [],
+      "statisticalUpdates": [],
+      "watch": "For comparative analysis, match units, scope and reference periods. For policy analysis, check the operative instrument. For trend analysis, separate revisions and price changes from volumes and outcomes."
+    },
     {
       "id": "week-2026-12-14",
       "publishedAt": "2026-12-14T02:31:08.994Z",
