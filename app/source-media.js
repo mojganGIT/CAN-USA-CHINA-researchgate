@@ -57,6 +57,12 @@
   const known=D.entries.find(x=>x.id===item.id&&['image','document_image'].includes(x.kind)&&x.url===item.url&&sourceURL(x.sourceURL)===sourceURL(item.sourceURL));
   return known&&/^assets\/source-visuals\/[a-z0-9-]+\.(?:png|jpg|svg)$/.test(known.cachedURL||'')?known.cachedURL:'';
  }
+ function unavailableImage(item){
+  const cached=cachedImageURL(item);
+  if(!cached)return null;
+  const rows=g?.SourceVisualAvailability?.unavailable;
+  return Array.isArray(rows)?rows.find(x=>x.id===item.id&&x.originalURL===item.url&&x.sourceURL===item.sourceURL&&x.path===cached&&(!item.documentPage||x.documentPage===item.documentPage))||null:null;
+ }
  function originalVisualURL(item){return item.url+(item.kind==='document_image'?'#page='+item.documentPage:'');}
  function printAssetHTML(raw,{translate=v=>v}={}){
   const item=normalize(typeof raw==='string'?registered.get(raw):raw);if(!item||item.kind==='page')return '';
@@ -64,12 +70,13 @@
   if(!['image','document_image'].includes(item.kind))return `<div class="source-media-print-only"><p class="source-media-print-note">${t(item.kind==='chart_embed'?'Interactive chart: open the original online.':'Video: open the original recording online.')} ${link}</p></div>`;
   const table=item.table?`<table><caption>${E(item.table.caption)}</caption><thead><tr>${item.table.columns.map(v=>`<th scope="col">${E(v)}</th>`).join('')}</tr></thead><tbody>${item.table.rows.map(row=>`<tr>${row.map((v,i)=>`<${i?'td':'th scope="row"'}>${E(v)}</${i?'td':'th'}>`).join('')}</tr>`).join('')}</tbody></table>`:'';
   const diagram=item.diagram?`<p><strong>${t('Eight strategic capabilities')}</strong></p><ul>${item.diagram.capabilities.map(v=>`<li>${t(v)}</li>`).join('')}</ul><p><strong>${t('Five policy foundations')}</strong></p><ul>${item.diagram.foundations.map(v=>`<li>${t(v)}</li>`).join('')}</ul>`:'';
+  if(unavailableImage(item))return `<div class="source-media-print-only"><p class="source-media-print-note">${t('The source image could not be loaded for this export.')} ${link}</p>${table}${diagram}</div>`;
   return `<div class="source-media-print-only"><img loading="lazy" src="${E(cachedImageURL(item)||item.url)}" alt="${E(item.alt)}" referrerpolicy="no-referrer"><p class="source-media-print-note source-media-print-failure">${t('The source image could not be loaded for this export.')} ${link}</p>${table}${diagram}</div>`;
  }
  function frameHTML(item,{heading=true}={}){
   const source=sourceURL(item.sourceURL),url=assetURL(item.url,source,item.kind);if(!url)return '';
   const table=item.table,diagram=item.diagram;
-  const original=originalVisualURL({...item,url}),originalImage=`<a href="${E(original)}" target="_blank" rel="noopener noreferrer" aria-label="Open publisher’s original visual"><img loading="lazy" src="${E(cachedImageURL(item)||url)}" alt="${E(item.alt)}" referrerpolicy="no-referrer"></a>`;
+  const original=originalVisualURL({...item,url}),originalImage=unavailableImage(item)?'<p class="fallback" role="status">Original source image unavailable at the latest deployment. No replacement image has been published.</p>':`<a href="${E(original)}" target="_blank" rel="noopener noreferrer" aria-label="Open publisher’s original visual"><img loading="lazy" src="${E(cachedImageURL(item)||url)}" alt="${E(item.alt)}" referrerpolicy="no-referrer"></a>`;
   const diagramHTML=diagram?`<details><summary>Accessible text version of the official diagram</summary><h2>Eight strategic capabilities</h2><ul class="capabilities">${diagram.capabilities.map(v=>`<li>${E(v)}</li>`).join('')}</ul><h2>Five policy foundations</h2><ul class="foundations">${diagram.foundations.map(v=>`<li>${E(v)}</li>`).join('')}</ul></details>`:'';
   const exact=table?`<details><summary>Accessible chart data · ${E(table.caption)}</summary><div class="table"><table><caption>${E(table.caption)}</caption><thead><tr>${table.columns.map(v=>`<th scope="col">${E(v)}</th>`).join('')}</tr></thead><tbody>${table.rows.map(row=>`<tr>${row.map((v,i)=>`<${i?'td':'th scope="row"'}>${E(v)}</${i?'td':'th'}>`).join('')}</tr>`).join('')}</tbody></table></div></details>`:'';
   const content=['image','document_image'].includes(item.kind)?`${originalImage}${diagramHTML}${exact}`:item.kind==='video'?`<video controls playsinline preload="none" aria-label="${E(item.alt)}"><source src="${E(url)}" type="${url.includes('.webm')?'video/webm':'video/mp4'}">Video playback is unavailable. Open the original video.</video><p>Publisher-provided footage. Playback does not start automatically. Captions or a transcript may not be provided by the publisher.</p>`:'';
@@ -163,3 +170,4 @@
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
  if(g){g.SourceMedia=api;g.document?.addEventListener('click',e=>{const b=e.target.closest('[data-source-media-load]');if(!b)return;const mode=b.dataset.sourceMediaLoad;if(!['asset','page'].includes(mode))return;const container=b.closest('.source-media');if(container){e.preventDefault();load(container,mode);}});g.document?.addEventListener('toggle',toggle,true);g.document?.addEventListener('load',e=>fitVideoFrame(e.target),true);g.addEventListener?.('message',chartSize);}
 })(typeof window==='undefined'?null:window);
+
