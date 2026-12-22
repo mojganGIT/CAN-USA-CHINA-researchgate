@@ -68,3 +68,52 @@ test('the EIA SVG is preserved byte for byte with verified dimensions and reject
   for(const bad of ['<html>error</html>','<!DOCTYPE svg><svg width="800" height="400"></svg>','<svg width="800" height="400"><script>alert(1)</script></svg>','<svg width="8" height="4"></svg>'])assert.throws(()=>inspectSVG(Buffer.from(bad)));
  }finally{await rm(appRoot,{recursive:true,force:true});}
 });
+
+
+test('deployment omits an inaccessible chart, keeps verified graphics, removes stale bytes and discloses failure in viewer and PDF',async()=>{
+ const appRoot=await mkdtemp(path.join(tmpdir(),'source-unavailable-')),now='2026-12-22T16:00:00Z';
+ const blocked=Data.entries.find(x=>x.id==='eia-lng-destinations-2025'),good=Data.entries.find(x=>x.id==='statcan-fdi-2025');
+ const svg=Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400"></svg>');
+ const {runInNewContext}=await import('node:vm');
+ const {readFileSync}=await import('node:fs');
+ const viewerSource=readFileSync(new URL('../app/source-media.js',import.meta.url),'utf8');
+ function viewer(status){
+  const context={SourceMediaData:Data,URL};context.window=context;
+  runInNewContext(status,context);runInNewContext(viewerSource,context);
+  return context.SourceMedia;
+ }
+ try{
+  const options={appRoot,entries:[blocked,good],now,allowUnavailable:true};
+  const records=await cacheSourceVisuals({...options,fetcher:async url=>url===blocked.url?new Response(svg,{headers:{'Content-Type':'image/svg+xml'}}):new Response(png,{headers:{'Content-Type':'image/png'}})});
+  assert.equal(records.length,2);
+  const available=await cacheSourceVisuals({...options,fetcher:async url=>url===blocked.url?new Response('Forbidden',{status:403}):new Response(png,{headers:{'Content-Type':'image/png'}})});
+  assert.deepEqual(available.map(x=>x.id),[good.id]);
+  await assert.rejects(readFile(path.join(appRoot,blocked.cachedURL)),{code:'ENOENT'});
+  assert.deepEqual(await readFile(path.join(appRoot,good.cachedURL)),png);
+  const manifest=JSON.parse(await readFile(path.join(appRoot,'assets/source-visuals/manifest.json'),'utf8'));
+  assert.deepEqual(manifest.records,available);
+  assert.deepEqual(manifest.unavailable,[{id:blocked.id,sourceURL:blocked.sourceURL,originalURL:blocked.url,path:blocked.cachedURL,status:403,reason:'http_error',checkedAt:now}]);
+  const ui=viewer(await readFile(path.join(appRoot,'assets/source-visuals/availability.js'),'utf8'));
+  const frame=ui.frameHTML(blocked),print=ui.printAssetHTML(blocked);
+  assert(frame.includes('Original source image unavailable'));assert(frame.includes(blocked.sourceURL));assert(!frame.includes('<img'));
+  assert(print.includes('could not be loaded'));assert(print.includes(blocked.url));assert(!print.includes('<img'));
+  assert(ui.frameHTML(good).includes(good.cachedURL));
+  await cacheSourceVisuals({...options,fetcher:async url=>url===blocked.url?new Response(svg,{headers:{'Content-Type':'image/svg+xml'}}):new Response(png,{headers:{'Content-Type':'image/png'}})});
+  const recovered=viewer(await readFile(path.join(appRoot,'assets/source-visuals/availability.js'),'utf8'));
+  assert(recovered.frameHTML(blocked).includes(blocked.cachedURL));
+  assert(!recovered.frameHTML(blocked).includes('Original source image unavailable'));
+ }finally{await rm(appRoot,{recursive:true,force:true});}
+});
+
+test('network failure is disclosed, but malformed and wrong-type sources still fail even in deployment mode',async()=>{
+ const appRoot=await mkdtemp(path.join(tmpdir(),'source-network-error-')),entry=Data.entries.find(x=>x.id==='eia-lng-destinations-2025');
+ const options={appRoot,entries:[entry],allowUnavailable:true};
+ try{
+  const records=await cacheSourceVisuals({...options,fetcher:async()=>{throw new TypeError('fetch failed');}});
+  assert.equal(records.length,0);
+  const manifest=JSON.parse(await readFile(path.join(appRoot,'assets/source-visuals/manifest.json'),'utf8'));
+  assert.equal(manifest.unavailable[0].reason,'network_error');assert.equal(manifest.unavailable[0].status,null);
+  await assert.rejects(cacheSourceVisuals({...options,fetcher:async()=>new Response('<html>error</html>',{headers:{'Content-Type':'text/html'}})}),/could not be verified/);
+  await assert.rejects(cacheSourceVisuals({...options,fetcher:async()=>new Response('<svg width="800" height="400"><script>alert(1)</script></svg>',{headers:{'Content-Type':'image/svg+xml'}})}),/Unsupported source SVG/);
+ }finally{await rm(appRoot,{recursive:true,force:true});}
+});

@@ -55,32 +55,64 @@ export async function renderSourcePage(bytes,page){
   return await readFile(output);
  }finally{await rm(directory,{recursive:true,force:true});}
 }
-export async function cacheSourceVisuals({fetcher=fetch,renderer=renderSourcePage,entries=Data.entries,appRoot=fileURLToPath(new URL('../app/',import.meta.url)),now=new Date().toISOString()}={}){
- const records=[],downloads=new Map();
+// Transport failures are not evidence: the deployment may omit the graphic, never substitute bytes.
+class SourceUnavailableError extends Error {
+ constructor(id,reason,status=null){
+  super('Original source could not be verified: '+id+(status===null?' ('+reason+')':' (HTTP '+status+')'));
+  this.reason=reason;this.status=status;
+ }
+}
+const transportFailure=error=>error instanceof TypeError||['TimeoutError','AbortError'].includes(error?.name);
+export async function cacheSourceVisuals({fetcher=fetch,renderer=renderSourcePage,entries=Data.entries,appRoot=fileURLToPath(new URL('../app/',import.meta.url)),now=new Date().toISOString(),allowUnavailable=false}={}){
+ const records=[],unavailable=[],downloads=new Map(),failures=new Map();
  async function download(url,type,id){
   if(downloads.has(url))return downloads.get(url);
-  const response=await fetcher(url,{redirect:'error',signal:AbortSignal.timeout(30000),headers:{Accept:type}});
-  if(!response.ok||response.headers.get('content-type')?.split(';')[0].trim().toLowerCase()!==type)throw Error('Original source could not be verified: '+id+' (HTTP '+response.status+')');
-  const chunks=[];let size=0;
-  for await(const chunk of response.body){size+=chunk.length;if(size>maxBytes)throw Error('Source is too large: '+id);chunks.push(chunk);}
-  const bytes=Buffer.concat(chunks);downloads.set(url,bytes);return bytes;
+  if(failures.has(url))throw failures.get(url);
+  let response,bytes;
+  try{
+   response=await fetcher(url,{redirect:'error',signal:AbortSignal.timeout(30000),headers:{Accept:type}});
+   if(!response.ok)throw new SourceUnavailableError(id,'http_error',response.status);
+   // A response claiming success with the wrong content type, or malformed source bytes, stays a hard failure.
+   if(response.headers.get('content-type')?.split(';')[0].trim().toLowerCase()!==type)throw Error('Original source could not be verified: '+id+' (HTTP '+response.status+')');
+   const chunks=[];let size=0;
+   for await(const chunk of response.body){size+=chunk.length;if(size>maxBytes)throw Error('Source is too large: '+id);chunks.push(chunk);}
+   bytes=Buffer.concat(chunks);
+  }catch(error){
+   const failure=error instanceof SourceUnavailableError?error:transportFailure(error)?new SourceUnavailableError(id,'network_error'):null;
+   if(!failure)throw error;
+   failures.set(url,failure);throw failure;
+  }
+  downloads.set(url,bytes);return bytes;
  }
  for(const raw of entries.filter(x=>x.cachedURL)){
   const item=Media.normalize(raw),source=item?.sourceURL,url=item?.url,pdf=item?.kind==='document_image';
   if(!source||!url||!['image','document_image'].includes(item.kind)||!/^assets\/source-visuals\/[a-z0-9-]+\.(?:png|jpg|svg)$/.test(item.cachedURL)||pdf&&!item.cachedURL.endsWith('.png'))throw Error('Unapproved source image: '+raw.id);
   const type=pdf?'application/pdf':item.cachedURL.endsWith('.jpg')?'image/jpeg':item.cachedURL.endsWith('.svg')?'image/svg+xml':'image/png';
-  const original=await download(url,type,item.id);
+  const destination=path.join(appRoot,item.cachedURL);
+  let original;
+  try{original=await download(url,type,item.id);}
+  catch(error){
+   if(!allowUnavailable||!(error instanceof SourceUnavailableError))throw error;
+   // Remove any previous local cache entry: a stale chart must never be presented as freshly checked.
+   await rm(destination,{force:true});
+   unavailable.push({id:item.id,sourceURL:source,originalURL:url,path:item.cachedURL,status:error.status,reason:error.reason,checkedAt:now,...(pdf?{documentPage:item.documentPage}:{})});
+   console.warn('Source visual omitted (not verified in this deployment): '+item.id+' '+(error.status===null?error.reason:'HTTP '+error.status));
+   continue;
+  }
   if(pdf&&(!original.subarray(0,5).equals(Buffer.from('%PDF-'))||!Number.isSafeInteger(item.documentPage)||item.documentPage<1))throw Error('Invalid official PDF or page: '+item.id);
   const bytes=pdf?await renderer(original,item.documentPage):original;
-  const size=type==='image/jpeg'?inspectJPEG(bytes):type==='image/svg+xml'?inspectSVG(bytes):inspectPNG(bytes),destination=path.join(appRoot,item.cachedURL);
+  const size=type==='image/jpeg'?inspectJPEG(bytes):type==='image/svg+xml'?inspectSVG(bytes):inspectPNG(bytes);
   await mkdir(path.dirname(destination),{recursive:true});await writeFile(destination,bytes);
   records.push({id:item.id,sourceURL:source,originalURL:url,path:item.cachedURL,sha256:hash(bytes),sourceSha256:hash(original),bytes:bytes.length,...size,fetchedAt:now,...(pdf?{documentPage:item.documentPage,rendering:'Unchanged full PDF page at 144 dpi',renderer:'PyMuPDF 1.26.6'}:{rendering:'Original publisher image bytes'})});
  }
  await mkdir(path.join(appRoot,'assets/source-visuals'),{recursive:true});
- await writeFile(path.join(appRoot,'assets/source-visuals/manifest.json'),JSON.stringify({schemaVersion:2,records},null,2)+'\n');
+ await writeFile(path.join(appRoot,'assets/source-visuals/manifest.json'),JSON.stringify({schemaVersion:2,records,unavailable},null,2)+'\n');
+ // Same-origin status loaded before the source viewer. Only successful downloads appear in records.
+ await writeFile(path.join(appRoot,'assets/source-visuals/availability.js'),'globalThis.SourceVisualAvailability = '+JSON.stringify({unavailable})+';\n');
  return records;
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
- const records=await cacheSourceVisuals();
+ const records=await cacheSourceVisuals({allowUnavailable:true});
  console.log(JSON.stringify({originalImages:records.length,records}));
 }
+
