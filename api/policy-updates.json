@@ -1,10 +1,10 @@
 {
-  "lastAttempt": "2026-12-24T17:47:56.439Z",
-  "lastSuccessfulRun": "2026-12-24T17:47:56.439Z",
+  "lastAttempt": "2026-12-25T17:49:25.907Z",
+  "lastSuccessfulRun": "2026-12-25T17:49:25.907Z",
   "lastRunStatus": "partial",
   "scheduleUTC": "11:17 daily",
   "aiEnabled": false,
-  "sourcesChecked": 209,
+  "sourcesChecked": 210,
   "sourceFailures": [
     {
       "url": "https://www.canada.ca/en/public-safety-canada/news.html",
@@ -107,18 +107,6 @@
       "error": "Source URL is not allowed."
     },
     {
-      "url": "https://english.mofcom.gov.cn/News/SignificantNews/art/2026/art_149a7dde819c4192be07d226cff098fb.html",
-      "error": "fetch failed"
-    },
-    {
-      "url": "https://english.mofcom.gov.cn/News/PressConference/art/2026/art_87a9606dc3b1480fb39cb3c5b77c3b81.html",
-      "error": "fetch failed"
-    },
-    {
-      "url": "https://english.mofcom.gov.cn/News/PressConference/art/2026/art_63ad1064241e4f45b46e299fdff44d90.html",
-      "error": "fetch failed"
-    },
-    {
       "url": "https://www.ccc.ca/en/announcements/ccc-pratt-whitney-canada-sign-5-year-contract-with-u-s-military-for-t400-engine-parts/",
       "error": "Official source returned HTTP 403"
     },
@@ -144,6 +132,42 @@
     }
   ],
   "changes": [
+    {
+      "id": "auto-5afde5d0d096500c617d",
+      "url": "https://www.canada.ca/en/department-finance/news/2026/12/government-of-canada-announces-surtax-expansion-to-protect-canadas-steel-and-aluminum-industries.html",
+      "title": "Government of Canada announces surtax expansion to protect Canada’s steel and aluminum industries",
+      "source": "www.canada.ca",
+      "publicationDate": "2026-12-18",
+      "detectedAt": "2026-12-25T17:49:25.907Z",
+      "changeType": "source_revision",
+      "digest": "3a05dbdae39d339ff6f5a0cf140db53ab27d74390970c5db879a9cd19965153a",
+      "previousDigest": "c8dd7ff6875250ed1cc93fba14ce623b0b05b6c48b1e5363c139d6a7f75565ed",
+      "relationships": [
+        "Canada-USA"
+      ],
+      "topics": [
+        "energy",
+        "security",
+        "agreements"
+      ]
+    },
+    {
+      "id": "auto-a946f5524453faa858a2",
+      "url": "https://www.eics-scei.gc.ca/report-rapport/Imports_of_electric_vehicles_from_China.htm",
+      "title": "EVS-VE",
+      "source": "www.eics-scei.gc.ca",
+      "publicationDate": null,
+      "detectedAt": "2026-12-25T17:49:25.907Z",
+      "changeType": "source_revision",
+      "digest": "f9cf2280439d04a62491c0b2ccf9b7125f6a8be30f9288cfc32a304eeb0352bd",
+      "previousDigest": "16b67c9f8e2dac93ac536ed913523d31dab6b3c1751ebc5fb757c4c8214d2278",
+      "relationships": [
+        "Canada-China"
+      ],
+      "topics": [
+        "vehicles"
+      ]
+    },
     {
       "id": "auto-2831f57bf1d0a8514bb8",
       "url": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law/",
@@ -4789,63 +4813,9 @@
         "agriculture",
         "agreements"
       ]
-    },
-    {
-      "id": "auto-6cec3489ff4496003eb7",
-      "url": "https://www.whitehouse.gov/presidential-actions/2026/10/further-modifying-the-scope-of-products-of-canada-subject-to-the-additional-duties-imposed-to-offset-canadian-discrimination-against-the-commerce-of-the-united-states-with-respect-to-motor-vehicles/",
-      "title": "FURTHER MODIFYING THE SCOPE OF PRODUCTS OF CANADA SUBJECT TO THE ADDITIONAL DUTIES IMPOSED TO OFFSET CANADIAN DISCRIMINATION AGAINST THE COMMERCE OF THE UNITED STATES WITH RESPECT TO MOTOR VEHICLES",
-      "source": "www.whitehouse.gov",
-      "publicationDate": "2026-10-23",
-      "detectedAt": "2026-11-22T15:16:57.665Z",
-      "changeType": "parser_refresh",
-      "digest": "be5495e0423afbd96548d2d10d3cd56b20b680dd6c6d5e7d806a0acd0e2df496",
-      "previousDigest": "2e1aff44aeee1e2f5af4e66affc28cc06cd90d3f8101b2765ea568d94637d306",
-      "relationships": [
-        "Canada-USA"
-      ],
-      "topics": [
-        "agreements"
-      ]
-    },
-    {
-      "id": "auto-bb8ee9f1bf5105e6e18d",
-      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260429/dq260429b-eng.htm",
-      "title": "Foreign direct investment, 2025",
-      "source": "www150.statcan.gc.ca",
-      "publicationDate": "2026-04-29",
-      "detectedAt": "2026-11-22T15:16:57.665Z",
-      "changeType": "parser_refresh",
-      "digest": "cc2e14c7dce6a1817257ec458d2d68ca9b1af2815abe54be8b6972312835a0e9",
-      "previousDigest": "1a2a957f098b8ca5b67e80649af53a31cb235492d0814055d2fdf15bdd822522",
-      "relationships": [
-        "Canada-USA",
-        "Canada-China",
-        "USA-China"
-      ],
-      "topics": [
-        "energy",
-        "finance",
-        "investment",
-        "agreements"
-      ],
-      "sourceReport": {
-        "quote": "The stock of foreign direct investment in Canada increased by $103.0 billion (+6.9%) to reach $1,600.5 billion by the end of 2025.",
-        "status": "Data released",
-        "kind": "statistics",
-        "summary": {
-          "text": "The stock of foreign direct investment in Canada increased by $103.0 billion (+6.9%) to reach $1,600.5 billion by the end of 2025.",
-          "method": "source_excerpt",
-          "quote": "The stock of foreign direct investment in Canada increased by $103.0 billion (+6.9%) to reach $1,600.5 billion by the end of 2025.",
-          "truncated": false,
-          "sourceURL": "https://www150.statcan.gc.ca/n1/daily-quotidien/260429/dq260429b-eng.htm",
-          "sourceDigest": "cc2e14c7dce6a1817257ec458d2d68ca9b1af2815abe54be8b6972312835a0e9",
-          "generatedAt": "2026-11-22T22:49:37.210Z",
-          "reviewState": "source_reported"
-        }
-      }
     }
   ],
-  "workflowURL": "https://github.com/mojganGIT/CAN-USA-CHINA-researchgate/actions/runs/51637408829",
+  "workflowURL": "https://github.com/mojganGIT/CAN-USA-CHINA-researchgate/actions/runs/51824377666",
   "aiCalls": 0,
   "assessmentReview": {
     "dataVersion": "2026-11-03.1",
@@ -4853,7 +4823,7 @@
     "checks": [
       {
         "sourceId": "S01",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "bc94d966b2cbb75bdadc403bb22ae4f50139985d82ab9a0e68127243b037dac9",
         "status": "read",
         "reviewRequired": true,
@@ -4889,7 +4859,7 @@
       },
       {
         "sourceId": "S03",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "d6b8911041079155deb23e5ec9a7ed188485a697a0529633ad044568beccd238",
         "status": "read",
         "reviewRequired": false,
@@ -4902,18 +4872,18 @@
       },
       {
         "sourceId": "S04",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
-        "digest": "16b67c9f8e2dac93ac536ed913523d31dab6b3c1751ebc5fb757c4c8214d2278",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
+        "digest": "f9cf2280439d04a62491c0b2ccf9b7125f6a8be30f9288cfc32a304eeb0352bd",
         "status": "read",
         "reviewRequired": true,
-        "changedAt": "2026-12-19T15:55:57.432Z",
+        "changedAt": "2026-12-25T17:49:25.907Z",
         "recordIds": [
           "ev-quota-permits"
         ]
       },
       {
         "sourceId": "S05",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "aa260e524709e63e1b1522baff37d16b4df53d9a2d776194fbfdb471cefae216",
         "status": "read",
         "reviewRequired": true,
@@ -4940,7 +4910,7 @@
       },
       {
         "sourceId": "S07",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "c2392610741e7c3dfff8a2c5809fa249b5a982a7610c8b0254963c8181f4cdf7",
         "status": "read",
         "reviewRequired": true,
@@ -4964,7 +4934,7 @@
       },
       {
         "sourceId": "S09",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "544d9794d46fa1a0191338c1b31ed565422ca9a774cd067587abe494f5ba20c6",
         "status": "read",
         "reviewRequired": true,
@@ -4976,7 +4946,7 @@
       },
       {
         "sourceId": "S10",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "48c012411f08524720f5290022e4abc268fd335f741be612cef5d838b1d59ef3",
         "status": "read",
         "reviewRequired": true,
@@ -4999,7 +4969,7 @@
       },
       {
         "sourceId": "S12",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "f5af9a40452b06257ea3f824b9d3b4d7eefdc744a541bd9a7b7c2ba82085d8f6",
         "status": "read",
         "reviewRequired": false,
@@ -5010,7 +4980,7 @@
       },
       {
         "sourceId": "S13",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "1615d7c13a735d84e2825b573803eb12bfe5848c4e60b9c8afdfe1e42f8382ce",
         "status": "read",
         "reviewRequired": true,
@@ -5022,7 +4992,7 @@
       },
       {
         "sourceId": "S14",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "c472369f171db169363d2f33f76025c93addea21f7997b66ba749c91d82005f9",
         "status": "read",
         "reviewRequired": true,
@@ -5034,7 +5004,7 @@
       },
       {
         "sourceId": "S15",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "cc2e14c7dce6a1817257ec458d2d68ca9b1af2815abe54be8b6972312835a0e9",
         "status": "read",
         "reviewRequired": true,
@@ -5046,7 +5016,7 @@
       },
       {
         "sourceId": "S16",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "996103bb0f0978b2688c4bd37a58bca7abaf1569f5459fcc82b2bc3cd273fd42",
         "status": "read",
         "reviewRequired": true,
@@ -5057,7 +5027,7 @@
       },
       {
         "sourceId": "S17",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "cf1cdbfe0b79ac0b884cfb8585478f03e9508e7bf201e8a5b12c4e7ecc43992d",
         "status": "read",
         "reviewRequired": false,
@@ -5068,7 +5038,7 @@
       },
       {
         "sourceId": "S18",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "be5495e0423afbd96548d2d10d3cd56b20b680dd6c6d5e7d806a0acd0e2df496",
         "status": "read",
         "reviewRequired": true,
@@ -5079,7 +5049,7 @@
       },
       {
         "sourceId": "S19",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "839033b4d7fb137221a07920a3bf24df370ab10adbd6ca9ec0d62e9ea0cddf22",
         "status": "read",
         "reviewRequired": false,
@@ -5102,7 +5072,7 @@
       },
       {
         "sourceId": "S21",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "012eabb235460f63ea3d1e1d507dc1e99061931b225006c28c89e5fd353aa980",
         "status": "read",
         "reviewRequired": false,
@@ -5113,7 +5083,7 @@
       },
       {
         "sourceId": "S22",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "c893c9c7fef3536d32435053bf2051c1f2f6c72fc9f8c97efc72f8857854bd00",
         "status": "read",
         "reviewRequired": false,
@@ -5124,7 +5094,7 @@
       },
       {
         "sourceId": "S23",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "a3079d70bf46064f94cf29458d138e4968fa210111db71708c0bee656aa4e4c4",
         "status": "read",
         "reviewRequired": true,
@@ -5141,7 +5111,7 @@
       },
       {
         "sourceId": "S24",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "a3c930fb52bd2dfd45a02a5354ded8df6a199993d46505a3d7b75eda0adcd9d4",
         "status": "read",
         "reviewRequired": true,
@@ -5153,7 +5123,7 @@
       },
       {
         "sourceId": "S25",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "22eeb5b7eb611fbe36f331163046d2e2edf30640497677e018c739af0ad2861f",
         "status": "read",
         "reviewRequired": true,
@@ -5165,7 +5135,7 @@
       },
       {
         "sourceId": "S26",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "78dd5ca0b3be803b82235413426931d4519526e1f717a2b7fc14067afd9cde5f",
         "status": "read",
         "reviewRequired": true,
@@ -5185,7 +5155,7 @@
       },
       {
         "sourceId": "S28",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "89b2340a076cba0ca078335ac2c46e474d19de4a9726ae35e7d71574b70ff998",
         "status": "read",
         "reviewRequired": false,
@@ -5196,7 +5166,7 @@
       },
       {
         "sourceId": "S29",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "7d5daa82e47b895c62bb42c2a0bbe3c0468645fa779b1e195a364f7e55013747",
         "status": "read",
         "reviewRequired": false,
@@ -5213,7 +5183,7 @@
     "checks": [
       {
         "sourceId": "US01",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "7ec6f544326167a1d7bb40bd8f138171ea76559276f7787a812f02dbc57460df",
         "status": "read",
         "reviewRequired": true,
@@ -5222,7 +5192,7 @@
       },
       {
         "sourceId": "US02",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "673505277e9f7f9aba7cae4106187cd2ef65f046a4e651a5115178dfab369478",
         "status": "read",
         "reviewRequired": true,
@@ -5231,7 +5201,7 @@
       },
       {
         "sourceId": "US03",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "4ad40a5604360dc352e1ce6184a218604603d86f7650ec7688f3722363c06be1",
         "status": "read",
         "reviewRequired": false,
@@ -5246,7 +5216,7 @@
       },
       {
         "sourceId": "US04",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "54cb61a7b3b23f1bcfd7b530acb6de02d979eb1ee912e18f55852aa40f6b1ef2",
         "status": "read",
         "reviewRequired": false,
@@ -5330,7 +5300,7 @@
       },
       {
         "sourceId": "US08",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "9b27ed102bcf624923b2ee07406fc5d35df2a363b0dbbbb5cd7183d1297c45a1",
         "status": "read",
         "reviewRequired": true,
@@ -5344,7 +5314,7 @@
       },
       {
         "sourceId": "US09",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "57f63eb04cf1905e42f9e347402a95495353c3e2cee60607ac690c9cab23f4a2",
         "status": "read",
         "reviewRequired": true,
@@ -5356,7 +5326,7 @@
       },
       {
         "sourceId": "US10",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "6571cbb0da4b18923f7f205f9e662e5e70122d79e18957f78b3381a1b690730a",
         "status": "read",
         "reviewRequired": true,
@@ -5368,7 +5338,7 @@
       },
       {
         "sourceId": "US11",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "528923ec8147dbf742f2e489bf2fdd6b3d87ddd351cc1c072d4e4dccc1ec1824",
         "status": "read",
         "reviewRequired": false,
@@ -5380,7 +5350,7 @@
       },
       {
         "sourceId": "US12",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "d7a199a1c321ca49bff2a5ed78a458e8b249814d2c40d9b0dcbad03524a50d41",
         "status": "read",
         "reviewRequired": false,
@@ -5391,7 +5361,7 @@
       },
       {
         "sourceId": "US13",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "3d07b370e3c95596fa55d47b104ab8452d20d42676870e6ecff0713936f608b9",
         "status": "read",
         "reviewRequired": false,
@@ -5404,7 +5374,7 @@
       },
       {
         "sourceId": "US14",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "80b4b2a32dadd6d212513fe2e7527bed54959b3d4bdec4db16c75f153fc8ab4c",
         "status": "read",
         "reviewRequired": true,
@@ -5429,7 +5399,7 @@
       },
       {
         "sourceId": "US16",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "e3e367b3b28226120f4edc8a2e1329a5e6b519e8863b09ca556bcd6567403cfc",
         "status": "read",
         "reviewRequired": false,
@@ -5440,7 +5410,7 @@
       },
       {
         "sourceId": "US17",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "0d657a60e7216e8ebc59b226ff2be1d86b1a1b853c209afdaaddadf1f8ef6329",
         "status": "read",
         "reviewRequired": true,
@@ -5451,7 +5421,7 @@
       },
       {
         "sourceId": "US18",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "b4ed39836263536a3473ba3818cab980b688ba8bd527a7b7fac39ccb9abc6ca4",
         "status": "read",
         "reviewRequired": false,
@@ -5462,7 +5432,7 @@
       },
       {
         "sourceId": "US19",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "04e02042542fa9666e82f863a5a286c97adcdf99f266e53a1879828f2c16762c",
         "status": "read",
         "reviewRequired": false,
@@ -5473,7 +5443,7 @@
       },
       {
         "sourceId": "US20",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "aca96dfc7527dcae6a65b4318426a9cfbe29e4f936a4be37d2205066e679a3d4",
         "status": "read",
         "reviewRequired": false,
@@ -5484,7 +5454,7 @@
       },
       {
         "sourceId": "US21",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "0e8af4e8d2226a580519849daac897e4fc44e0b9c7f7fe39bc8ccbea787363e7",
         "status": "read",
         "reviewRequired": true,
@@ -5506,7 +5476,7 @@
       },
       {
         "sourceId": "US23",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "2d73b8ef20c45b9c0a1931fda88647a2c4d63271cef7ef5093aa4c525968321e",
         "status": "read",
         "reviewRequired": true,
@@ -5517,7 +5487,7 @@
       },
       {
         "sourceId": "US24",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "2d73b8ef20c45b9c0a1931fda88647a2c4d63271cef7ef5093aa4c525968321e",
         "status": "read",
         "reviewRequired": true,
@@ -5528,7 +5498,7 @@
       },
       {
         "sourceId": "US25",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "2d73b8ef20c45b9c0a1931fda88647a2c4d63271cef7ef5093aa4c525968321e",
         "status": "read",
         "reviewRequired": true,
@@ -5539,7 +5509,7 @@
       },
       {
         "sourceId": "US26",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "73422323cf04af47f6b49992b307f19c6d58a9cffce123a00dfdf5c15a3527bf",
         "status": "read",
         "reviewRequired": true,
@@ -5550,7 +5520,7 @@
       },
       {
         "sourceId": "US27",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "9115afde1d6527cfc7bc6642c22037b394022a50d4969145e3243b2416128fc7",
         "status": "read",
         "reviewRequired": true,
@@ -5561,7 +5531,7 @@
       },
       {
         "sourceId": "US28",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "5422be4eb60fb98f3c6cc9a24f51bfdbc3c3a4b6b4de0a2a7d67c6221abbb66d",
         "status": "read",
         "reviewRequired": true,
@@ -5572,7 +5542,7 @@
       },
       {
         "sourceId": "US29",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "b01a6a0ebba699019c70e449a9d48f8affe128edbaea44c64226ea2e2163e76a",
         "status": "read",
         "reviewRequired": true,
@@ -5605,7 +5575,7 @@
       },
       {
         "sourceId": "US32",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "d7f1caa3987641d0204cee28c1463c7ae6e0e9ffea104a53541ae0a58d0ea7ef",
         "status": "read",
         "reviewRequired": false,
@@ -5616,7 +5586,7 @@
       },
       {
         "sourceId": "US33",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "f0d218199efbc29d6841fa441c39be75cd4b941636cd29ae290b24407fb3cf20",
         "status": "read",
         "reviewRequired": false,
@@ -5649,7 +5619,7 @@
       },
       {
         "sourceId": "US36",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "e16abd784ef7a5f81637c8471d6b6b6d29d48c797117e5662e3f31354442c037",
         "status": "read",
         "reviewRequired": false,
@@ -5660,7 +5630,7 @@
       },
       {
         "sourceId": "US37",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "0c2cefc49f96907a82365d58b715c3e4c24dd2f5313d8741df14c3fd58947306",
         "status": "read",
         "reviewRequired": false,
@@ -5671,7 +5641,7 @@
       },
       {
         "sourceId": "US38",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "be5495e0423afbd96548d2d10d3cd56b20b680dd6c6d5e7d806a0acd0e2df496",
         "status": "read",
         "reviewRequired": true,
@@ -5682,7 +5652,7 @@
       },
       {
         "sourceId": "US39",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "1f330e6408dff3ea5e97b6515571dd3474ee6037ba64d54423020cfa0cc3552d",
         "status": "read",
         "reviewRequired": false,
@@ -5693,7 +5663,7 @@
       },
       {
         "sourceId": "US40",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "c893c9c7fef3536d32435053bf2051c1f2f6c72fc9f8c97efc72f8857854bd00",
         "status": "read",
         "reviewRequired": false,
@@ -5724,7 +5694,7 @@
       },
       {
         "sourceId": "US43",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "b55348384c1deb48557212972991e50c3c5a3a0a003f0ee9ca912c29bd701d83",
         "status": "read",
         "reviewRequired": true,
@@ -5735,7 +5705,7 @@
       },
       {
         "sourceId": "US44",
-        "lastChecked": "2026-12-24T17:47:56.439Z",
+        "lastChecked": "2026-12-25T17:49:25.907Z",
         "digest": "492aa1a54ea9ec6470e4d495a6b0db0d8d4b65f8e9eab6c8f5205447990f03d6",
         "status": "read",
         "reviewRequired": true,
@@ -5747,7 +5717,7 @@
       },
       {
         "sourceId": "US45",
-        "lastChecked": "2026-12-24T17:47:35.540181+00:00",
+        "lastChecked": "2026-12-25T17:49:11.690296+00:00",
         "digest": "35627a9117698c818f01b0f0059e7ad6aebabe8799fd3d7b292dffb37c5c2ef3",
         "status": "read",
         "reviewRequired": false,
@@ -5793,7 +5763,7 @@
       },
       {
         "sourceId": "US46",
-        "lastChecked": "2026-12-24T17:47:35.540181+00:00",
+        "lastChecked": "2026-12-25T17:49:11.690296+00:00",
         "digest": "0e70a78e1b8e3a33f0aee45c6e710ceb70340fbec5d81d9bed344814d899de4e",
         "status": "read",
         "reviewRequired": false,
@@ -5943,7 +5913,7 @@
       "publicationDate": "2026-07-29",
       "modifiedDate": null,
       "detectedAt": "2026-12-23T17:55:54.804Z",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "source_revision",
       "kind": "policy",
       "relationship": "Canada-USA",
@@ -6233,7 +6203,7 @@
       "publicationDate": "2026-12-09",
       "modifiedDate": null,
       "detectedAt": "2026-12-10T01:32:23.287Z",
-      "checkedAt": "2026-12-10T01:32:23.287Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "new_source",
       "kind": "policy",
       "relationship": "USA-China",
@@ -6327,7 +6297,7 @@
       "publicationDate": "2026-09-07",
       "modifiedDate": "2026-10-23",
       "detectedAt": "2026-12-03T13:30:33.421Z",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "source_revision",
       "kind": "policy",
       "relationship": "Canada-USA",
@@ -6473,7 +6443,7 @@
       "publicationDate": null,
       "modifiedDate": null,
       "detectedAt": "2026-12-01T00:06:56.749Z",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "source_revision",
       "kind": "policy",
       "relationship": "USA-China",
@@ -6520,7 +6490,7 @@
       "publicationDate": null,
       "modifiedDate": null,
       "detectedAt": "2026-12-01T00:06:56.749Z",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "source_revision",
       "kind": "policy",
       "relationship": "USA-China",
@@ -6668,7 +6638,7 @@
       "publicationDate": null,
       "modifiedDate": null,
       "detectedAt": "2026-11-26T12:15:18.841Z",
-      "checkedAt": "2026-12-18T16:48:19.828Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "new_source",
       "kind": "recommendation",
       "relationship": "USA-China",
@@ -6764,7 +6734,7 @@
       "publicationDate": "2026-04-02",
       "modifiedDate": "2026-08-19",
       "detectedAt": "2026-11-22T22:45:18.750Z",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "parser_refresh",
       "kind": "policy",
       "relationship": "Canada-China",
@@ -6863,7 +6833,7 @@
       "publicationDate": "2026-08-06",
       "modifiedDate": "2026-10-07",
       "detectedAt": "2026-11-22T22:45:18.750Z",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "parser_refresh",
       "kind": "statistics",
       "relationship": "Canada-USA",
@@ -6911,7 +6881,7 @@
       "publicationDate": "2015-11-17",
       "modifiedDate": "2026-08-28",
       "detectedAt": "2026-11-22T22:45:18.750Z",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "parser_refresh",
       "kind": "policy",
       "relationship": "Canada-China",
@@ -6958,7 +6928,7 @@
       "publicationDate": "2025-06-23",
       "modifiedDate": "2026-09-16",
       "detectedAt": "2026-11-22T22:45:18.750Z",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "parser_refresh",
       "kind": "policy",
       "relationship": "Canada-USA",
@@ -7008,7 +6978,7 @@
       "publicationDate": "2025-06-23",
       "modifiedDate": "2026-09-16",
       "detectedAt": "2026-11-22T22:45:18.750Z",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "parser_refresh",
       "kind": "policy",
       "relationship": "Canada-China",
@@ -7058,7 +7028,7 @@
       "publicationDate": null,
       "modifiedDate": null,
       "detectedAt": "2026-11-22T22:45:18.750Z",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "parser_refresh",
       "kind": "policy",
       "relationship": "Canada-USA",
@@ -7106,7 +7076,7 @@
       "publicationDate": "2025-08-25",
       "modifiedDate": "2025-08-25",
       "detectedAt": "2026-11-22T22:45:18.750Z",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "parser_refresh",
       "kind": "policy",
       "relationship": "Canada-China",
@@ -7155,7 +7125,7 @@
       "publicationDate": null,
       "modifiedDate": null,
       "detectedAt": "2026-11-22T22:45:18.750Z",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "parser_refresh",
       "kind": "policy",
       "relationship": "Canada-China",
@@ -7203,7 +7173,7 @@
       "publicationDate": null,
       "modifiedDate": null,
       "detectedAt": "2026-11-22T22:45:18.750Z",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "parser_refresh",
       "kind": "policy",
       "relationship": "Canada-China",
@@ -7252,7 +7222,7 @@
       "publicationDate": "2026-10-23",
       "modifiedDate": "2026-11-20",
       "detectedAt": "2026-11-22T22:45:18.750Z",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "parser_refresh",
       "kind": "policy",
       "relationship": "Canada-China",
@@ -7301,7 +7271,7 @@
       "publicationDate": "2026-11-18",
       "modifiedDate": "2026-11-10",
       "detectedAt": "2026-11-22T22:45:18.750Z",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "parser_refresh",
       "kind": "policy",
       "relationship": "Canada-USA",
@@ -7351,7 +7321,7 @@
       "publicationDate": "2021-02-23",
       "modifiedDate": "2025-04-04",
       "detectedAt": "2026-11-22T15:27:03.879Z",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "parser_refresh",
       "kind": "recommendation",
       "relationship": "Canada-USA",
@@ -7399,7 +7369,7 @@
       "publicationDate": "2022-07-25",
       "modifiedDate": "2026-05-08",
       "detectedAt": "2026-11-22T15:16:57.665Z",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "parser_refresh",
       "kind": "policy",
       "relationship": "Canada-China",
@@ -7446,7 +7416,7 @@
       "publicationDate": "2026-04-29",
       "modifiedDate": "2026-04-29",
       "detectedAt": "2026-11-22T15:16:57.665Z",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "parser_refresh",
       "kind": "statistics",
       "relationship": "Canada-USA",
@@ -7495,7 +7465,7 @@
       "publicationDate": "2026-04-29",
       "modifiedDate": "2026-04-29",
       "detectedAt": "2026-11-22T15:16:57.665Z",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "parser_refresh",
       "kind": "statistics",
       "relationship": "Canada-China",
@@ -7544,7 +7514,7 @@
       "publicationDate": "2026-11-04",
       "modifiedDate": "2026-11-04",
       "detectedAt": "2026-11-22T15:16:57.665Z",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "parser_refresh",
       "kind": "statistics",
       "relationship": "Canada-USA",
@@ -7592,7 +7562,7 @@
       "publicationDate": "2026-11-04",
       "modifiedDate": "2026-11-04",
       "detectedAt": "2026-11-22T15:16:57.665Z",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "parser_refresh",
       "kind": "statistics",
       "relationship": "Canada-China",
@@ -7640,7 +7610,7 @@
       "publicationDate": "2026-11-19",
       "modifiedDate": "2026-11-19",
       "detectedAt": "2026-11-22T15:16:57.665Z",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "parser_refresh",
       "kind": "recommendation",
       "relationship": "USA-China",
@@ -8084,7 +8054,7 @@
       "publicationDate": "2025-03-13",
       "modifiedDate": "2026-11-04",
       "detectedAt": "2026-11-04T19:08:39.406Z",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "changeType": "source_revision",
       "kind": "policy",
       "relationship": "Canada-USA",
@@ -8129,11 +8099,11 @@
   "coverage": {
     "Canada": {
       "country": "Canada",
-      "attemptedAt": "2026-12-24T17:47:56.439Z",
+      "attemptedAt": "2026-12-25T17:49:25.907Z",
       "hubs": 8,
       "hubsRead": 6,
       "candidates": 50,
-      "pagesRead": 45,
+      "pagesRead": 43,
       "failures": [
         {
           "url": "https://www.canada.ca/en/public-safety-canada/news.html",
@@ -8144,16 +8114,16 @@
           "error": "Official source returned HTTP 403"
         }
       ],
-      "lastSuccessfulDiscovery": "2026-12-24T17:47:56.439Z",
+      "lastSuccessfulDiscovery": "2026-12-25T17:49:25.907Z",
       "status": "partial"
     },
     "United States": {
       "country": "United States",
-      "attemptedAt": "2026-12-24T17:47:56.439Z",
+      "attemptedAt": "2026-12-25T17:49:25.907Z",
       "hubs": 5,
       "hubsRead": 3,
       "candidates": 60,
-      "pagesRead": 26,
+      "pagesRead": 21,
       "failures": [
         {
           "url": "https://home.treasury.gov/news/press-releases",
@@ -8164,23 +8134,23 @@
           "error": "Source URL is not allowed."
         }
       ],
-      "lastSuccessfulDiscovery": "2026-12-24T17:47:56.439Z",
+      "lastSuccessfulDiscovery": "2026-12-25T17:49:25.907Z",
       "status": "partial"
     },
     "China": {
       "country": "China",
-      "attemptedAt": "2026-12-24T17:47:56.439Z",
+      "attemptedAt": "2026-12-25T17:49:25.907Z",
       "hubs": 2,
       "hubsRead": 1,
       "candidates": 15,
-      "pagesRead": 12,
+      "pagesRead": 17,
       "failures": [
         {
           "url": "https://english.mofcom.gov.cn/",
           "error": "fetch failed"
         }
       ],
-      "lastSuccessfulDiscovery": "2026-12-24T17:47:56.439Z",
+      "lastSuccessfulDiscovery": "2026-12-25T17:49:25.907Z",
       "status": "partial"
     }
   },
@@ -8188,8 +8158,8 @@
   "sourceChecks": [
     {
       "url": "https://www.canada.ca/en/global-affairs/news/2026/03/canada-secures-renewed-market-access-with-china-to-boost-exports-and-strengthen-economic-collaboration.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-03T20:25:46.807Z",
       "digest": "d6b8911041079155deb23e5ec9a7ed188485a697a0529633ad044568beccd238",
       "status": "success",
@@ -8197,8 +8167,8 @@
     },
     {
       "url": "https://www.canada.ca/en/department-finance/news/2024/08/surtax-on-chinese-made-electric-vehicles.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-03T20:25:46.807Z",
       "digest": "60d84e63a55cc870023d5dff6a7aa9bb5c8005396d79d309c07853b1e5fe7014",
       "status": "success",
@@ -8206,8 +8176,8 @@
     },
     {
       "url": "https://www.international.gc.ca/transparency-transparence/indo-pacific-indo-pacifique/index.aspx?lang=eng",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T22:45:18.750Z",
       "digest": "33856671feb5f743fffbcb6d17c706ecc385433ec52d5d4e0a19f54277e6aeb9",
       "status": "success",
@@ -8215,8 +8185,8 @@
     },
     {
       "url": "https://www.canada.ca/en/department-national-defence/corporate/reports-publications/north-strong-free-2024.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-03T20:25:46.807Z",
       "digest": "205dc67de22ddb3117823ef8f30c07181aea20ca3397694876794fed1780181f",
       "status": "success",
@@ -8224,8 +8194,8 @@
     },
     {
       "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2022/05/policy-statement--securing-canadas-telecommunications-system.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-03T20:25:46.807Z",
       "digest": "7d746f4db7a441eaf1420869616ed6b19d100ef9904d5b30f8547f6140ee6cf4",
       "status": "success",
@@ -8241,8 +8211,8 @@
     },
     {
       "url": "https://international.canada.ca/en/global-affairs/consultations/trade/2026-04-07-electric-vehicules",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T22:45:18.750Z",
       "digest": "7cf2cd7914e76348b4fd7ef646da733592c4bc0346a03d90b75b04059bb3bf6b",
       "status": "success",
@@ -8250,8 +8220,8 @@
     },
     {
       "url": "https://inspection.canada.ca/en/exporting-food-plants-animals/food-exports/requirements-library/peoples-republic-china-cifer",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:16:57.665Z",
       "digest": "806eb5bf7ca38e944404abef423c14b38f15d117e272adc691b65c938b904ccc",
       "status": "success",
@@ -8267,8 +8237,8 @@
     },
     {
       "url": "https://ised-isde.canada.ca/site/investment-canada-act/en/policy-regarding-foreign-investments-state-owned-enterprises-critical-minerals-under-investment",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:16:57.665Z",
       "digest": "ce3883138cb59e54222c28aaeb4ca3e09c10867d11715508958d4a42dfc2c432",
       "status": "success",
@@ -8277,7 +8247,7 @@
     {
       "url": "https://natural-resources.canada.ca/energy-sources/memorandum-understanding-between-department-natural-resources-canada-national-energy-administration-people-s-republic-china-strengthening-energy-cooperation",
       "checkedAt": "2026-11-24T16:23:40.290Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T22:45:18.750Z",
       "digest": "93fd0a6bce123eb14cd900dfb878fb7e435b9fea13a82efa0995a62473864294",
       "status": "failed"
@@ -8316,8 +8286,8 @@
     },
     {
       "url": "https://www.canada.ca/en/privy-council/services/canada-fentanyl-czar/implementation-update.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-03T20:25:46.807Z",
       "digest": "0c6d2e1a26df9722d8502cb455d299577f1f0cf918387220ca9dfcf421ef04df",
       "status": "success",
@@ -8341,8 +8311,8 @@
     },
     {
       "url": "https://www.canada.ca/en/natural-resources-canada/news/2020/01/canada-and-us-finalize-joint-action-plan-on-critical-minerals-collaboration.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-03T20:25:46.807Z",
       "digest": "35482894390df5c9113548009ebe2677b537ec065d70c1ca04b11131d0f72cab",
       "status": "success",
@@ -8350,8 +8320,8 @@
     },
     {
       "url": "https://ustr.gov/issue-areas/enforcement/section-301-investigations/tariff-actions",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-03T20:25:46.807Z",
       "digest": "68adbfdd8db69eb348e734d3fe9c3ffbbb48b7a935fc957e04818c839a3cdd3d",
       "status": "success",
@@ -8360,7 +8330,7 @@
     {
       "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/USTR%20301%20FRN%20Industrial%20Excess%20Capacity%20Final.pdf",
       "checkedAt": null,
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": null,
       "digest": null,
       "status": "failed"
@@ -8368,15 +8338,15 @@
     {
       "url": "https://www.defense.gov/National-Defense-Strategy/",
       "checkedAt": null,
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": null,
       "digest": null,
       "status": "failed"
     },
     {
       "url": "https://www.fcc.gov/supplychain/coveredlist",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-23T17:55:54.804Z",
       "digest": "24ad1e1bd8ee16efb0285a521d4bdee392d42a59d07075d06489a8d7915b214d",
       "status": "success",
@@ -8385,7 +8355,7 @@
     {
       "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a",
       "checkedAt": "2026-11-22T15:10:17.876Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-03T20:25:46.807Z",
       "digest": "1ef7872a91e029cfe810535c1c5b15fffc619e4fa69f09b526c22623e960368a",
       "status": "failed"
@@ -8408,8 +8378,8 @@
     },
     {
       "url": "https://ustr.gov/phase-one",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:27:03.879Z",
       "digest": "0d657a60e7216e8ebc59b226ff2be1d86b1a1b853c209afdaaddadf1f8ef6329",
       "status": "success",
@@ -8426,8 +8396,8 @@
     },
     {
       "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:16:57.665Z",
       "digest": "2d73b8ef20c45b9c0a1931fda88647a2c4d63271cef7ef5093aa4c525968321e",
       "status": "success",
@@ -8435,8 +8405,8 @@
     },
     {
       "url": "https://www.whitehouse.gov/presidential-actions/2025/03/immediate-measures-to-increase-american-mineral-production/",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:16:57.665Z",
       "digest": "30ef5dc1addf546fd27f323701ab8d736a5494aeb039f81dc7743ba6b68f479a",
       "status": "success",
@@ -8444,8 +8414,8 @@
     },
     {
       "url": "https://international.canada.ca/en/global-affairs/corporate/reports/chief-economist/monthly/2026-08",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T22:45:18.750Z",
       "digest": "bc94d966b2cbb75bdadc403bb22ae4f50139985d82ab9a0e68127243b037dac9",
       "status": "success",
@@ -8454,24 +8424,24 @@
     {
       "url": "https://www.canolacouncil.org/markets-stats/exports/",
       "checkedAt": null,
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": null,
       "digest": null,
       "status": "failed"
     },
     {
       "url": "https://www.eics-scei.gc.ca/report-rapport/Imports_of_electric_vehicles_from_China.htm",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
-      "lastChanged": "2026-12-19T15:55:57.432Z",
-      "digest": "16b67c9f8e2dac93ac536ed913523d31dab6b3c1751ebc5fb757c4c8214d2278",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
+      "lastChanged": "2026-12-25T17:49:25.907Z",
+      "digest": "f9cf2280439d04a62491c0b2ccf9b7125f6a8be30f9288cfc32a304eeb0352bd",
       "status": "success",
       "baseline": false
     },
     {
       "url": "https://www.international.gc.ca/trade-commerce/controls-controles/notices-avis/1168.aspx?lang=eng",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T22:45:18.750Z",
       "digest": "aa260e524709e63e1b1522baff37d16b4df53d9a2d776194fbfdb471cefae216",
       "status": "success",
@@ -8480,15 +8450,15 @@
     {
       "url": "https://www150.statcan.gc.ca/n1/pub/13-605-x/2026001/article/00001-eng.htm",
       "checkedAt": "2026-11-17T12:01:17.466Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T03:37:21.285Z",
       "digest": "cd10e8564ae9564a6600cbe0ebb8cf7b16780fc8a5401b2f35320ce772fbf7f1",
       "status": "failed"
     },
     {
       "url": "https://lgcorp.com/media/release/30700",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:27:03.879Z",
       "digest": "c2392610741e7c3dfff8a2c5809fa249b5a982a7610c8b0254963c8181f4cdf7",
       "status": "success",
@@ -8497,15 +8467,15 @@
     {
       "url": "https://www.unifor.org/news/all-news/unifor-opens-negotiations-general-motors",
       "checkedAt": "2026-11-22T15:10:17.876Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T03:37:21.285Z",
       "digest": "7d2c8ab718c166d91da69506f1592a6357fa4464a388ed207a8b454d15395724",
       "status": "failed"
     },
     {
       "url": "https://www.cer-rec.gc.ca/en/data-analysis/facilities-we-regulate/canadas-pipeline-system/2026/crude-oil/",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T22:45:18.750Z",
       "digest": "544d9794d46fa1a0191338c1b31ed565422ca9a774cd067587abe494f5ba20c6",
       "status": "success",
@@ -8513,8 +8483,8 @@
     },
     {
       "url": "https://cer-rec.gc.ca/en/data-analysis/facilities-we-regulate/canadas-pipeline-system/2026/natural-gas/index.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-08T22:26:50.352Z",
       "digest": "48c012411f08524720f5290022e4abc268fd335f741be612cef5d838b1d59ef3",
       "status": "success",
@@ -8523,15 +8493,15 @@
     {
       "url": "https://www.lngcanada.ca/news/lng-canada-announces-phase-2-final-investment-decision/",
       "checkedAt": null,
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": null,
       "digest": null,
       "status": "failed"
     },
     {
       "url": "https://www.lngcanada.ca/news/media-kit/",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T03:37:21.285Z",
       "digest": "f5af9a40452b06257ea3f824b9d3b4d7eefdc744a541bd9a7b7c2ba82085d8f6",
       "status": "success",
@@ -8539,8 +8509,8 @@
     },
     {
       "url": "https://www.sec.gov/Archives/edgar/data/1086888/000108688826000080/q22026pressrelease.htm",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:16:57.665Z",
       "digest": "1615d7c13a735d84e2825b573803eb12bfe5848c4e60b9c8afdfe1e42f8382ce",
       "status": "success",
@@ -8548,8 +8518,8 @@
     },
     {
       "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260429/cg-b002-eng.htm",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-24T12:12:14.571Z",
       "digest": "c472369f171db169363d2f33f76025c93addea21f7997b66ba749c91d82005f9",
       "status": "success",
@@ -8557,8 +8527,8 @@
     },
     {
       "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260429/dq260429b-eng.htm",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:16:57.665Z",
       "digest": "cc2e14c7dce6a1817257ec458d2d68ca9b1af2815abe54be8b6972312835a0e9",
       "status": "success",
@@ -8566,8 +8536,8 @@
     },
     {
       "url": "https://international.canada.ca/en/global-affairs/corporate/reports/chief-economist/state-trade/2026",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T22:45:18.750Z",
       "digest": "996103bb0f0978b2688c4bd37a58bca7abaf1569f5459fcc82b2bc3cd273fd42",
       "status": "success",
@@ -8575,8 +8545,8 @@
     },
     {
       "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/03/minister-jolys-statement-on-the-outcome-of-the-further-national-security-review-of-tiktok-technology-canada-inc-under-the-investment-canada-act.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T03:37:21.285Z",
       "digest": "cf1cdbfe0b79ac0b884cfb8585478f03e9508e7bf201e8a5b12c4e7ecc43992d",
       "status": "success",
@@ -8584,8 +8554,8 @@
     },
     {
       "url": "https://www.whitehouse.gov/presidential-actions/2026/10/further-modifying-the-scope-of-products-of-canada-subject-to-the-additional-duties-imposed-to-offset-canadian-discrimination-against-the-commerce-of-the-united-states-with-respect-to-motor-vehicles/",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:16:57.665Z",
       "digest": "be5495e0423afbd96548d2d10d3cd56b20b680dd6c6d5e7d806a0acd0e2df496",
       "status": "success",
@@ -8593,8 +8563,8 @@
     },
     {
       "url": "https://www.tradecommissioner.gc.ca/en/market-industry-info/search-country-region/country/canada-united-states-export/us-tariffs/answers-common-questions-tariffs.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T03:37:21.285Z",
       "digest": "839033b4d7fb137221a07920a3bf24df370ab10adbd6ca9ec0d62e9ea0cddf22",
       "status": "success",
@@ -8602,8 +8572,8 @@
     },
     {
       "url": "https://www.canada.ca/en/department-finance/programs/financial-sector-policy/joint-statement-on-launch-canada-china-financial-working-group.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T03:37:21.285Z",
       "digest": "012eabb235460f63ea3d1e1d507dc1e99061931b225006c28c89e5fd353aa980",
       "status": "success",
@@ -8611,8 +8581,8 @@
     },
     {
       "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-05/html/2026-20341.htm",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T03:37:21.285Z",
       "digest": "c893c9c7fef3536d32435053bf2051c1f2f6c72fc9f8c97efc72f8857854bd00",
       "status": "success",
@@ -8620,8 +8590,8 @@
     },
     {
       "url": "https://ised-isde.canada.ca/site/ised/en/research-and-business-intelligence/industry-sector-intelligence/manufacturing-industries/aerospace-and-defence/state-canadas-defence-industry",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:16:57.665Z",
       "digest": "a3079d70bf46064f94cf29458d138e4968fa210111db71708c0bee656aa4e4c4",
       "status": "success",
@@ -8629,8 +8599,8 @@
     },
     {
       "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261009/dq261009a-eng.htm",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-24T12:12:14.571Z",
       "digest": "a3c930fb52bd2dfd45a02a5354ded8df6a199993d46505a3d7b75eda0adcd9d4",
       "status": "success",
@@ -8638,8 +8608,8 @@
     },
     {
       "url": "https://agriculture.canada.ca/en/sector/crops/reports-statistics/canada-outlook-principal-field-crops-2026-09-25",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:16:57.665Z",
       "digest": "22eeb5b7eb611fbe36f331163046d2e2edf30640497677e018c739af0ad2861f",
       "status": "success",
@@ -8647,8 +8617,8 @@
     },
     {
       "url": "https://open.canada.ca/data/dataset/4ff317bb-fd06-480d-a14c-3d00837f1c13",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-16T05:03:49.548Z",
       "digest": "78dd5ca0b3be803b82235413426931d4519526e1f717a2b7fc14067afd9cde5f",
       "status": "success",
@@ -8657,15 +8627,15 @@
     {
       "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410035502&request_locale=en",
       "checkedAt": "2026-11-27T12:11:14.888Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-27T12:11:14.888Z",
       "digest": "2235745b25dbe9c884d2e24d5a13875ba3028f9fc152a16bf2b7cd66969cf8a4",
       "status": "failed"
     },
     {
       "url": "https://www.pm.gc.ca/en/news/statements/2026/01/16/canada-china-economic-and-trade-cooperation-roadmap",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T03:37:21.285Z",
       "digest": "89b2340a076cba0ca078335ac2c46e474d19de4a9726ae35e7d71574b70ff998",
       "status": "success",
@@ -8673,8 +8643,8 @@
     },
     {
       "url": "https://www.census.gov/foreign-trade/balance/c1220.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-08T22:26:50.352Z",
       "digest": "7ec6f544326167a1d7bb40bd8f138171ea76559276f7787a812f02dbc57460df",
       "status": "success",
@@ -8682,8 +8652,8 @@
     },
     {
       "url": "https://www.census.gov/foreign-trade/balance/c5700.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-08T22:26:50.352Z",
       "digest": "673505277e9f7f9aba7cae4106187cd2ef65f046a4e651a5115178dfab369478",
       "status": "success",
@@ -8691,8 +8661,8 @@
     },
     {
       "url": "https://www.ustr.gov/countries-regions/americas/canada",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T05:07:24.407Z",
       "digest": "4ad40a5604360dc352e1ce6184a218604603d86f7650ec7688f3722363c06be1",
       "status": "success",
@@ -8700,8 +8670,8 @@
     },
     {
       "url": "https://www.ustr.gov/countries-regions/china-mongolia-taiwan/peoples-republic-china",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T05:07:24.407Z",
       "digest": "54cb61a7b3b23f1bcfd7b530acb6de02d979eb1ee912e18f55852aa40f6b1ef2",
       "status": "success",
@@ -8710,7 +8680,7 @@
     {
       "url": "https://fas-prod.azureedge.us/regions/canada",
       "checkedAt": "2026-11-22T15:10:17.876Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-10T11:59:55.307Z",
       "digest": "5b16ccea1ff9df0c119595f8edd896bb714862e1b82eb0f0bb8acde6618540da",
       "status": "failed"
@@ -8718,7 +8688,7 @@
     {
       "url": "https://fas-prod.azureedge.us/regions/china",
       "checkedAt": "2026-11-22T15:10:17.876Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-20T12:10:40.330Z",
       "digest": "3b497c86daaa6e4638b89997b3d7d6931b3fc4abe4a276bf70ea1aef8cd05e98",
       "status": "failed"
@@ -8726,15 +8696,15 @@
     {
       "url": "https://fas.usda.gov/data/trade",
       "checkedAt": null,
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": null,
       "digest": null,
       "status": "failed"
     },
     {
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=67904",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-23T17:55:54.804Z",
       "digest": "9b27ed102bcf624923b2ee07406fc5d35df2a363b0dbbbb5cd7183d1297c45a1",
       "status": "success",
@@ -8742,8 +8712,8 @@
     },
     {
       "url": "https://www.eia.gov/dnav/pet/pet_move_expc_dc_nus-nch_mbbl_a.htm",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-01T00:06:56.749Z",
       "digest": "57f63eb04cf1905e42f9e347402a95495353c3e2cee60607ac690c9cab23f4a2",
       "status": "success",
@@ -8751,8 +8721,8 @@
     },
     {
       "url": "https://www.eia.gov/dnav/ng/ng_move_poe2_dcu_NUS-NCH_a.htm",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-01T00:06:56.749Z",
       "digest": "6571cbb0da4b18923f7f205f9e662e5e70122d79e18957f78b3381a1b690730a",
       "status": "success",
@@ -8760,8 +8730,8 @@
     },
     {
       "url": "https://www.bea.gov/news/2026/direct-investment-country-and-industry-2025",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T05:07:24.407Z",
       "digest": "528923ec8147dbf742f2e489bf2fdd6b3d87ddd351cc1c072d4e4dccc1ec1824",
       "status": "success",
@@ -8769,8 +8739,8 @@
     },
     {
       "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2024/september/ustr-finalizes-action-china-tariffs-following-statutory-four-year-review",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T05:07:24.407Z",
       "digest": "d7a199a1c321ca49bff2a5ed78a458e8b249814d2c40d9b0dcbad03524a50d41",
       "status": "success",
@@ -8778,8 +8748,8 @@
     },
     {
       "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/3b85471",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T05:07:24.407Z",
       "digest": "3d07b370e3c95596fa55d47b104ab8452d20d42676870e6ecff0713936f608b9",
       "status": "success",
@@ -8787,8 +8757,8 @@
     },
     {
       "url": "https://www.bis.gov/connected-vehicles",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:27:03.879Z",
       "digest": "80b4b2a32dadd6d212513fe2e7527bed54959b3d4bdec4db16c75f153fc8ab4c",
       "status": "success",
@@ -8796,8 +8766,8 @@
     },
     {
       "url": "https://ustr.gov/trade-agreements/free-trade-agreements/united-states-mexico-canada-agreement/fact-sheets/rebalancing",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T05:07:24.407Z",
       "digest": "e3e367b3b28226120f4edc8a2e1329a5e6b519e8863b09ca556bcd6567403cfc",
       "status": "success",
@@ -8805,8 +8775,8 @@
     },
     {
       "url": "https://www.ustr.gov/about-us/policy-offices/press-office/press-releases/2020/february/ustr-announces-formation-bilateral-evaluation-and-dispute-resolution-office-pursuant-us-china-phase",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T05:07:24.407Z",
       "digest": "b4ed39836263536a3473ba3818cab980b688ba8bd527a7b7fac39ccb9abc6ca4",
       "status": "success",
@@ -8814,8 +8784,8 @@
     },
     {
       "url": "https://www.ustr.gov/trade-agreements/free-trade-agreements/united-states-mexico-canada-agreement/fact-sheets/supporting",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T05:07:24.407Z",
       "digest": "04e02042542fa9666e82f863a5a286c97adcdf99f266e53a1879828f2c16762c",
       "status": "success",
@@ -8823,8 +8793,8 @@
     },
     {
       "url": "https://www.ustr.gov/trade-agreements/free-trade-agreements/united-states-mexico-canada-agreement/fact-sheets/modernizing",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T05:07:24.407Z",
       "digest": "aca96dfc7527dcae6a65b4318426a9cfbe29e4f936a4be37d2205066e679a3d4",
       "status": "success",
@@ -8832,8 +8802,8 @@
     },
     {
       "url": "https://media.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:27:03.879Z",
       "digest": "0e8af4e8d2226a580519849daac897e4fc44e0b9c7f7fe39bc8ccbea787363e7",
       "status": "success",
@@ -8841,8 +8811,8 @@
     },
     {
       "url": "https://home.treasury.gov/news/press-releases/sb0667",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:16:57.665Z",
       "digest": "2d73b8ef20c45b9c0a1931fda88647a2c4d63271cef7ef5093aa4c525968321e",
       "status": "success",
@@ -8850,8 +8820,8 @@
     },
     {
       "url": "https://home.treasury.gov/news/press-releases/sb0652/",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:16:57.665Z",
       "digest": "2d73b8ef20c45b9c0a1931fda88647a2c4d63271cef7ef5093aa4c525968321e",
       "status": "success",
@@ -8859,8 +8829,8 @@
     },
     {
       "url": "https://www.cfius.gov/resources/excepted-foreign-states/",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:16:57.665Z",
       "digest": "73422323cf04af47f6b49992b307f19c6d58a9cffce123a00dfdf5c15a3527bf",
       "status": "success",
@@ -8868,8 +8838,8 @@
     },
     {
       "url": "https://www.cfius.gov/resources/faqs/",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:16:57.665Z",
       "digest": "9115afde1d6527cfc7bc6642c22037b394022a50d4969145e3243b2416128fc7",
       "status": "success",
@@ -8877,8 +8847,8 @@
     },
     {
       "url": "https://ofac.treasury.gov/faqs/898",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:16:57.665Z",
       "digest": "5422be4eb60fb98f3c6cc9a24f51bfdbc3c3a4b6b4de0a2a7d67c6221abbb66d",
       "status": "success",
@@ -8886,8 +8856,8 @@
     },
     {
       "url": "https://www.norad.mil/About-NORAD/NORAD-Missions/",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T22:45:18.750Z",
       "digest": "b01a6a0ebba699019c70e449a9d48f8affe128edbaea44c64226ea2e2163e76a",
       "status": "success",
@@ -8896,7 +8866,7 @@
     {
       "url": "https://2021-2025.state.gov/launch-of-united-states-peoples-republic-of-china-counternarcotics-working-group/",
       "checkedAt": null,
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": null,
       "digest": null,
       "status": "failed"
@@ -8904,15 +8874,15 @@
     {
       "url": "https://2021-2025.state.gov/u-s-prc-counternarcotics-working-group-progress-on-illicit-synthetic-drugs-including-fentanyl/",
       "checkedAt": null,
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": null,
       "digest": null,
       "status": "failed"
     },
     {
       "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/389465e",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T05:07:24.407Z",
       "digest": "d7f1caa3987641d0204cee28c1463c7ae6e0e9ffea104a53541ae0a58d0ea7ef",
       "status": "success",
@@ -8920,8 +8890,8 @@
     },
     {
       "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2018/june/ustr-issues-tariffs-chinese-products",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T05:07:24.407Z",
       "digest": "f0d218199efbc29d6841fa441c39be75cd4b941636cd29ae290b24407fb3cf20",
       "status": "success",
@@ -8930,7 +8900,7 @@
     {
       "url": "https://www.govinfo.gov/app/details/FR-2019-05-21/2019-10616",
       "checkedAt": null,
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": null,
       "digest": null,
       "status": "failed"
@@ -8938,15 +8908,15 @@
     {
       "url": "https://www.help.cbp.gov/s/article/Article1842",
       "checkedAt": null,
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": null,
       "digest": null,
       "status": "failed"
     },
     {
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/september/ambassador-greer-issues-statement-announcement-recommendations-us-china-board-trade",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T05:07:24.407Z",
       "digest": "e16abd784ef7a5f81637c8471d6b6b6d29d48c797117e5662e3f31354442c037",
       "status": "success",
@@ -8954,8 +8924,8 @@
     },
     {
       "url": "https://english.mofcom.gov.cn/News/SignificantNews/art/2026/art_4563e1bf2d9a45d38a4663496815d2e0.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T05:07:24.407Z",
       "digest": "0c2cefc49f96907a82365d58b715c3e4c24dd2f5313d8741df14c3fd58947306",
       "status": "success",
@@ -8963,8 +8933,8 @@
     },
     {
       "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/430e931",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T05:07:24.407Z",
       "digest": "1f330e6408dff3ea5e97b6515571dd3474ee6037ba64d54423020cfa0cc3552d",
       "status": "success",
@@ -8973,7 +8943,7 @@
     {
       "url": "https://ers.usda.gov/data-products/chart-gallery/58374",
       "checkedAt": "2026-11-22T15:10:17.876Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T05:07:24.407Z",
       "digest": "ac6f10b728bd9a8f310c1e572d2c08283c2136f279f0e97876a2ac54b5f4b57b",
       "status": "failed"
@@ -8981,15 +8951,15 @@
     {
       "url": "https://trumpwhitehouse.archives.gov/briefings-statements/united-states-canada-statement-joint-action-plan-opioids/",
       "checkedAt": "2026-11-22T15:10:17.876Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T05:07:24.407Z",
       "digest": "4c578d80073771912608580cd4c7efd7e917aab613cfeffddc237a3a5c179b29",
       "status": "failed"
     },
     {
       "url": "https://www.whitehouse.gov/releases/2026/02/ninth-meeting-of-the-north-american-drug-dialogue/",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:16:57.665Z",
       "digest": "b55348384c1deb48557212972991e50c3c5a3a0a003f0ee9ca912c29bd701d83",
       "status": "success",
@@ -8997,8 +8967,8 @@
     },
     {
       "url": "https://www.canada.ca/en/privy-council/services/canada-fentanyl-czar.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-04T19:08:39.406Z",
       "digest": "492aa1a54ea9ec6470e4d495a6b0db0d8d4b65f8e9eab6c8f5205447990f03d6",
       "status": "success",
@@ -9006,8 +8976,8 @@
     },
     {
       "url": "https://international.canada.ca/en/global-affairs/corporate/transparency/briefing-documents/parliamentary-committee/2020-01-30-cacn",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T22:45:18.750Z",
       "digest": "b01e65087efd52316d9e37aacba3bb20f59cef1e279bb34e27443bffbf3a5dfd",
       "status": "success",
@@ -9015,8 +8985,8 @@
     },
     {
       "url": "https://www.canada.ca/en/global-affairs/news/2018/11/joint-outcomes-of-the-first-canada-china-economic-and-financial-strategic-dialogue.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-11T00:36:21.214Z",
       "digest": "4f1b9e961ccd7790159bbe68b30781cb1e92fe700c864331706f7eec04452fb8",
       "status": "success",
@@ -9024,8 +8994,8 @@
     },
     {
       "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds589_e.htm",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T22:45:18.750Z",
       "digest": "810cede93a3b0d755d953975d3d485ca844588b4be9caf4128ac28d4de240756",
       "status": "success",
@@ -9033,8 +9003,8 @@
     },
     {
       "url": "https://www.canada.ca/en/global-affairs/news/2020/07/canada-takes-action-following-passage-of-national-security-legislation-for-hong-kong.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-11T00:36:21.214Z",
       "digest": "f95644548e9c1ea662fa0523145767a628eca98d95b38823fa698732064f8ced",
       "status": "success",
@@ -9042,8 +9012,8 @@
     },
     {
       "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2022/10/government-of-canada-orders-the-divestiture-of-investments-by-foreign-companies-in-canadian-critical-mineral-companies.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-11T00:36:21.214Z",
       "digest": "9407c707ae83fbffec2f2312b5169fa6d10ab7b02d5899454e4f16eb205eeb0c",
       "status": "success",
@@ -9051,8 +9021,8 @@
     },
     {
       "url": "https://www.ised-isde.canada.ca/site/investment-canada-act/en/national-security-decisions",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:16:57.665Z",
       "digest": "0f9a7271281da1510b6cbf88ac1e65ceb04cafde98993c172de30a7d54ce22f7",
       "status": "success",
@@ -9060,8 +9030,8 @@
     },
     {
       "url": "https://www.canada.ca/en/government/system/digital-government/policies-standards/policy-service-digital-announcements/direction-tiktok.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-11T00:36:21.214Z",
       "digest": "68c5514fedc3476df22e3634edca00f1586b263a704c4c8e532b589780a962d5",
       "status": "success",
@@ -9069,8 +9039,8 @@
     },
     {
       "url": "https://www.canada.ca/en/treasury-board-secretariat/news/2023/02/statement-by-minister-fortier-announcing-a-ban-on-the-use-of-tiktok-on-government-mobile-devices.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-11T00:36:21.214Z",
       "digest": "bc063ede54fd25efb659367a6416dd877b77ad805e76f45d07d60d9faf595a31",
       "status": "success",
@@ -9078,8 +9048,8 @@
     },
     {
       "url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn24-32-eng.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-11T00:36:21.214Z",
       "digest": "f62bd042757bc0a827a4a115d7db71a0ffe1179959f6811c36815de34c7f22a2",
       "status": "success",
@@ -9087,8 +9057,8 @@
     },
     {
       "url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn24-36-eng.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-11T00:36:21.214Z",
       "digest": "78f73c04e1855f82ecefc245e9c2c30de658953c54643a63b8c606ef47d5ca40",
       "status": "success",
@@ -9096,8 +9066,8 @@
     },
     {
       "url": "https://www.canada.ca/en/global-affairs/news/2025/03/statement-by-ministers-ng-macaulay-and-lebouthillier-on-chinas-anti-discrimination-investigation.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-11T00:36:21.214Z",
       "digest": "5ec1284a25d910b41421e6facc29c751408932b5f4f18e5e143af63f2f9cb804",
       "status": "success",
@@ -9105,8 +9075,8 @@
     },
     {
       "url": "https://www.canada.ca/en/agriculture-agri-food/news/2025/03/government-of-canada-announces-support-for-agricultural-sector-following-the-imposition-of-tariffs-by-china.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-11T00:36:21.214Z",
       "digest": "4267e4902290e5c30e2005c32f6fe5d5ff27075586474186603248696370c857",
       "status": "success",
@@ -9114,8 +9084,8 @@
     },
     {
       "url": "https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds636_e.htm",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T22:45:18.750Z",
       "digest": "0ca302785ea4e844724020279883a921c97b8683320e77e93dbb2004374b0a98",
       "status": "success",
@@ -9123,8 +9093,8 @@
     },
     {
       "url": "https://www.canada.ca/en/global-affairs/news/2025/08/statement-by-ministers-sidhu-and-macdonald-on-chinas-preliminary-anti-dumping-measures-on-imports-of-canola-seed-from-canada.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-11T00:36:21.214Z",
       "digest": "8fd9c962feec051b3b4e0bad57fe1fa1edd2567548453065c9cca6a8bc2f3322",
       "status": "success",
@@ -9133,15 +9103,15 @@
     {
       "url": "https://www.federalregister.gov/documents/2019/05/21/2019-10616/addition-of-entities-to-the-entity-list",
       "checkedAt": null,
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": null,
       "digest": null,
       "status": "failed"
     },
     {
       "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2020/february/ustr-announces-formation-bilateral-evaluation-and-dispute-resolution-office-pursuant-us-china-phase",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-11T00:36:21.214Z",
       "digest": "b4ed39836263536a3473ba3818cab980b688ba8bd527a7b7fac39ccb9abc6ca4",
       "status": "success",
@@ -9149,8 +9119,8 @@
     },
     {
       "url": "https://home.treasury.gov/news/press-releases/jy1760",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:16:57.665Z",
       "digest": "2d73b8ef20c45b9c0a1931fda88647a2c4d63271cef7ef5093aa4c525968321e",
       "status": "success",
@@ -9158,8 +9128,8 @@
     },
     {
       "url": "https://home.treasury.gov/policy-issues/international/outbound-investment-program/program-regulations",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:16:57.665Z",
       "digest": "2d73b8ef20c45b9c0a1931fda88647a2c4d63271cef7ef5093aa4c525968321e",
       "status": "success",
@@ -9167,8 +9137,8 @@
     },
     {
       "url": "https://home.treasury.gov/news/press-releases/jy2687",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:16:57.665Z",
       "digest": "2d73b8ef20c45b9c0a1931fda88647a2c4d63271cef7ef5093aa4c525968321e",
       "status": "success",
@@ -9176,8 +9146,8 @@
     },
     {
       "url": "https://www.bis.gov/press-release/commerce-finalizes-rule-secure-connected-vehicle-supply-chains-foreign-adversary-threats",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:27:03.879Z",
       "digest": "41b32e9c36ae8384b83f668932f9c7ddb602625c3f248ee3388840dc6ed308e3",
       "status": "success",
@@ -9185,8 +9155,8 @@
     },
     {
       "url": "https://www.canada.ca/en/department-finance/programs/international-trade-finance-policy/measures-steel-aluminum-businesses/countermeasures-response-unjustified-tariffs-canadian-steel-aluminum-products.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-11T00:36:21.214Z",
       "digest": "47eb85edba5e9178f8dc647c4e4c8432083d7696064a88f49d04ab96185f9cd1",
       "status": "success",
@@ -9194,8 +9164,8 @@
     },
     {
       "url": "https://www.canada.ca/en/department-finance/news/2019/05/canada-eliminates-countermeasures-as-the-united-states-lifts-tariffs-on-canadian-steel-and-aluminum.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-11T00:36:21.214Z",
       "digest": "4e2ffe0fbd1c7977702f5cb3eb8d7d3e2329da10b6e5696b405e67bd14ed7fb5",
       "status": "success",
@@ -9203,8 +9173,8 @@
     },
     {
       "url": "https://www.canada.ca/en/global-affairs/news/2019/05/joint-statement-by-the-united-states-and-canada-on-section-232-duties-on-steel-and-aluminum.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-11T00:36:21.214Z",
       "digest": "10f10a1d535215d4c71cd416dca521d1af21335a5a9b70c328368608253f62bf",
       "status": "success",
@@ -9212,8 +9182,8 @@
     },
     {
       "url": "https://www.pm.gc.ca/en/news/statements/2021/02/23/roadmap-renewed-us-canada-partnership",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:27:03.879Z",
       "digest": "21778eb97d404cc2ca6f69376f9a36310cdb9e2e6b9a5c29b5e8fd4b28a3708d",
       "status": "success",
@@ -9221,8 +9191,8 @@
     },
     {
       "url": "https://www.canada.ca/en/department-national-defence/corporate/reports-publications/proactive-disclosure/nddn-main-estimates-2-may-2023/domestic-continental-defence.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-11T00:36:21.214Z",
       "digest": "a2b3c23f8be0a5255cf3167a4dabe03d02e9c672334a6646c2a5aa00b857c612",
       "status": "success",
@@ -9230,8 +9200,8 @@
     },
     {
       "url": "https://www.canada.ca/en/department-national-defence/news/2022/06/north-american-aerospace-defense-command-norad.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-11T00:36:21.214Z",
       "digest": "64def1b216a1c5a6e5c5db05f7c64c45cf1447dc7e6caa361b1354fa00d3f201",
       "status": "success",
@@ -9239,8 +9209,8 @@
     },
     {
       "url": "https://www.pm.gc.ca/en/news/statements/2023/03/24/prime-minister-trudeau-and-president-biden-joint-statement",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-11T00:36:21.214Z",
       "digest": "1e05f09150bb61f0f6ce09450708f19b89e8d4da8ad606363a6135cfb5a1ab8c",
       "status": "success",
@@ -9248,8 +9218,8 @@
     },
     {
       "url": "https://www.canada.ca/en/natural-resources-canada/news/2024/05/government-of-canada-and-the-united-states-co-invest-to-strengthen-critical-mineral-value-chains.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-11T00:36:21.214Z",
       "digest": "14db241e0f022cad71904ec717f32e3a29ddd479b700e66b0aa7f2362aa3b449",
       "status": "success",
@@ -9257,8 +9227,8 @@
     },
     {
       "url": "https://www.canada.ca/en/department-finance/news/2025/04/canada-announces-entry-into-force-of-countermeasures-against-auto-imports-from-the-united-states.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-11T00:36:21.214Z",
       "digest": "2c6a8866f671f6ba40c6618017e0ed1f62f72f423740e8b0d67e35da6ac5a4f6",
       "status": "success",
@@ -9266,8 +9236,8 @@
     },
     {
       "url": "https://www.canada.ca/en/department-finance/programs/international-trade-finance-policy/canadas-response-us-tariffs.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-11T00:36:21.214Z",
       "digest": "914385a51bca045f134e68a57552693605881eec2ec5f97111c45f01e0ef8d5f",
       "status": "success",
@@ -9275,8 +9245,8 @@
     },
     {
       "url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn26-23-eng.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-03T13:30:33.421Z",
       "digest": "f8ea75151c3b42e1161896a1507bcb54106fea02f49c0eca994a2ecb962ad435",
       "status": "success",
@@ -9284,8 +9254,8 @@
     },
     {
       "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261104/dq261104a-eng.htm",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-24T12:12:14.571Z",
       "digest": "ffe493475bb3a076b064f23cfcd57ee0a5be967cda57b2aeaca01b3d84104533",
       "status": "success",
@@ -9293,8 +9263,8 @@
     },
     {
       "url": "https://international.canada.ca/en/global-affairs/corporate/reports/chief-economist/monthly/2026-09",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-20T16:11:25.205Z",
       "digest": "e4339b57e9895d91de03f3f22881871181b0df9425c22309db65196c3b1f6239",
       "status": "success",
@@ -9302,8 +9272,8 @@
     },
     {
       "url": "https://www.canada.ca/en/global-affairs/news/2026/11/minister-sidhu-announces-extension-of-favourable-market-access-for-canadian-canola-meal-peas-lobsters-and-crab-through-2028.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-06T03:33:29.954Z",
       "digest": "7d5daa82e47b895c62bb42c2a0bbe3c0468645fa779b1e195a364f7e55013747",
       "status": "success",
@@ -9311,8 +9281,8 @@
     },
     {
       "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261104/t001a-eng.htm",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-24T12:12:14.571Z",
       "digest": "83d19d89dff7de4d38ff7ed1db38159c653a548f1765ad96c496ba6bc729d762",
       "status": "success",
@@ -9320,8 +9290,8 @@
     },
     {
       "url": "https://www.bea.gov/news/2026/us-international-trade-goods-and-services-september-2026",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-08T22:26:50.352Z",
       "digest": "bf12569439e095c2acc36dc8a8118e603631247f7dbcbd1848c94ac0cb607ebe",
       "status": "success",
@@ -9329,8 +9299,8 @@
     },
     {
       "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/11/joint-readout-of-the-first-canada-china-ministerial-dialogue-on-energy.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-06T03:33:29.954Z",
       "digest": "2c225edf36134958e7d1686e5f9f5734058aaadf02051e4f9dcb50b5d6a5cc52",
       "status": "success",
@@ -9338,16 +9308,17 @@
     },
     {
       "url": "https://english.mofcom.gov.cn/News/SignificantNews/art/2026/art_149a7dde819c4192be07d226cff098fb.html",
-      "checkedAt": "2026-12-23T17:55:54.804Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-06T03:33:29.954Z",
       "digest": "5515b88e5250107f075bb5c0b1373d6f816db752b9e781feaa6799d52ed6877a",
-      "status": "failed"
+      "status": "success",
+      "baseline": false
     },
     {
       "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/september/ambassador-greer-issues-statement-announcement-recommendations-us-china-board-trade",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-06T03:33:29.954Z",
       "digest": "e16abd784ef7a5f81637c8471d6b6b6d29d48c797117e5662e3f31354442c037",
       "status": "success",
@@ -9355,8 +9326,8 @@
     },
     {
       "url": "https://www.canada.ca/en/global-affairs/news/2026/07/statement-by-minister-leblanc-following-trilateral-cusma-joint-review-meeting.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-06T03:33:29.954Z",
       "digest": "dcb2034f43f19d1f0a63464952666858914f2b12971e60ad48bb91d4610aac49",
       "status": "success",
@@ -9364,16 +9335,17 @@
     },
     {
       "url": "https://english.mofcom.gov.cn/News/PressConference/art/2026/art_87a9606dc3b1480fb39cb3c5b77c3b81.html",
-      "checkedAt": "2026-12-23T17:55:54.804Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-06T03:33:29.954Z",
       "digest": "6a0e39c7477f2f250bb3d2b6404552a9c448c352b11d87f29d9b56129e25f0b4",
-      "status": "failed"
+      "status": "success",
+      "baseline": false
     },
     {
       "url": "https://www.pm.gc.ca/en/news/statements/2026/01/16/joint-statement-canada-china-leaders-meeting",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-06T03:33:29.954Z",
       "digest": "5068b4a15384c0f2422c476ee7ddfb6522b877f10a18960837eaa80268c25baa",
       "status": "success",
@@ -9381,8 +9353,8 @@
     },
     {
       "url": "https://www.canada.ca/en/global-affairs/news/2022/11/canada-launches-indo-pacific-strategy-to-support-long-term-growth-prosperity-and-security-for-canadians.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-06T03:33:29.954Z",
       "digest": "71959d3772e9549bf1b24b1da51616a82e3800c317c852314bd5c52d64438c31",
       "status": "success",
@@ -9390,8 +9362,8 @@
     },
     {
       "url": "https://www.canada.ca/en/global-affairs/news/2026/04/minister-leblanc-chairs-first-meeting-of-the-new-advisory-committee-on-canadaus-economic-relations.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-06T03:33:29.954Z",
       "digest": "5ba0edee571e05faf8821e4ddcbf2d852ac4fa5b7f819ab669cfc16ccceb5fdd",
       "status": "success",
@@ -9399,8 +9371,8 @@
     },
     {
       "url": "https://www.ustr.gov/issue-areas/enforcement/dispute-settlement-proceedings/wto-dispute-settlement/pending-wto-disputes/tariff-measures-certain-goods-china",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-06T03:33:29.954Z",
       "digest": "bc8db581d6ed45b40e4670029341fca396170ed84a28ddbd283a54ee2541d88a",
       "status": "success",
@@ -9408,8 +9380,8 @@
     },
     {
       "url": "https://www.canada.ca/en/department-finance/news/2026/11/joint-factsheet-second-canadachina-economic-and-financial-strategic-dialogue.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:10:17.876Z",
       "digest": "5a769b45faa3cf81c94389442db2ab09e22d1572ae157492e1f587155da20040",
       "status": "success",
@@ -9417,8 +9389,8 @@
     },
     {
       "url": "https://www.pm.gc.ca/en/news/news-releases/2026/11/17/prime-minister-carney-advances-canadas-strategic-partnership-china",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:10:17.876Z",
       "digest": "b1dd57b621d8074a0629644f4538c5623963df0efb214479a79a5ffbb07f9c5d",
       "status": "success",
@@ -9426,8 +9398,8 @@
     },
     {
       "url": "https://www.international.gc.ca/country_news-pays_nouvelles/2026-11-16-china-chine.aspx?lang=eng",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T22:45:18.750Z",
       "digest": "92f85bc6c623f988774ed0bc6d0188d96ae4c9a91c1dba563f1366086a0ac753",
       "status": "success",
@@ -9435,8 +9407,8 @@
     },
     {
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/readout-ambassador-greers-call-chinas-vice-premier-he-lifeng",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:10:17.876Z",
       "digest": "2fd1c6cad90803f885ba45cda241fde0170b1f63d466461974f73504c6b85aac",
       "status": "success",
@@ -9444,16 +9416,17 @@
     },
     {
       "url": "https://english.mofcom.gov.cn/News/PressConference/art/2026/art_63ad1064241e4f45b46e299fdff44d90.html",
-      "checkedAt": "2026-12-23T17:55:54.804Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:10:17.876Z",
       "digest": "348bfdd133306e0ecbf07b7da1c205562a4d4540cc6618186d03641690c99c8a",
-      "status": "failed"
+      "status": "success",
+      "baseline": false
     },
     {
       "url": "https://www.canada.ca/en/global-affairs/news/2026/11/advisory-committee-on-canada-us-economic-relations-meets-to-discuss-trade-priorities-and-support-for-canadian-businesses.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:10:17.876Z",
       "digest": "77613ee8f52e45959bbc1d80b63b26534a61c68956c3ea01115adaca33b2e2de",
       "status": "success",
@@ -9461,8 +9434,8 @@
     },
     {
       "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/sor-dors235-eng.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-04T19:44:43.200Z",
       "digest": "2432862511f34701ecf9b69f9c360e690f9735d5c7b31857cd6cb33be127eec0",
       "status": "success",
@@ -9470,8 +9443,8 @@
     },
     {
       "url": "https://www.canada.ca/en/department-finance/news/2026/11/canada-modifies-tariff-relief-measures-to-better-support-workers-and-businesses.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:10:17.876Z",
       "digest": "99095bb99b58c43c3b12ee042f62fea78f24838fbbd7b11c6d3561e3dfb9e4e2",
       "status": "success",
@@ -9479,8 +9452,8 @@
     },
     {
       "url": "https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:16:57.665Z",
       "digest": "d1c6f66a17934bd4468fb1d16370e275e7d02725591dd37f2992ec433d78575b",
       "status": "success",
@@ -9488,8 +9461,8 @@
     },
     {
       "url": "https://www.canada.ca/en/privy-council/services/publications/plan-stronger-canada/national-security-canadians.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T19:54:24.251Z",
       "digest": "af2c83851ab2692d31161ce26983796a8b341ab78c197702d7929feb0c889d6d",
       "status": "success",
@@ -9497,8 +9470,8 @@
     },
     {
       "url": "https://www.international.gc.ca/news-nouvelles/2026/2026-11-14-acafta-aleac.aspx?lang=eng",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T22:45:18.750Z",
       "digest": "c44520773b5225ccaee518418d87d1059e8dd884b5c62946137415d93fd554cd",
       "status": "success",
@@ -9506,8 +9479,8 @@
     },
     {
       "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/indonesia-indonesie/cepa-apeg/index.aspx?lang=eng",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-18T16:48:19.828Z",
       "digest": "fc83ad8fd966620ad6a286024efbf6c4f321650d5706eb7f40d79558c3e8a780",
       "status": "success",
@@ -9515,8 +9488,8 @@
     },
     {
       "url": "https://www.canada.ca/en/global-affairs/news/2026/02/canada-advances-defence-industrial-strategy-to-strengthen-security-sovereignty-and-prosperity.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T19:54:24.251Z",
       "digest": "3278cbd95e104d046a5ad7a9d4f196c687c58d77a8c15e6f03d5f9790fd3e5df",
       "status": "success",
@@ -9524,8 +9497,8 @@
     },
     {
       "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/09/canada-celebrates-progress-on-the-mcilvenna-bay-mine-production-underway-jobs-created-supply-chains-strengthened.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T22:11:55.392Z",
       "digest": "b7b8133e3ad5caa8b8e5e56271be03d057dc6e36b976f3aa0eda1e2031466d88",
       "status": "success",
@@ -9534,15 +9507,15 @@
     {
       "url": "https://www.ccc.ca/en/announcements/ccc-pratt-whitney-canada-sign-5-year-contract-with-u-s-military-for-t400-engine-parts/",
       "checkedAt": null,
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": null,
       "digest": null,
       "status": "failed"
     },
     {
       "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-10/html/2026-22867.htm",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T22:11:55.392Z",
       "digest": "51078b65effc18e63412759bd52dd1cc705906f05d7e5efd8055c1f22624fe05",
       "status": "success",
@@ -9730,8 +9703,8 @@
     },
     {
       "url": "https://www.canada.ca/en/global-affairs/news/2026/10/minister-anand-to-travel-to-iceland-to-attend-arctic-circle-assembly-and-advance-bilateral-relations.html",
-      "checkedAt": "2026-12-16T05:03:49.548Z",
-      "lastAttempt": "2026-12-16T05:03:49.548Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:10:17.876Z",
       "digest": "d6e9f1969edae1c2f0da20857e230c2ef8d57f6e2a3d85b12ed8bb939f966973",
       "status": "success",
@@ -9748,8 +9721,8 @@
     },
     {
       "url": "https://www.canada.ca/en/global-affairs/news/2026/10/joint-statement-on-iran-october-12.html",
-      "checkedAt": "2026-12-15T08:42:30.707Z",
-      "lastAttempt": "2026-12-15T08:42:30.707Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:10:17.876Z",
       "digest": "7747689f63229296ff726f40f0a8a97981786cdca399082471f27efbc20bf943",
       "status": "success",
@@ -9775,8 +9748,8 @@
     },
     {
       "url": "https://www.canada.ca/en/global-affairs/news/2026/10/minister-sidhu-to-lead-team-canada-trade-mission-to-india-to-unlock-new-bilateral-trade-opportunities.html",
-      "checkedAt": "2026-12-15T08:42:30.707Z",
-      "lastAttempt": "2026-12-15T08:42:30.707Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:10:17.876Z",
       "digest": "f39689bede512e094084b023bf990bb0e3a3fd730867d1b10bbec5ac381f13f4",
       "status": "success",
@@ -9784,8 +9757,8 @@
     },
     {
       "url": "https://www.canada.ca/en/global-affairs/news/2026/10/joint-statement-of-the-foreign-ministers-of-canada-denmark-germany-france-italy-japan-the-netherlands-and-the-united-kingdom.html",
-      "checkedAt": "2026-12-15T08:42:30.707Z",
-      "lastAttempt": "2026-12-15T08:42:30.707Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:10:17.876Z",
       "digest": "e3a9d4167fd72f5cf5e60de46ae838f4add42048953da4b26eaf708bbea80636",
       "status": "success",
@@ -9919,7 +9892,7 @@
     {
       "url": "https://www.cisa.gov/news-events/cybersecurity-advisories?f%5B0%5D=advisory_type%3A94",
       "checkedAt": "2026-11-22T15:10:17.876Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-21T11:57:00.586Z",
       "digest": "dcabf8c75a5addbbdae9604bdbd53d2d335b777896971e5e84f35fe72f86536a",
       "status": "failed"
@@ -9927,7 +9900,7 @@
     {
       "url": "https://www.cisa.gov/news-events/ics-advisories",
       "checkedAt": "2026-11-22T15:10:17.876Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-20T12:10:40.330Z",
       "digest": "9f55af0d6c94fd0f1931abde51ceebc20b4ba71f8cf690d995ae30a84e101706",
       "status": "failed"
@@ -10088,7 +10061,7 @@
     {
       "url": "https://www.cisa.gov/news-events/cybersecurity-advisories?page=1",
       "checkedAt": null,
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": null,
       "digest": null,
       "status": "failed"
@@ -10104,7 +10077,7 @@
     {
       "url": "https://www.cisa.gov/news-events/cybersecurity-advisories?f%5B0%5D=advisory_type%3A65",
       "checkedAt": null,
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": null,
       "digest": null,
       "status": "failed"
@@ -10723,8 +10696,8 @@
     },
     {
       "url": "https://www.canada.ca/en/global-affairs/news/2026/10/canada-iceland-joint-statement.html",
-      "checkedAt": "2026-12-15T08:42:30.707Z",
-      "lastAttempt": "2026-12-15T08:42:30.707Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:10:17.876Z",
       "digest": "696f82469c0ad83002641898516e5af233b9ab07e96497a3fe192554006bc808",
       "status": "success",
@@ -10894,8 +10867,8 @@
     },
     {
       "url": "https://www.canada.ca/en/global-affairs/news/2026/10/supporting-canadians-abroad-canadas-annual-consular-data-report-looks-back-at-2025-to-2026.html",
-      "checkedAt": "2026-12-16T05:03:49.548Z",
-      "lastAttempt": "2026-12-16T05:03:49.548Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:10:17.876Z",
       "digest": "10bc6cd99ed59768ce7ebe07cd57dd4159aebb835742a628e9a05e122ade2364",
       "status": "success",
@@ -10912,8 +10885,8 @@
     },
     {
       "url": "https://www.canada.ca/en/global-affairs/news/2026/10/media-accreditation-for-the-canada-eu-summit.html",
-      "checkedAt": "2026-12-16T05:03:49.548Z",
-      "lastAttempt": "2026-12-16T05:03:49.548Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:10:17.876Z",
       "digest": "5b89945a3e770be1683fcb99a1e8a06446e94773f7e1e3d048fb867913773f56",
       "status": "success",
@@ -10921,8 +10894,8 @@
     },
     {
       "url": "https://www.canada.ca/en/global-affairs/news/2026/10/pledge-on-maintaining-the-integrity-of-the-international-law-of-the-sea--no-fees--no-tolls.html",
-      "checkedAt": "2026-12-16T05:03:49.548Z",
-      "lastAttempt": "2026-12-16T05:03:49.548Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:10:17.876Z",
       "digest": "2289fa72c4d00343cba2020cfea9705c54822686fc2805ac99dca05f69022277",
       "status": "success",
@@ -10930,8 +10903,8 @@
     },
     {
       "url": "https://www.canada.ca/en/global-affairs/news/2026/10/minister-anand-to-travel-to-india-and-the-united-arab-emirates.html",
-      "checkedAt": "2026-12-16T05:03:49.548Z",
-      "lastAttempt": "2026-12-16T05:03:49.548Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:10:17.876Z",
       "digest": "4f02e74e21930a3dc658b25bd7f2edfbc0f79f51f5bf2b064040a2952af99311",
       "status": "success",
@@ -10957,8 +10930,8 @@
     },
     {
       "url": "https://www.canada.ca/en/global-affairs/news/2026/10/statement-by-minister-anand-marking-three-years-since-hamas-attacks-on-israel.html",
-      "checkedAt": "2026-12-16T05:03:49.548Z",
-      "lastAttempt": "2026-12-16T05:03:49.548Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T15:10:17.876Z",
       "digest": "0eef556b79f7f3915fdaf68dbaba7b940383e10de36e780486a79ec06e031ab4",
       "status": "success",
@@ -11406,8 +11379,8 @@
     },
     {
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/readout-first-meeting-agricultural-working-group-under-framework-us-china-board-trade",
-      "checkedAt": "2026-12-18T16:48:19.828Z",
-      "lastAttempt": "2026-12-18T16:48:19.828Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-26T12:15:18.841Z",
       "digest": "4b0cbda0f3905ceff0f676ab871f5a591c715d258c298be117a6bdd48893a93a",
       "status": "success",
@@ -11442,8 +11415,8 @@
     },
     {
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
-      "checkedAt": "2026-12-18T16:48:19.828Z",
-      "lastAttempt": "2026-12-18T16:48:19.828Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-18T16:48:19.828Z",
       "digest": "2f6c6f3418eaeeae54e6bb56788d12d4ba6b978842044041526ed54941baf4ff",
       "status": "success",
@@ -11451,8 +11424,8 @@
     },
     {
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-invites-public-comment-proposed-modifications-section-301-action-regarding-brazils-unreasonable",
-      "checkedAt": "2026-12-18T16:48:19.828Z",
-      "lastAttempt": "2026-12-18T16:48:19.828Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-26T12:15:18.841Z",
       "digest": "8a0d16b13091fdd76b882ff66a545b87e29b5de7efed8fe8e967d3a8fec76bbc",
       "status": "success",
@@ -11847,8 +11820,8 @@
     },
     {
       "url": "https://english.www.gov.cn/news/202611/30/content_WS6b0d682bc6d00ca5f9a0eaad.html",
-      "checkedAt": "2026-12-11T04:27:03.896Z",
-      "lastAttempt": "2026-12-11T04:27:03.896Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-11T04:27:03.896Z",
       "digest": "e520673dbda3496f594d51298028f6eb751b807a924205664b7fdfa9ea1f9204",
       "status": "success",
@@ -11874,8 +11847,8 @@
     },
     {
       "url": "https://english.www.gov.cn/news/202611/30/content_WS6b0d53a7c6d00ca5f9a0eaaa.html",
-      "checkedAt": "2026-12-11T04:27:03.896Z",
-      "lastAttempt": "2026-12-11T04:27:03.896Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-01T00:06:56.749Z",
       "digest": "0a485d2d927ebdf02a9ddce45cdcb714e923c77245d597baf9bc2caa95426e70",
       "status": "success",
@@ -11883,8 +11856,8 @@
     },
     {
       "url": "https://english.www.gov.cn/news/202611/30/content_WS6b0d4bfbc6d00ca5f9a0ea9f.html",
-      "checkedAt": "2026-12-11T04:27:03.896Z",
-      "lastAttempt": "2026-12-11T04:27:03.896Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-01T00:06:56.749Z",
       "digest": "53509a6ec26c2d7a09a2e9536b82c992e676058c991f21daa15a0f1c9fefd58e",
       "status": "success",
@@ -11892,8 +11865,8 @@
     },
     {
       "url": "https://english.www.gov.cn/news/202611/30/content_WS6b0cd06fc6d00ca5f9a0ea6c.html",
-      "checkedAt": "2026-12-11T04:27:03.896Z",
-      "lastAttempt": "2026-12-11T04:27:03.896Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-01T00:06:56.749Z",
       "digest": "2481403c9ce6c442de71dd8e6c1985a643afd5fe74551e22d4bea69ce58793d8",
       "status": "success",
@@ -11901,8 +11874,8 @@
     },
     {
       "url": "https://english.www.gov.cn/news/202611/30/content_WS6b0d6664c6d00ca5f9a0eaab.html",
-      "checkedAt": "2026-12-11T04:27:03.896Z",
-      "lastAttempt": "2026-12-11T04:27:03.896Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-01T00:06:56.749Z",
       "digest": "e11628dc9a840878a8d29cb36542ca8367c013bb222e3740cd016458553c8148",
       "status": "success",
@@ -11910,8 +11883,8 @@
     },
     {
       "url": "https://english.www.gov.cn/news/202611/30/content_WS6b0d2fbfc6d00ca5f9a0ea8e.html",
-      "checkedAt": "2026-12-11T04:27:03.896Z",
-      "lastAttempt": "2026-12-11T04:27:03.896Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-01T00:06:56.749Z",
       "digest": "b2321f7fdb053b43c3cec2ebc1f03f434134cc15fbb42d6b18e49be5f107ff6b",
       "status": "success",
@@ -11919,8 +11892,8 @@
     },
     {
       "url": "https://english.www.gov.cn/news/202611/30/content_WS6b0cdbdfc6d00ca5f9a0ea6e.html",
-      "checkedAt": "2026-12-11T04:27:03.896Z",
-      "lastAttempt": "2026-12-11T04:27:03.896Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-01T00:06:56.749Z",
       "digest": "290807ffd9af7a7ff958572566c38fca8a4dff62c8428cebf8ee1922035878cc",
       "status": "success",
@@ -11928,8 +11901,8 @@
     },
     {
       "url": "https://english.www.gov.cn/news/202611/30/content_WS6b0cbda5c6d00ca5f9a0ea59.html",
-      "checkedAt": "2026-12-11T04:27:03.896Z",
-      "lastAttempt": "2026-12-11T04:27:03.896Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-01T00:06:56.749Z",
       "digest": "c4178e3819062b679821a6e399cd600d3e29b06fde1a3b1616cd8fb5b9b2a6f3",
       "status": "success",
@@ -11937,8 +11910,8 @@
     },
     {
       "url": "https://www.whitehouse.gov/releases/2026/11/packed-airports-and-record-holiday-sales-cap-a-week-of-blockbuster-economic-data/",
-      "checkedAt": "2026-12-11T04:27:03.896Z",
-      "lastAttempt": "2026-12-11T04:27:03.896Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-01T00:06:56.749Z",
       "digest": "0afae08bad7e043f82e903f6b9b97c8757717e5f09ec8266ee0d8132777e908c",
       "status": "success",
@@ -12072,8 +12045,8 @@
     },
     {
       "url": "https://www.cyber.gc.ca/en/guidance/cyber-threat-bulletin-peoples-republic-china-sponsored-cyber-activity-against-canadian-provincial-territorial-indigenous-and-municipal-governments",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-02T09:03:23.612Z",
       "digest": "9c7b2de429e5ab5fc720a3859751446d8d18b82733522eca221883d30d959d67",
       "status": "success",
@@ -12081,8 +12054,8 @@
     },
     {
       "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/joint-review-examen-conjoint.aspx?lang=eng",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-02T09:03:23.612Z",
       "digest": "ae9c17fa1c09a07d263439f6fc86459c740d6c823d558d74ac9fde3e59f86b88",
       "status": "success",
@@ -12090,8 +12063,8 @@
     },
     {
       "url": "https://www.govinfo.gov/content/pkg/DCPD-202500209/html/DCPD-202500209.htm",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-02T09:03:23.612Z",
       "digest": "73702117c73039ef250f7a27c717539e7fc22c14a9520674641febb506f6e780",
       "status": "success",
@@ -12099,8 +12072,8 @@
     },
     {
       "url": "https://www.canada.ca/en/health-canada/services/publications/healthy-living/statement-canada-us-joint-action-plan-opioids.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-02T09:03:23.612Z",
       "digest": "a57b99b893914e9d028b60680eb1cc7ef9aee7c29d9a26a515a6eea343c6257f",
       "status": "success",
@@ -12108,8 +12081,8 @@
     },
     {
       "url": "https://www.canada.ca/en/public-safety-canada/news/2024/12/the-government-of-canadas-border-plan-significant-investments-to-strengthen-border-security-and-our-immigration-system.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-02T09:03:23.612Z",
       "digest": "8541b8c477a970a0df3bc2c321d1e74095595672bd6f127b8b1aa63d4bb89b70",
       "status": "success",
@@ -12117,8 +12090,8 @@
     },
     {
       "url": "https://www.canada.ca/en/department-national-defence/news/2022/06/minister-anand-announces-continental-defence-modernization-to-protect-canadians.html",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-02T09:03:23.612Z",
       "digest": "03e42ac553c0144d628e945cb579afb5d77fa159c6cc8144d2489d0152b9deb1",
       "status": "success",
@@ -12126,8 +12099,8 @@
     },
     {
       "url": "https://www.pm.gc.ca/en/news/news-releases/2024/04/25/honda-build-canadas-first-comprehensive-electric-vehicle-supply-chain",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-02T09:03:23.612Z",
       "digest": "91da8d82ecdab4eca49326230503a12512487bcd81759eda793509ecdaf6d1ab",
       "status": "success",
@@ -12135,8 +12108,8 @@
     },
     {
       "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/text-texte/03.aspx?lang=eng",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-02T09:03:23.612Z",
       "digest": "c0702d93f55fc0dea4eb477108ddba76d8702283f3ef29bae8e88c13bad93216",
       "status": "success",
@@ -12144,8 +12117,8 @@
     },
     {
       "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/text-texte/17.aspx?lang=eng",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-02T09:03:23.612Z",
       "digest": "102b76865507c06cac00ff9675ac3c4ba8a8c1e15ddd9d11b9c51464031eca43",
       "status": "success",
@@ -12153,8 +12126,8 @@
     },
     {
       "url": "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-02T09:03:23.612Z",
       "digest": "0e8af4e8d2226a580519849daac897e4fc44e0b9c7f7fe39bc8ccbea787363e7",
       "status": "success",
@@ -12162,8 +12135,8 @@
     },
     {
       "url": "https://ustr.gov/trade-topics/enforcement/section-301-investigations/section-301-china-technology-transfer/china-section-301-tariff-actions-and-exclusion-process/four-year-review",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-11T04:27:03.896Z",
       "digest": "888f01168203dd41fc73f63d2464193872d573d7b20f24476585ed50f9962551",
       "status": "success",
@@ -12172,7 +12145,7 @@
     {
       "url": "https://home.treasury.gov/policy-issues/international/the-committee-on-foreign-investment-in-the-united-states-cfius/cfius-laws-and-guidance",
       "checkedAt": "2026-12-01T15:04:07.136Z",
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-11-22T22:45:18.750Z",
       "digest": "dc82ebc9463d5a2f76ff5334f5e435be6be5aab63f2fbede435ab784f0e1cf51",
       "status": "failed"
@@ -12440,8 +12413,8 @@
     },
     {
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-manufacturers-and-producers-praise-trump-administrations-proposed-tariff-action",
-      "checkedAt": "2026-12-18T16:48:19.828Z",
-      "lastAttempt": "2026-12-18T16:48:19.828Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-03T13:30:33.421Z",
       "digest": "66f624f82914a1abeb35f96d299ec92d0612a5369d6c276773af5e053a3506ed",
       "status": "success",
@@ -12458,8 +12431,8 @@
     },
     {
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/american-farmers-and-businesses-applaud-president-trumps-proposed-modifications-section-301-action",
-      "checkedAt": "2026-12-18T16:48:19.828Z",
-      "lastAttempt": "2026-12-18T16:48:19.828Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-03T13:30:33.421Z",
       "digest": "c108a16e84ae625ec554958f4d94ac112d931bc122691605cdcfcf737b41ee61",
       "status": "success",
@@ -13186,8 +13159,8 @@
     },
     {
       "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/09/prime-minister-carney-welcome-prime-minister-singapore-lawrence-wong",
-      "checkedAt": "2026-12-10T01:32:23.287Z",
-      "lastAttempt": "2026-12-10T01:32:23.287Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-10T01:32:23.287Z",
       "digest": "cde781fcb2f554561b44151fac2631020ef0840a27f666dca2f4b5d78d6a3610",
       "status": "success",
@@ -13195,8 +13168,8 @@
     },
     {
       "url": "https://english.www.gov.cn/news/202612/09/content_WS6b18a1c9c6d00ca5f9a0ecff.html",
-      "checkedAt": "2026-12-10T01:32:23.287Z",
-      "lastAttempt": "2026-12-10T01:32:23.287Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-10T01:32:23.287Z",
       "digest": "35dae00a055dd645bc4d1308194ea46f359e54c14fc4a3fbb08c3c2dead2f28a",
       "status": "success",
@@ -13204,8 +13177,8 @@
     },
     {
       "url": "https://english.www.gov.cn/news/202612/09/content_WS6b189e7cc6d00ca5f9a0ecf7.html",
-      "checkedAt": "2026-12-10T01:32:23.287Z",
-      "lastAttempt": "2026-12-10T01:32:23.287Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-10T01:32:23.287Z",
       "digest": "29caff7c6685f0087e2e0dc841d8e62f2f5ca3050288b1494ed550dbfb5be3a5",
       "status": "success",
@@ -13213,8 +13186,8 @@
     },
     {
       "url": "https://english.www.gov.cn/news/202612/09/content_WS6b19506bc6d00ca5f9a0ed29.html",
-      "checkedAt": "2026-12-10T01:32:23.287Z",
-      "lastAttempt": "2026-12-10T01:32:23.287Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-10T01:32:23.287Z",
       "digest": "042c832e5688ebc4528d46e05aad7eefa8b1aa1d3c821af8a3e883404e5ba4c2",
       "status": "success",
@@ -13222,8 +13195,8 @@
     },
     {
       "url": "https://english.www.gov.cn/news/202612/09/content_WS6b1933fdc6d00ca5f9a0ed18.html",
-      "checkedAt": "2026-12-10T01:32:23.287Z",
-      "lastAttempt": "2026-12-10T01:32:23.287Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-10T01:32:23.287Z",
       "digest": "2701055d4a35a30f5545a6ee5a4e5e64402708e3716d3a478eae240de1e5224b",
       "status": "success",
@@ -13239,17 +13212,17 @@
     },
     {
       "url": "https://www.whitehouse.gov/presidential-actions/2026/12/providing-an-order-of-succession-within-the-department-of-justice/",
-      "checkedAt": "2026-12-10T01:32:23.287Z",
-      "lastAttempt": "2026-12-10T01:32:23.287Z",
-      "lastChanged": "2026-12-10T01:32:23.287Z",
-      "digest": "3e5cc8e945ae0aba65c313c9cb44249a7baf79797474c8c6327f10e0f86dac84",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
+      "lastChanged": "2026-12-25T17:49:25.907Z",
+      "digest": "bd6371baa01e3aa423363729a9bc06c73381a58ae0699cf29c6ea5eee1ca5394",
       "status": "success",
-      "baseline": true
+      "baseline": false
     },
     {
       "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-ends-bidens-race-based-contracting-racket/",
-      "checkedAt": "2026-12-10T01:32:23.287Z",
-      "lastAttempt": "2026-12-10T01:32:23.287Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-10T01:32:23.287Z",
       "digest": "a41c1cf11afe247811e84e5e208c41d3d8129c473f5367e6161858e33ba618bf",
       "status": "success",
@@ -13257,8 +13230,8 @@
     },
     {
       "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-973-h-r-1190-h-r-2478-h-r-5235-h-r-9496-and-h-r-1155-signed-into-law/",
-      "checkedAt": "2026-12-10T01:32:23.287Z",
-      "lastAttempt": "2026-12-10T01:32:23.287Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-10T01:32:23.287Z",
       "digest": "08bb36572a3ae7d448ba307411872b39e66cc53c1aa2a9a3d75183b107af8c22",
       "status": "success",
@@ -13266,8 +13239,8 @@
     },
     {
       "url": "https://www.whitehouse.gov/releases/2026/12/icymi-vps-task-force-exposes-another-massive-fraud-scheme-run-by-illegal-aliens/",
-      "checkedAt": "2026-12-10T01:32:23.287Z",
-      "lastAttempt": "2026-12-10T01:32:23.287Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-10T01:32:23.287Z",
       "digest": "459d7499620fba2c948454ef559ce851c9f653230c53bd9b69f0646e8e7774a5",
       "status": "success",
@@ -13275,8 +13248,8 @@
     },
     {
       "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/backgrounder-canada-secures-35-new-partnerships-to-unlock-157-billion-in-critical-minerals-projects-surpassing-over-100-deals-under-the-critical-mi.html",
-      "checkedAt": "2026-12-10T01:32:23.287Z",
-      "lastAttempt": "2026-12-10T01:32:23.287Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-10T01:32:23.287Z",
       "digest": "c5d23236d27d0fc2685333d18432ff1efd59ae88aeca46a1caa13be06d6bc4ac",
       "status": "success",
@@ -13284,8 +13257,8 @@
     },
     {
       "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-secures-35-new-partnerships-to-unlock-157-billion-in-critical-minerals-projects-surpassing-more-than-100-deals-under-the-critical-minerals-r.html",
-      "checkedAt": "2026-12-10T01:32:23.287Z",
-      "lastAttempt": "2026-12-10T01:32:23.287Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-10T01:32:23.287Z",
       "digest": "08f33e649ba8330bd9fdeb1750c94a47f555645a71e5ad3325dc229e3cc6f20d",
       "status": "success",
@@ -13302,8 +13275,8 @@
     },
     {
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "checkedAt": "2026-12-18T16:48:19.828Z",
-      "lastAttempt": "2026-12-18T16:48:19.828Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-11T04:27:03.896Z",
       "digest": "5e2b6f1d3f941a9aa9bf865e3cf1805049ba6ed4c73b05b422318d3ee80afe70",
       "status": "success",
@@ -13374,8 +13347,8 @@
     },
     {
       "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-hansuh-automotive-mexico",
-      "checkedAt": "2026-12-18T16:48:19.828Z",
-      "lastAttempt": "2026-12-18T16:48:19.828Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-11T04:27:03.896Z",
       "digest": "7a15283335584fabaaa2421229797d181a994a698ebfd6b298245b55832fbcbf",
       "status": "success",
@@ -14535,8 +14508,8 @@
     },
     {
       "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-invests-in-building-to-net-zero-by-2050-by-advancing-clean-fuels-projects-across-western-canada.html",
-      "checkedAt": "2026-12-16T05:03:49.548Z",
-      "lastAttempt": "2026-12-16T05:03:49.548Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-16T05:03:49.548Z",
       "digest": "3260d502e84d39f64ec241e0f1e355bbd58b7f972ec9e4a19664aeca8861d2da",
       "status": "success",
@@ -14553,8 +14526,8 @@
     },
     {
       "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/backgrounder-canada-invests-in-building-to-net-zero-by-2050-by-advancing-clean-fuels-projects-across-western-canada.html",
-      "checkedAt": "2026-12-16T05:03:49.548Z",
-      "lastAttempt": "2026-12-16T05:03:49.548Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-16T05:03:49.548Z",
       "digest": "733f420f536625c7fe0d5a14c489ea5dd60cf1447a0612a63e82879f87671689",
       "status": "success",
@@ -14562,8 +14535,8 @@
     },
     {
       "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-invests-in-smart-grid-technology-for-more-reliable-and-affordable-electricity.html",
-      "checkedAt": "2026-12-16T05:03:49.548Z",
-      "lastAttempt": "2026-12-16T05:03:49.548Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-16T05:03:49.548Z",
       "digest": "7cc837d72e25f27426ddb965664a8def79e9262526df06237c4080f86cc84920",
       "status": "success",
@@ -14571,8 +14544,8 @@
     },
     {
       "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-invests-in-critical-minerals-recovery-from-historic-mine-sites-in-new-brunswick.html",
-      "checkedAt": "2026-12-16T05:03:49.548Z",
-      "lastAttempt": "2026-12-16T05:03:49.548Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-16T05:03:49.548Z",
       "digest": "5161efa10caa8387108878c436f1433431be0d9e5491a0e9e31b5a553bd16857",
       "status": "success",
@@ -14580,8 +14553,8 @@
     },
     {
       "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-invests-in-clean-energy-innovation-and-indigenous-led-initiatives-in-newfoundland-and-labrador.html",
-      "checkedAt": "2026-12-16T05:03:49.548Z",
-      "lastAttempt": "2026-12-16T05:03:49.548Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-16T05:03:49.548Z",
       "digest": "9e08c0cb8ddf181f6210456462fc60513135d1131fb9578d147c99bcd6fbb39e",
       "status": "success",
@@ -14589,8 +14562,8 @@
     },
     {
       "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/backgrounder-canada-invests-in-clean-energy-innovation-and-indigenous-led-initiative-in-newfoundland-and-labrador.html",
-      "checkedAt": "2026-12-16T05:03:49.548Z",
-      "lastAttempt": "2026-12-16T05:03:49.548Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-16T05:03:49.548Z",
       "digest": "fc8ae8da3ef9dcb4129aecb767eb9b2d77eaf0c20c3eb9f25159add15e92f1f1",
       "status": "success",
@@ -14598,8 +14571,8 @@
     },
     {
       "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/government-of-canada-to-make-energy-announcement.html",
-      "checkedAt": "2026-12-16T05:03:49.548Z",
-      "lastAttempt": "2026-12-16T05:03:49.548Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-16T05:03:49.548Z",
       "digest": "0386349828c25d590c747970cdcf0f7705f6828729527e90a01f7b7eeb044c79",
       "status": "success",
@@ -15021,17 +14994,17 @@
     },
     {
       "url": "https://www.canada.ca/en/department-finance/news/2026/12/government-of-canada-announces-surtax-expansion-to-protect-canadas-steel-and-aluminum-industries.html",
-      "checkedAt": "2026-12-18T16:48:19.828Z",
-      "lastAttempt": "2026-12-18T16:48:19.828Z",
-      "lastChanged": "2026-12-18T16:48:19.828Z",
-      "digest": "c8dd7ff6875250ed1cc93fba14ce623b0b05b6c48b1e5363c139d6a7f75565ed",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
+      "lastChanged": "2026-12-25T17:49:25.907Z",
+      "digest": "3a05dbdae39d339ff6f5a0cf140db53ab27d74390970c5db879a9cd19965153a",
       "status": "success",
-      "baseline": true
+      "baseline": false
     },
     {
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "checkedAt": "2026-12-18T16:48:19.828Z",
-      "lastAttempt": "2026-12-18T16:48:19.828Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-18T16:48:19.828Z",
       "digest": "ce0c050b59da25b7d1f35a667d97b9b4ac2335ecafe7d6125c94cf7c21d1ec66",
       "status": "success",
@@ -15048,8 +15021,8 @@
     },
     {
       "url": "https://www.canada.ca/en/department-finance/news/2026/12/g7-finance-ministers-final-meeting-of-the-year-takes-aim-at-global-imbalances-economic-impacts-of-middle-east-conflict-and-reaffirms-unwavering-sup.html",
-      "checkedAt": "2026-12-18T16:48:19.828Z",
-      "lastAttempt": "2026-12-18T16:48:19.828Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-18T16:48:19.828Z",
       "digest": "d1a28e27e17feacec41f2f1af4371413620c56f1a08bb5fb2ff04361068a3da5",
       "status": "success",
@@ -15156,8 +15129,8 @@
     },
     {
       "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/backgrounder-canada-invests-in-modelling-to-build-an-affordable-reliable-energy-future.html",
-      "checkedAt": "2026-12-18T16:48:19.828Z",
-      "lastAttempt": "2026-12-18T16:48:19.828Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-18T16:48:19.828Z",
       "digest": "8e420197abd37a04d9613a916c33286a9f7e75389b5a18b7dfc4059cf11ba284",
       "status": "success",
@@ -15165,8 +15138,8 @@
     },
     {
       "url": "https://www.canada.ca/en/natural-resources-canada/news/2026/12/canada-invests-in-modelling-to-build-an-affordable-reliable-energy-future.html",
-      "checkedAt": "2026-12-18T16:48:19.828Z",
-      "lastAttempt": "2026-12-18T16:48:19.828Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": "2026-12-18T16:48:19.828Z",
       "digest": "cf8950800d1687185420dc24747d84a227c6fd200b9fde9360f9a8764fa21f80",
       "status": "success",
@@ -15715,7 +15688,7 @@
     {
       "url": "https://www.cisa.gov/news-events/cybersecurity-advisories?page=514",
       "checkedAt": null,
-      "lastAttempt": "2026-12-24T17:47:56.439Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
       "lastChanged": null,
       "digest": null,
       "status": "failed"
@@ -15800,13 +15773,76 @@
       "digest": "ebd7e0d090cf2bbf55aa46cd146a679917e290b9d4d1d6f3e03dbb3a3b2c7a22",
       "status": "success",
       "baseline": true
+    },
+    {
+      "url": "https://english.www.gov.cn/news/202612/25/content_WS6b2e6fa0c6d00ca5f9a0f197.html",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
+      "lastChanged": "2026-12-25T17:49:25.907Z",
+      "digest": "0858a4a59de92aade8b4f484965896823a30b95597eedaf2aee01278a360449b",
+      "status": "success",
+      "baseline": true
+    },
+    {
+      "url": "https://english.www.gov.cn/news/202612/25/content_WS6b2e18eac6d00ca5f9a0f189.html",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
+      "lastChanged": "2026-12-25T17:49:25.907Z",
+      "digest": "9cc5f4e1df7751815496d6c3031f7fb1555d68b8ad383e940886d133e4dba394",
+      "status": "success",
+      "baseline": true
+    },
+    {
+      "url": "https://english.www.gov.cn/news/202612/25/content_WS6b2dbf5ac6d00ca5f9a0f187.html",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
+      "lastChanged": "2026-12-25T17:49:25.907Z",
+      "digest": "c2dbc249f780e03c19a7d658ead4626239cc8a491389351c8e1abd1cacd2deb6",
+      "status": "success",
+      "baseline": true
+    },
+    {
+      "url": "https://english.www.gov.cn/news/202612/25/content_WS6b2e6f62c6d00ca5f9a0f194.html",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
+      "lastChanged": "2026-12-25T17:49:25.907Z",
+      "digest": "1c01f602e03074b196cc85f685d75cfb9cd949f03999628d0cb429dec9e4dd6b",
+      "status": "success",
+      "baseline": true
+    },
+    {
+      "url": "https://english.www.gov.cn/news/202612/25/content_WS6b2e5b25c6d00ca5f9a0f18a.html",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
+      "lastChanged": "2026-12-25T17:49:25.907Z",
+      "digest": "2b276123f7f39dbfc2d649be57b9c921372f18946731af37995575e6a7df04ce",
+      "status": "success",
+      "baseline": true
+    },
+    {
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-250th-anniversary-of-general-george-washingtons-crossing-of-the-delaware/",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
+      "lastChanged": "2026-12-25T17:49:25.907Z",
+      "digest": "2388109297e6b398a195fd5a77049cee1ff82d928a6dfda58d137fa361d81acf",
+      "status": "success",
+      "baseline": true
+    },
+    {
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995/",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "lastAttempt": "2026-12-25T17:49:25.907Z",
+      "lastChanged": "2026-12-25T17:49:25.907Z",
+      "digest": "135fffbc7ce4092dbff860f750681b42663b1761637461e87c13e47b6912ffb8",
+      "status": "success",
+      "baseline": true
     }
   ],
   "sourceMedia": [
     {
       "sourceURL": "https://www150.statcan.gc.ca/n1/daily-quotidien/260429/dq260429b-eng.htm",
       "sourceDigest": "cc2e14c7dce6a1817257ec458d2d68ca9b1af2815abe54be8b6972312835a0e9",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "title": "Foreign direct investment, 2025",
       "publisher": "Statistics Canada",
       "publicationDate": "2026-04-29",
@@ -15847,7 +15883,7 @@
     {
       "sourceURL": "https://www150.statcan.gc.ca/n1/daily-quotidien/261009/dq261009a-eng.htm",
       "sourceDigest": "a3c930fb52bd2dfd45a02a5354ded8df6a199993d46505a3d7b75eda0adcd9d4",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "title": "Labour Force Survey, September 2026",
       "publisher": "Statistics Canada",
       "publicationDate": "2026-10-09",
@@ -15897,7 +15933,7 @@
     {
       "sourceURL": "https://www.bea.gov/news/2026/direct-investment-country-and-industry-2025",
       "sourceDigest": "528923ec8147dbf742f2e489bf2fdd6b3d87ddd351cc1c072d4e4dccc1ec1824",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "title": "News Release",
       "publisher": "U.S. Bureau of Economic Analysis",
       "publicationDate": null,
@@ -15923,7 +15959,7 @@
     {
       "sourceURL": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/389465e",
       "sourceDigest": "d7f1caa3987641d0204cee28c1463c7ae6e0e9ffea104a53541ae0a58d0ea7ef",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "title": "CISA and Partners Release Advisory on PRC-sponsored Volt Typhoon Activity and Supplemental Living Off the Land Guidance",
       "publisher": "CISA and partner agencies",
       "publicationDate": null,
@@ -15951,7 +15987,7 @@
     {
       "sourceURL": "https://www150.statcan.gc.ca/n1/daily-quotidien/261104/dq261104a-eng.htm",
       "sourceDigest": "ffe493475bb3a076b064f23cfcd57ee0a5be967cda57b2aeaca01b3d84104533",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "title": "Canadian international merchandise trade, September 2026",
       "publisher": "Statistics Canada",
       "publicationDate": "2026-11-04",
@@ -16012,7 +16048,7 @@
     {
       "sourceURL": "https://www.canada.ca/en/privy-council/services/publications/plan-stronger-canada/national-security-canadians.html",
       "sourceDigest": "af2c83851ab2692d31161ce26983796a8b341ab78c197702d7929feb0c889d6d",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "title": "The Plan for a Stronger Canada - National Security for Canadians - Privy Council Office",
       "publisher": "Privy Council Office",
       "publicationDate": "2026-10-29",
@@ -16042,7 +16078,7 @@
     {
       "sourceURL": "https://international.canada.ca/en/global-affairs/corporate/reports/chief-economist/monthly/2026-08",
       "sourceDigest": "bc94d966b2cbb75bdadc403bb22ae4f50139985d82ab9a0e68127243b037dac9",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "title": "Monthly trade report: August 2026",
       "publisher": "Global Affairs Canada",
       "publicationDate": "2026-08-06",
@@ -16100,7 +16136,7 @@
     {
       "sourceURL": "https://international.canada.ca/en/global-affairs/corporate/reports/chief-economist/state-trade/2026",
       "sourceDigest": "996103bb0f0978b2688c4bd37a58bca7abaf1569f5459fcc82b2bc3cd273fd42",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "title": "State of Trade 2026: The rise of services in Canada’s trade landscape",
       "publisher": "Global Affairs Canada",
       "publicationDate": "2025-06-23",
@@ -16161,7 +16197,7 @@
     {
       "sourceURL": "https://international.canada.ca/en/global-affairs/corporate/reports/chief-economist/monthly/2026-09",
       "sourceDigest": "e4339b57e9895d91de03f3f22881871181b0df9425c22309db65196c3b1f6239",
-      "checkedAt": "2026-12-24T17:47:56.439Z",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
       "title": "Monthly trade report: September 2026",
       "publisher": "Global Affairs Canada, Office of the Chief Economist",
       "publicationDate": "2026-11-06",
@@ -16213,6 +16249,28 @@
           "url": "https://international.canada.ca/international-canada/assets/images/global-affairs/corporate/reports/chief-economist/monthly/2026-09-f06-en.png",
           "title": "Figure 6",
           "alt": "Figure 6"
+        }
+      ]
+    },
+    {
+      "sourceURL": "https://www.whitehouse.gov/releases/2026/12/icymi-vps-task-force-exposes-another-massive-fraud-scheme-run-by-illegal-aliens/",
+      "sourceDigest": "459d7499620fba2c948454ef559ce851c9f653230c53bd9b69f0646e8e7774a5",
+      "checkedAt": "2026-12-25T17:49:25.907Z",
+      "title": "ICYMI: VP’s Task Force Exposes Another Massive Fraud Scheme Run by Illegal Aliens",
+      "publisher": "United States",
+      "publicationDate": "2026-12-08",
+      "reviewState": "source_reported",
+      "mediaDigest": "7a260fd6df2b0393ce651f7104406d5dc9aa646951343029c9c046e4fd3f58f1",
+      "topics": [
+        "finance"
+      ],
+      "relationships": [],
+      "items": [
+        {
+          "kind": "image",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/vp-fraud-presser-screenshot-1.png",
+          "title": "Click here to watch the press conference",
+          "alt": "Click here to watch the press conference"
         }
       ]
     },
@@ -16339,28 +16397,6 @@
           "url": "https://www.whitehouse.gov/wp-content/uploads/2026/11/F20261122AH-0295.jpg",
           "title": "The 2026 Presidential Turkeys arrive at the Willard InterContinental Hotel in Washington, D.C., Sunday, November 22, 2026. (Official White House Photo by Andrea Hanks)",
           "alt": "The 2026 Presidential Turkeys arrive at the Willard InterContinental Hotel in Washington, D.C., Sunday, November 22, 2026. (Official White House Photo by Andrea Hanks)"
-        }
-      ]
-    },
-    {
-      "sourceURL": "https://www.whitehouse.gov/releases/2026/12/icymi-vps-task-force-exposes-another-massive-fraud-scheme-run-by-illegal-aliens/",
-      "sourceDigest": "459d7499620fba2c948454ef559ce851c9f653230c53bd9b69f0646e8e7774a5",
-      "checkedAt": "2026-12-10T01:32:23.287Z",
-      "title": "ICYMI: VP’s Task Force Exposes Another Massive Fraud Scheme Run by Illegal Aliens",
-      "publisher": "United States",
-      "publicationDate": "2026-12-08",
-      "reviewState": "source_reported",
-      "mediaDigest": "7a260fd6df2b0393ce651f7104406d5dc9aa646951343029c9c046e4fd3f58f1",
-      "topics": [
-        "finance"
-      ],
-      "relationships": [],
-      "items": [
-        {
-          "kind": "image",
-          "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/vp-fraud-presser-screenshot-1.png",
-          "title": "Click here to watch the press conference",
-          "alt": "Click here to watch the press conference"
         }
       ]
     },
