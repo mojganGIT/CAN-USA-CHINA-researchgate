@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T20:18:00.412Z",
+  "generatedAt": "2026-12-28T21:32:55.417Z",
   "cadence": "Weekly, Monday after the daily monitor; GitHub scheduling may be delayed.",
   "feedURL": "https://ambitious-field-09c66cd10.1.azurestaticapps.net/weekly-updates.xml",
   "recordSignatures": {
@@ -231,6 +231,180 @@
     "regional": "4708d0b22a70870ce8c3fb2830f2440bb68b7ed7b1efa098b8f1e268ba64c541"
   },
   "issues": [
+    {
+      "id": "week-2026-12-28",
+      "publishedAt": "2026-12-28T21:32:55.417Z",
+      "windowStart": "2026-12-21T21:32:55.417Z",
+      "windowEnd": "2026-12-28T21:32:55.417Z",
+      "title": "Canada policy briefing · week of 2026-12-28",
+      "lead": "Follow this week’s source developments, then ask whether implemented rules or measured Canadian outcomes changed.",
+      "sourceStatus": "partial",
+      "sourceLastSuccessfulRun": "2026-12-28T21:32:10.492Z",
+      "sourceFailures": 31,
+      "observationCount": 17,
+      "observations": [
+        {
+          "id": "auto-2a7e781daf00c6aa834c",
+          "title": "Fact Sheet: President Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American Homeland",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/",
+          "detectedAt": "2026-12-28T21:32:10.492Z",
+          "publicationDate": "2026-12-28",
+          "sourceChangeType": "new_source",
+          "topics": [
+            "energy",
+            "security",
+            "agreements"
+          ],
+          "story": {
+            "changed": "Source discovery detected 2026-12-28T21:32:10.492Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source first indexed · not necessarily a new policy"
+        },
+        {
+          "id": "auto-7cd843e80d8e983a33ac",
+          "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching | CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+          "detectedAt": "2026-12-26T16:52:59.747Z",
+          "publicationDate": "2026-12-14",
+          "sourceChangeType": "source_revision",
+          "topics": [
+            "technology",
+            "security",
+            "agreements"
+          ],
+          "story": {
+            "changed": "Source revision detected 2026-12-26T16:52:59.747Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source revision · substantive review pending"
+        },
+        {
+          "id": "auto-5afde5d0d096500c617d",
+          "title": "Government of Canada announces surtax expansion to protect Canada’s steel and aluminum industries",
+          "url": "https://www.canada.ca/en/department-finance/news/2026/12/government-of-canada-announces-surtax-expansion-to-protect-canadas-steel-and-aluminum-industries.html",
+          "detectedAt": "2026-12-25T17:49:25.907Z",
+          "publicationDate": "2026-12-18",
+          "sourceChangeType": "source_revision",
+          "topics": [
+            "energy",
+            "security",
+            "agreements"
+          ],
+          "story": {
+            "changed": "Source revision detected 2026-12-25T17:49:25.907Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source revision · substantive review pending"
+        },
+        {
+          "id": "auto-a946f5524453faa858a2",
+          "title": "EVS-VE",
+          "url": "https://www.eics-scei.gc.ca/report-rapport/Imports_of_electric_vehicles_from_China.htm",
+          "detectedAt": "2026-12-25T17:49:25.907Z",
+          "publicationDate": null,
+          "sourceChangeType": "source_revision",
+          "topics": [
+            "vehicles"
+          ],
+          "story": {
+            "changed": "Source revision detected 2026-12-25T17:49:25.907Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source revision · substantive review pending"
+        },
+        {
+          "id": "auto-2831f57bf1d0a8514bb8",
+          "title": "WHAT THEY ARE SAYING: President Trump Signs Historic Farm Bill into Law",
+          "url": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law/",
+          "detectedAt": "2026-12-24T17:47:56.439Z",
+          "publicationDate": "2026-12-24",
+          "sourceChangeType": "new_source",
+          "topics": [
+            "agriculture",
+            "energy",
+            "finance",
+            "security",
+            "investment",
+            "agreements"
+          ],
+          "story": {
+            "changed": "Source discovery detected 2026-12-24T17:47:56.439Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source first indexed · not necessarily a new policy"
+        },
+        {
+          "id": "auto-b5151f54b75eda3facf4",
+          "title": "President Trump Delivers Lasting Wins for American Farmers, Workers, and Businesses at the G20 Leaders’ Summit",
+          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/president-trump-delivers-lasting-wins-american-farmers-workers-and-businesses-g20-leaders-summit",
+          "detectedAt": "2026-12-24T17:47:56.439Z",
+          "publicationDate": null,
+          "sourceChangeType": "source_revision",
+          "topics": [
+            "agriculture",
+            "agreements"
+          ],
+          "story": {
+            "changed": "Source revision detected 2026-12-24T17:47:56.439Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source revision · substantive review pending"
+        },
+        {
+          "id": "auto-4739a6729643976fa043",
+          "title": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Javid de Mexico",
+          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-javid-de-mexico",
+          "detectedAt": "2026-12-24T17:47:56.439Z",
+          "publicationDate": null,
+          "sourceChangeType": "new_source",
+          "topics": [
+            "agreements"
+          ],
+          "story": {
+            "changed": "Source discovery detected 2026-12-24T17:47:56.439Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source first indexed · not necessarily a new policy"
+        },
+        {
+          "id": "auto-dcef39354ac84d75ce81",
+          "title": "United States Seeks Mexico’s Review of Alleged Denial of Workers’ Rights at Jugomex",
+          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/united-states-seeks-mexicos-review-alleged-denial-workers-rights-jugomex",
+          "detectedAt": "2026-12-24T17:47:56.439Z",
+          "publicationDate": null,
+          "sourceChangeType": "new_source",
+          "topics": [
+            "agreements"
+          ],
+          "story": {
+            "changed": "Source discovery detected 2026-12-24T17:47:56.439Z. A changed page does not establish a new policy or an economic result.",
+            "why": "Check whether the original source changes Canadian obligations, eligibility or commercial exposure; the monitoring event alone does not establish a policy change.",
+            "regions": "No province-specific effect has been established for this unreviewed source observation."
+          },
+          "policyContextVersion": 1,
+          "kind": "Source first indexed · not necessarily a new policy"
+        }
+      ],
+      "reviewedChangeCount": 0,
+      "reviewed": [],
+      "statisticalUpdates": [],
+      "watch": "For comparative analysis, match units, scope and reference periods. For policy analysis, check the operative instrument. For trend analysis, separate revisions and price changes from volumes and outcomes."
+    },
     {
       "id": "week-2026-12-21",
       "publishedAt": "2026-12-21T20:18:00.412Z",
